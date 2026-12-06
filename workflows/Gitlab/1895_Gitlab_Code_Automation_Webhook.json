@@ -32,7 +32,7 @@
       "parameters": {
         "url": "{{ $env.BASE_URL }}",
         "options": {},
-        "jsonHeaders": "{\n  \"Authorization\": \"Bearer glpat-xxxxxxxxxxxxxxxxxxxxxxxxxxxx\"\n}",
+        "jsonHeaders": "{\n  \"Authorization\": \"Bearer {{ $env.GITLAB_TOKEN }}\"\n}",
         "sendHeaders": true,
         "specifyHeaders": "json"
       },
