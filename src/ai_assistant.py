@@ -42,12 +42,12 @@ class WorkflowAssistant:
         keywords = self.extract_keywords(query)
         intent = self.detect_intent(query)
 
-        # Build search query
+        # Build a parameterized search query.
         search_terms = []
+        params = []
         for keyword in keywords:
-            search_terms.append(
-                f"name LIKE '%{keyword}%' OR description LIKE '%{keyword}%'"
-            )
+            search_terms.append("(name LIKE ? OR description LIKE ?)")
+            params.extend([f"%{keyword}%", f"%{keyword}%"])
 
         where_clause = " OR ".join(search_terms) if search_terms else "1=1"
 
