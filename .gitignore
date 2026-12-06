@@ -108,3 +108,10 @@ package-lock.json
 import_log.json
 # Archive folder for old files
 archive/
+
+# Secret and environment files (never commit real local configuration)
+ai-stack/.env
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
