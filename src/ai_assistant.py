@@ -71,7 +71,8 @@ class WorkflowAssistant:
             LIMIT ?
         """
 
-        cursor = conn.execute(query_sql)
+        params.append(limit)
+        cursor = conn.execute(query_sql, params)
         workflows = []
         for row in cursor.fetchall():
             workflow = dict(row)
