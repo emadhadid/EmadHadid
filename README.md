@@ -23,6 +23,9 @@ Im Mittelpunkt stehen klar strukturierte technische Komponenten, ihr Zusammenspi
 
 ### Multi-Agent Architecture
 
+![Multi-Agent System Architecture](./assets/diagrams/multi-agent-architecture.svg)
+
+
 Das folgende Schaubild ist ein Architekturmodell. Es behauptet nicht, dass alle dargestellten Agenten bereits als ausführbare Komponenten in diesem Repository implementiert sind.
 
 ```mermaid
@@ -97,6 +100,9 @@ Allgemeines Integrationsmuster; die konkrete Umsetzung hängt vom jeweiligen Pro
 
 ### Microservices Reference Architecture
 
+![Microservices Architecture](./assets/diagrams/microservices-architecture.svg)
+
+
 Das Architekturmodell zeigt die Trennung von Zugriffsschicht, Fachdiensten, Datenhaltung und Observability.
 
 ```mermaid
@@ -120,6 +126,9 @@ flowchart TB
 ```
 
 ### Cloud Delivery & CI/CD
+
+![Cloud Delivery CI/CD Pipeline](./assets/diagrams/cicd-pipeline.svg)
+
 
 Ein durchgängiger Bereitstellungsablauf mit Qualitätsprüfungen, Artefaktverwaltung und kontrollierter Freigabe.
 
