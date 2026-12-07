@@ -230,12 +230,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ## Contact
 
-<div align="center">
-
-[WhatsApp · Direktkontakt](https://wa.me/4917656657466)  
-[GitHub · @emadhadid](https://github.com/emadhadid)
-
-</div>
+[WhatsApp](https://wa.me/4917656657466) · [GitHub](https://github.com/emadhadid)
 
 ---
 
