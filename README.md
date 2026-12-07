@@ -1,37 +1,19 @@
-<!-- Emad Hadid | German and Arabic profile -->
-<div align="center">
 
-# EMAD HADID
-
-### DIGITAL EXCELLENCE · INTELLIGENT DIGITAL SYSTEMS
-
-**Digital Systems Architect · AI Engineering · Automation · Software Architecture**
-
-*Engineering Intelligence. Building the Future.*
-
-[WhatsApp · Direktkontakt](https://wa.me/4917656657466) · [GitHub · @emadhadid](https://github.com/emadhadid)
+## Profile
 
 
+Ich beschäftige mich mit der Konzeption und Entwicklung digitaler Systeme, die Softwareentwicklung, Automatisierung und künstliche Intelligenz miteinander verbinden. Dabei arbeite ich insbesondere an Systemarchitektur, Schnittstellen, Automatisierungsabläufen und Anwendungen mit KI-Bezug.
 
-</div>
+Mich interessiert, wie klar strukturierte technische Komponenten zusammenwirken und konkrete Probleme lösen können.
 
----
 
-## 01 — Profil
-
-### Deutsch
-Ich konzipiere und entwickle digitale Systeme, die Softwareentwicklung, Automatisierung und künstliche Intelligenz miteinander verbinden. Mein Fokus liegt auf durchdachter Systemarchitektur, zuverlässigen Schnittstellen, praktischen Automatisierungsabläufen und intelligenten Anwendungen.
-
-Technologie ist für mich nicht nur eine Sammlung einzelner Werkzeuge, sondern das Zusammenspiel klar strukturierter Komponenten, die gemeinsam reale Probleme lösen.
-
-### Arabic
 أعمل على تصميم وتطوير أنظمة رقمية تجمع بين هندسة البرمجيات والأتمتة والذكاء الاصطناعي. أركز على هندسة الأنظمة، وبناء واجهات برمجية موثوقة، وأتمتة سير العمل، وتطوير تطبيقات ذكية.
 
 التكنولوجيا بالنسبة لي ليست مجموعة أدوات منفصلة، بل منظومة من المكونات المترابطة التي تعمل معاً لحل مشكلات حقيقية.
 
 ---
 
-## 02 — Engineering Domains
+## Technical Focus
 
 | Bereich · المجال | Schwerpunkt · التركيز |
 |---|---|
@@ -44,7 +26,7 @@ Technologie ist für mich nicht nur eine Sammlung einzelner Werkzeuge, sondern d
 
 ---
 
-## 03 — AI Engineering
+## AI Engineering
 
 ### Multi-Agent Architecture
 
@@ -98,7 +80,7 @@ Vertiefung · للمزيد: [AI Engineering](./docs/ai-engineering.md) · [Multi
 
 ---
 
-## 04 — System Architecture
+## System Architecture
 
 ### Architekturprinzipien
 - **Software Architecture:** Klare Verantwortlichkeiten und modulare Komponenten. · مسؤوليات واضحة ومكونات مستقلة.
@@ -130,7 +112,7 @@ flowchart LR
 
 ---
 
-## 05 — Automation Engineering
+## Automation
 
 - **Workflow Automation:** Visuelle und codegestützte Prozessabläufe. · أتمتة العمليات بصرياً وبرمجياً.
 - **API Integration:** Verbindung unterschiedlicher Anwendungen und Dienste. · ربط التطبيقات والخدمات المختلفة.
@@ -157,7 +139,7 @@ flowchart LR
 
 ---
 
-## 06 — Projects Portfolio
+## Projects in the Repository
 
 ### AI Automation Stack
 **n8n · Agent Zero · ComfyUI · Docker**
@@ -186,7 +168,7 @@ flowchart LR
 
 [Projekt öffnen · فتح المشروع](./medcards-ai/README.md)
 
-### Backend & API Engineering
+### Backend and API Components
 **Python · FastAPI · SQLite**
 
 **Deutsch:** Das Repository enthält Backend- und Datenbankkomponenten, darunter einen API-Server und Workflow-Datenbankwerkzeuge. Sie werden als technische Bestandteile des vorhandenen Projekts gezeigt, nicht als separates veröffentlichtes Produkt.
@@ -197,7 +179,7 @@ flowchart LR
 
 ---
 
-## 07 — Technology Stack
+## Technologies Referenced in the Projects
 
 Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentationen referenziert. Dies ist eine Projektübersicht und keine pauschale Behauptung gleicher Produktionserfahrung in jedem Bereich.
 
@@ -216,7 +198,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-## 08 — Architecture & Engineering Practice
+## Engineering Approach
 
 - **Modularität · الوحدات المستقلة:** Komponenten mit klaren Aufgaben. · مكونات ذات مهام واضحة.
 - **Integration · التكامل:** Definierte Übergänge zwischen Diensten. · نقاط ربط واضحة بين الخدمات.
@@ -226,7 +208,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-## 09 — GitHub & Activity
+## Repository Activity
 
 **Deutsch:** Mein GitHub-Profil zeigt die tatsächlich veröffentlichten Repositories, Commit-Aktivität und Projektänderungen. Ich verwende bewusst keine manuell erfundenen Kennzahlen oder nicht verifizierten Aktivitätswerte.
 
@@ -236,9 +218,9 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-## 10 — Vision & Philosophy
+## Technical Perspective
 
-### Technology is not just code. It is intelligent problem solving.
+
 
 **Deutsch:** Technologie bedeutet für mich mehr als das Schreiben von Code. Sie bedeutet, Systeme zu entwerfen, Zusammenhänge zu erkennen und Ideen in zuverlässige, verständliche und nützliche Lösungen zu verwandeln.
 
@@ -246,11 +228,9 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-## 11 — Contact
+## Contact
 
 <div align="center">
-
-**EMAD HADID · DIGITALE EXZELLENZ**
 
 [WhatsApp · Direktkontakt](https://wa.me/4917656657466)  
 [GitHub · @emadhadid](https://github.com/emadhadid)
