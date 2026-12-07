@@ -11,7 +11,10 @@
 
 [WhatsApp · Direktkontakt](https://wa.me/4917656657466) · [GitHub · @emadhadid](https://github.com/emadhadid)
 
-**DEUTSCH · العربية**
+<p align="center">
+  <img alt="Deutsch" src="https://img.shields.io/badge/DEUTSCH-Red-D62828?style=for-the-badge&labelColor=FFFFFF&color=D62828" />
+  <img alt="العربية" src="https://img.shields.io/badge/العربية-Yellow-F2C94C?style=for-the-badge&labelColor=FFFFFF&color=F2C94C" />
+</p>
 
 </div>
 
@@ -19,10 +22,14 @@
 
 ## 01 — Profil | الملف الشخصي
 
+<p><img alt="Deutsch" src="https://img.shields.io/badge/DEUTSCH-D62828?style=flat-square&labelColor=D62828&color=D62828" /></p>
+
 ### Deutsch
 Ich konzipiere und entwickle digitale Systeme, die Softwareentwicklung, Automatisierung und künstliche Intelligenz miteinander verbinden. Mein Fokus liegt auf durchdachter Systemarchitektur, zuverlässigen Schnittstellen, praktischen Automatisierungsabläufen und intelligenten Anwendungen.
 
 Technologie ist für mich nicht nur eine Sammlung einzelner Werkzeuge, sondern das Zusammenspiel klar strukturierter Komponenten, die gemeinsam reale Probleme lösen.
+
+<p><img alt="العربية" src="https://img.shields.io/badge/العربية-F2C94C?style=flat-square&labelColor=F2C94C&color=F2C94C" /></p>
 
 ### العربية
 أعمل على تصميم وتطوير أنظمة رقمية تجمع بين هندسة البرمجيات والأتمتة والذكاء الاصطناعي. أركز على هندسة الأنظمة، وبناء واجهات برمجية موثوقة، وأتمتة سير العمل، وتطوير تطبيقات ذكية.
