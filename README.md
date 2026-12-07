@@ -271,12 +271,5 @@ Das GitHub-Profil dokumentiert veröffentlichte Repositories, Commit-Aktivität 
 
 Im Mittelpunkt stehen durchdachte Systementwürfe, das Verständnis technischer Zusammenhänge und die Umsetzung von Ideen in zuverlässige, verständliche und nützliche Lösungen.
 
----
-
-## Contact
-
-[WhatsApp](https://wa.me/4917656657466) · [GitHub](https://github.com/emadhadid)
-
----
 
 <sub>Projektbezogene Dokumentation, Lizenzen und ursprüngliche Quellenangaben bleiben erhalten.</sub>
