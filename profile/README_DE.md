@@ -23,4 +23,4 @@ Ich konzipiere und entwickle digitale Systeme, die Softwareentwicklung, Automati
 
 > Technologie ist nicht nur Code. Sie ist intelligentes Problemlösen.
 
-[Website](https://emadhadid.de) · [GitHub](https://github.com/emadhadid)
+[WhatsApp](https://wa.me/4917656657466) · [GitHub](https://github.com/emadhadid)
