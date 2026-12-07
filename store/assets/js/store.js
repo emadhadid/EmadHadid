@@ -10,14 +10,16 @@ n8n:["n8n Workflow Collection","مجموعة من أمثلة سير العمل �
 medcards:["MEDCARDS.AI","تصور لمرافق تعليمي مدعوم بالذكاء الاصطناعي للتعليم الطبي والحالات السريرية التكيفية.","تصف الفكرة تعلماً مخصصاً مع ملاحظات واقتراحات لخطوات التعلم التالية.","وثائق ومخططات SQL وتعليمات وإعدادات المشروع.","التعليم الطبي · تقنيات التعليم · شركاء التطوير","يُعرض المشروع كمفهوم قيد التطوير وليس منصة مكتملة. المحتوى الطبي يحتاج مراجعة مختصين."]
 }};
 let lang="de";
+try{const savedLang=localStorage.getItem("store-language");if(savedLang==="ar"||savedLang==="de")lang=savedLang}catch(e){}
 const $=s=>document.querySelector(s);
 const ui={
-de:{collection:"THE COLLECTION",about:"EINFACH UND DIREKT",contact:"LET'S TALK",status:["SETUP / PRÜFUNG","QUELLENHINWEIS","IN ENTWICKLUNG"],back:"Alle Projekte",labels:["Projektüberblick","Zweck und Nutzen","Enthaltene Elemente","Geeignet für","Preis auf Anfrage"],note:"Wichtiger Hinweis",hello:"Hallo Emad, ich interessiere mich für ",menu:"Menü öffnen"},
-ar:{collection:"مجموعة المشاريع",about:"ببساطة ووضوح",contact:"لنتحدث",status:["الإعداد والمراجعة","ملاحظة حول المصدر","قيد التطوير"],back:"كل المشاريع",labels:["نبذة عن المشروع","الهدف والفائدة","العناصر الموجودة","الفئة المناسبة","السعر عند الطلب"],note:"ملاحظة مهمة",hello:"مرحباً عماد، أود الاستفسار عن ",menu:"فتح القائمة"}
+de:{collection:"THE COLLECTION",about:"EINFACH UND DIREKT",contact:"LET'S TALK",status:["SETUP / PRÜFUNG","QUELLENHINWEIS","IN ENTWICKLUNG"],back:"Alle Projekte",labels:["Projektüberblick","Zweck und Nutzen","Enthaltene Elemente","Geeignet für","Nächste Schritte"],note:"Wichtiger Hinweis",hello:"Hallo Emad, ich interessiere mich für ",menu:"Menü öffnen"},
+ar:{collection:"مجموعة المشاريع",about:"ببساطة ووضوح",contact:"لنتحدث",status:["الإعداد والمراجعة","ملاحظة حول المصدر","قيد التطوير"],back:"كل المشاريع",labels:["نبذة عن المشروع","الهدف والفائدة","العناصر الموجودة","الفئة المناسبة","الخطوات التالية"],note:"ملاحظة مهمة",hello:"مرحباً عماد، أود الاستفسار عن ",menu:"فتح القائمة"}
 };
 function setLang(){
 document.documentElement.lang=lang;
 document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+try{localStorage.setItem("store-language",lang)}catch(e){}
 document.querySelectorAll("[data-de]").forEach(e=>e.innerHTML=e.dataset[lang]);
 document.querySelectorAll("[data-de-placeholder]").forEach(e=>e.placeholder=e.dataset[lang+"Placeholder"]);
 if($("#lang"))$("#lang").textContent=lang==="de"?"العربية":"Deutsch";
