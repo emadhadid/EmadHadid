@@ -2,11 +2,11 @@
 
 <div align="center">
 
-![n8n Workflows](https://img.shields.io/badge/n8n-Workflows-orange?style=for-the-badge&logo=n8n)
-![Workflows](https://img.shields.io/badge/Workflows-4343+-blue?style=for-the-badge)
-![Integrations](https://img.shields.io/badge/Integrations-365+-green?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/zie619)
+![n8n Workflows](https://img.shields.io/badge/n8n-Workflows-30363d?style=for-the-badge&logo=n8n&logoColor=white)
+![Workflows](https://img.shields.io/badge/Workflows-4343+-30363d?style=for-the-badge)
+![Integrations](https://img.shields.io/badge/Integrations-365+-30363d?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-30363d?style=for-the-badge)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-30363d?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/zie619)
 
 ### The Ultimate Collection of n8n Automation Workflows
 
@@ -14,7 +14,7 @@
 
 </div>
 
-## What's New
+## 🟦 What's New
 
 ### Latest Updates (November 2025)
 - **Enhanced Security**: Full security audit completed, all CVEs resolved
@@ -25,7 +25,7 @@
 
 ---
 
-## Quick Access
+## 🟩 Quick Access
 
 ### Use Online (No Installation)
 Visit **[zie619.github.io/n8n-workflows](https://zie619.github.io/n8n-workflows)** for instant access to:
@@ -36,7 +36,7 @@ Visit **[zie619.github.io/n8n-workflows](https://zie619.github.io/n8n-workflows)
 
 ---
 
-## Features
+## 🟪 Features
 
 <table>
 <tr>
@@ -65,7 +65,7 @@ Visit **[zie619.github.io/n8n-workflows](https://zie619.github.io/n8n-workflows)
 
 ---
 
-## Local Installation
+## 🟨 Local Installation
 
 ### Prerequisites
 - Python 3.9+
@@ -100,7 +100,7 @@ docker run -p 8000:8000 n8n-workflows
 
 ---
 
-## Documentation
+## 🟦 Documentation
 
 ### API Endpoints
 
@@ -122,7 +122,7 @@ docker run -p 8000:8000 n8n-workflows
 
 ---
 
-## Architecture
+## 🟩 Architecture
 
 ```mermaid
 graph LR
@@ -143,7 +143,7 @@ graph LR
 
 ---
 
-## Repository Structure
+## 🟪 Repository Structure
 
 ```
 n8n-workflows/
@@ -160,7 +160,7 @@ n8n-workflows/
 
 ---
 
-## Contributing
+## 🟨 Contributing
 
 We love contributions! Here's how you can help:
 
@@ -192,7 +192,7 @@ git push origin feature/amazing-feature
 
 ---
 
-## Security
+## 🟥 Security
 
 ### Security Features
 - Path traversal protection
@@ -208,19 +208,19 @@ Please report security vulnerabilities to the maintainers via [Security Advisory
 
 ---
 
-## License
+## 🟦 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## Support
+## 🟩 Support
 
 If you find this project helpful, please consider:
 
 <div align="center">
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/zie619)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-30363d?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/zie619)
 [![Star on GitHub](https://img.shields.io/badge/Star%20on%20GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Zie619/n8n-workflows)
 
 </div>
