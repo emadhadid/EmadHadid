@@ -23,7 +23,7 @@ Im Mittelpunkt stehen klar strukturierte technische Komponenten, ihr Zusammenspi
 
 ### Multi-Agent Architecture
 
-**Deutsch:** Das folgende Schaubild ist ein Architekturmodell. Es behauptet nicht, dass alle dargestellten Agenten bereits als ausführbare Komponenten in diesem Repository implementiert sind.
+Das folgende Schaubild ist ein Architekturmodell. Es behauptet nicht, dass alle dargestellten Agenten bereits als ausführbare Komponenten in diesem Repository implementiert sind.
 
 ```mermaid
 flowchart TD
@@ -63,7 +63,7 @@ flowchart TD
 ```
 
 ### Agent Communication
-**Deutsch:** Die Kommunikation sollte über klar definierte Aufgaben, strukturierte Ergebnisse, gemeinsame Kontextregeln und nachvollziehbare Übergaben erfolgen.
+Die Kommunikation sollte über klar definierte Aufgaben, strukturierte Ergebnisse, gemeinsame Kontextregeln und nachvollziehbare Übergaben erfolgen.
 
 Vertiefung: [AI Engineering](./docs/ai-engineering.md) · [Multi-Agent Systems](./docs/multi-agent-systems.md)
 
@@ -83,7 +83,7 @@ Vertiefung: [AI Engineering](./docs/ai-engineering.md) · [Multi-Agent Systems](
 ### System Flow
 ```mermaid
 flowchart LR
- U[Benutzer / ] --> UI[Web- oder App-Oberfläche]
+ U[Benutzer] --> UI[Web- oder App-Oberfläche]
  UI --> API[Backend / API]
  API --> DB[(Datenbank)]
  API --> S[Interne Dienste]
@@ -93,7 +93,51 @@ flowchart LR
  API --> UI
 ```
 
-**Deutsch:** Allgemeines Integrationsmuster; die konkrete Umsetzung hängt vom jeweiligen Projekt ab.
+Allgemeines Integrationsmuster; die konkrete Umsetzung hängt vom jeweiligen Projekt ab.
+
+### Microservices Reference Architecture
+
+Das Architekturmodell zeigt die Trennung von Zugriffsschicht, Fachdiensten, Datenhaltung und Observability.
+
+```mermaid
+flowchart TB
+    C[Client Apps] -->|HTTPS| G[API Gateway]
+    G --> A[Identity & Policy]
+    G --> O[Order Service]
+    G --> P[Product Service]
+    G --> B[Billing Service]
+    O --> OD[(Orders DB)]
+    P --> R[(Redis Cache)]
+    B --> BD[(Billing DB)]
+    O --> E[Event Bus]
+    P --> E
+    B --> E
+    E --> N[Notifications]
+    E --> D[Data Platform]
+    O -. telemetry .-> M[Logs · Metrics · Traces]
+    P -. telemetry .-> M
+    B -. telemetry .-> M
+```
+
+### Cloud Delivery & CI/CD
+
+Ein durchgängiger Bereitstellungsablauf mit Qualitätsprüfungen, Artefaktverwaltung und kontrollierter Freigabe.
+
+```mermaid
+flowchart LR
+    S[Source Control] --> T[Tests]
+    T --> Q[Quality & Security Scan]
+    Q -->|Pass| B[Build Image]
+    Q -->|Fail| X[Feedback]
+    B --> R[Container Registry]
+    R --> ST[Deploy to Staging]
+    ST --> V[Smoke & Integration Tests]
+    V -->|Pass| AP[Release Approval]
+    V -->|Fail| RB[Rollback]
+    AP --> PR[Production Deployment]
+    PR --> O[Monitoring]
+    O -->|Regression| RB
+```
 
 [System Architecture](./docs/system-architecture.md)
 
@@ -118,7 +162,30 @@ flowchart LR
  C --> O[Output]
 ```
 
-**Deutsch:** Der vorhandene n8n-Projektbereich enthält eine Workflow-Sammlung sowie Such- und API-Komponenten. Die ursprüngliche Projektdokumentation und Attribution bleiben erhalten.
+Der vorhandene n8n-Projektbereich enthält eine Workflow-Sammlung sowie Such- und API-Komponenten. Die ursprüngliche Projektdokumentation und Attribution bleiben erhalten.
+
+### Resilient Event-Driven Automation
+
+Dieses Muster ergänzt Workflow-Automatisierung um Entkopplung, Wiederholungslogik und Fehlerbehandlung.
+
+```mermaid
+flowchart TD
+    E[Business Event] --> W[Webhook Entry]
+    W --> I[Validate & Identify]
+    I --> K{Idempotency Check}
+    K -->|Duplicate| SK[Skip Safely]
+    K -->|New Event| Q[(Message Queue)]
+    Q --> O[Workflow Orchestrator]
+    O --> X[Service / AI / API Tasks]
+    X --> V{Result Valid?}
+    V -->|Yes| DB[(Persist Result)]
+    V -->|Retryable Error| RT[Retry with Backoff]
+    RT --> O
+    V -->|Permanent Error| DLQ[(Dead Letter Queue)]
+    DB --> N[Notify / Next Event]
+    O -. execution logs .-> L[Audit & Observability]
+    DLQ -. alert .-> L
+```
 
 [Automation Engineering](./docs/automation.md) · [n8n Project Documentation](./README_PROJECT.md)
 
@@ -129,28 +196,28 @@ flowchart LR
 ### AI Automation Stack
 **n8n · Agent Zero · ComfyUI · Docker**
 
-**Deutsch:** Eine dokumentierte lokale Automatisierungsumgebung, die Workflow-Automatisierung, eine Agent-Laufzeitumgebung und Bildgenerierungsdienste in einem gemeinsamen Stack zusammenführt. Die Dokumentation enthält Startanleitungen, Dienstübersicht und Beispiel-Workflows.
+Eine dokumentierte lokale Automatisierungsumgebung, die Workflow-Automatisierung, eine Agent-Laufzeitumgebung und Bildgenerierungsdienste in einem gemeinsamen Stack zusammenführt. Die Dokumentation enthält Startanleitungen, Dienstübersicht und Beispiel-Workflows.
 
 [Projekt öffnen](./ai-stack/README.md)
 
 ### n8n Workflow Collection
 **Workflow Automation · Integrations · Search**
 
-**Deutsch:** Eine umfangreiche Sammlung von n8n-Workflows mit Such-, Datenbank- und API-Komponenten. Die ursprünglichen Projektinformationen, Lizenzhinweise und Quellenangaben sind separat bewahrt.
+Eine umfangreiche Sammlung von n8n-Workflows mit Such-, Datenbank- und API-Komponenten. Die ursprünglichen Projektinformationen, Lizenzhinweise und Quellenangaben sind separat bewahrt.
 
 [Workflows ansehen](./workflows/) · [Originaldokumentation](./README_PROJECT.md)
 
 ### MEDCARDS.AI
 **Next.js · Supabase · Claude AI**
 
-**Deutsch:** Ein dokumentiertes Konzept für eine KI-gestützte Lernplattform zur Vorbereitung auf medizinische Fachprüfungen. Beschrieben werden adaptive klinische Fälle, persönliches Feedback und ein KI-Lernbegleiter.
+Ein dokumentiertes Konzept für eine KI-gestützte Lernplattform zur Vorbereitung auf medizinische Fachprüfungen. Beschrieben werden adaptive klinische Fälle, persönliches Feedback und ein KI-Lernbegleiter.
 
 [Projekt öffnen](./medcards-ai/README.md)
 
 ### Backend and API Components
 **Python · FastAPI · SQLite**
 
-**Deutsch:** Das Repository enthält Backend- und Datenbankkomponenten, darunter einen API-Server und Workflow-Datenbankwerkzeuge. Sie werden als technische Bestandteile des vorhandenen Projekts gezeigt, nicht als separates veröffentlichtes Produkt.
+Das Repository enthält Backend- und Datenbankkomponenten, darunter einen API-Server und Workflow-Datenbankwerkzeuge. Sie werden als technische Bestandteile des vorhandenen Projekts gezeigt, nicht als separates veröffentlichtes Produkt.
 
 [API Server](./api_server.py) · [Workflow Database](./workflow_db.py)
 
@@ -185,7 +252,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ## Repository Activity
 
-**Deutsch:** Das GitHub-Profil dokumentiert veröffentlichte Repositories, Commit-Aktivität und Projektänderungen. Es werden keine manuell erstellten oder nicht verifizierten Kennzahlen verwendet.
+Das GitHub-Profil dokumentiert veröffentlichte Repositories, Commit-Aktivität und Projektänderungen. Es werden keine manuell erstellten oder nicht verifizierten Kennzahlen verwendet.
 
 [GitHub Profile](https://github.com/emadhadid) · [Repositories](https://github.com/emadhadid?tab=repositories) · [Contributions](https://github.com/emadhadid?tab=overview)
 
@@ -193,7 +260,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ## Technical Perspective
 
-**Deutsch:** Im Mittelpunkt stehen durchdachte Systementwürfe, das Verständnis technischer Zusammenhänge und die Umsetzung von Ideen in zuverlässige, verständliche und nützliche Lösungen.
+Im Mittelpunkt stehen durchdachte Systementwürfe, das Verständnis technischer Zusammenhänge und die Umsetzung von Ideen in zuverlässige, verständliche und nützliche Lösungen.
 
 ---
 
