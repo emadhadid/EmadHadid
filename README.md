@@ -1,4 +1,4 @@
-<!-- Emad Hadid | Deutsch + العربية -->
+<!-- Emad Hadid | German and Arabic profile -->
 <div align="center">
 
 # EMAD HADID
@@ -11,27 +11,27 @@
 
 [WhatsApp · Direktkontakt](https://wa.me/4917656657466) · [GitHub · @emadhadid](https://github.com/emadhadid)
 
-**DEUTSCH · العربية**
+
 
 </div>
 
 ---
 
-## 01 — Profil | الملف الشخصي
+## 01 — Profil
 
 ### Deutsch
 Ich konzipiere und entwickle digitale Systeme, die Softwareentwicklung, Automatisierung und künstliche Intelligenz miteinander verbinden. Mein Fokus liegt auf durchdachter Systemarchitektur, zuverlässigen Schnittstellen, praktischen Automatisierungsabläufen und intelligenten Anwendungen.
 
 Technologie ist für mich nicht nur eine Sammlung einzelner Werkzeuge, sondern das Zusammenspiel klar strukturierter Komponenten, die gemeinsam reale Probleme lösen.
 
-### العربية
+### Arabic
 أعمل على تصميم وتطوير أنظمة رقمية تجمع بين هندسة البرمجيات والأتمتة والذكاء الاصطناعي. أركز على هندسة الأنظمة، وبناء واجهات برمجية موثوقة، وأتمتة سير العمل، وتطوير تطبيقات ذكية.
 
 التكنولوجيا بالنسبة لي ليست مجموعة أدوات منفصلة، بل منظومة من المكونات المترابطة التي تعمل معاً لحل مشكلات حقيقية.
 
 ---
 
-## 02 — Engineering Domains | مجالات العمل الهندسي
+## 02 — Engineering Domains
 
 | Bereich · المجال | Schwerpunkt · التركيز |
 |---|---|
@@ -44,9 +44,9 @@ Technologie ist für mich nicht nur eine Sammlung einzelner Werkzeuge, sondern d
 
 ---
 
-## 03 — AI Engineering | هندسة الذكاء الاصطناعي
+## 03 — AI Engineering
 
-### Multi-Agent Architecture | معمارية الوكلاء المتعددين
+### Multi-Agent Architecture
 
 **Deutsch:** Das folgende Schaubild ist ein Architekturmodell. Es behauptet nicht, dass alle dargestellten Agenten bereits als ausführbare Komponenten in diesem Repository implementiert sind.
 
@@ -76,7 +76,7 @@ flowchart TD
 - **Memory & Context:** Stellt relevanten Kontext kontrolliert bereit. · يوفر السياق المناسب بصورة منظمة.
 - **Tools & APIs:** Verbinden Agenten mit externen Diensten. · تربط الوكلاء بالخدمات الخارجية.
 
-### Agent Lifecycle | دورة حياة الوكيل
+### Agent Lifecycle
 
 ```mermaid
 flowchart TD
@@ -89,7 +89,7 @@ flowchart TD
     F -->|Freigabe| G[Ergebnis übergeben<br/>تسليم النتيجة]
 ```
 
-### Agent Communication | التواصل بين الوكلاء
+### Agent Communication
 **Deutsch:** Die Kommunikation sollte über klar definierte Aufgaben, strukturierte Ergebnisse, gemeinsame Kontextregeln und nachvollziehbare Übergaben erfolgen.
 
 **العربية:** يجب أن يعتمد التواصل بين الوكلاء على مهام محددة، ونتائج منظمة، وقواعد واضحة للسياق، وتسليم يمكن تتبعه ومراجعته.
@@ -98,9 +98,9 @@ Vertiefung · للمزيد: [AI Engineering](./docs/ai-engineering.md) · [Multi
 
 ---
 
-## 04 — System Architecture | هندسة الأنظمة
+## 04 — System Architecture
 
-### Architekturprinzipien | المبادئ المعمارية
+### Architekturprinzipien
 - **Software Architecture:** Klare Verantwortlichkeiten und modulare Komponenten. · مسؤوليات واضحة ومكونات مستقلة.
 - **Backend Engineering:** Serverseitige Logik und Datenverarbeitung. · منطق الخادم ومعالجة البيانات.
 - **API Architecture:** Definierte Schnittstellen zwischen Anwendungen. · واجهات واضحة بين التطبيقات.
@@ -109,7 +109,7 @@ Vertiefung · للمزيد: [AI Engineering](./docs/ai-engineering.md) · [Multi
 - **Security:** Sichere Konfiguration, Geheimnisverwaltung und Eingabevalidierung. · إعدادات آمنة وإدارة الأسرار والتحقق من المدخلات.
 - **Integration:** Verbindung interner Komponenten und externer Dienste. · ربط المكونات الداخلية والخدمات الخارجية.
 
-### System Flow | تدفق النظام
+### System Flow
 ```mermaid
 flowchart LR
     U[Benutzer / المستخدم] --> UI[Web- oder App-Oberfläche]
@@ -130,7 +130,7 @@ flowchart LR
 
 ---
 
-## 05 — Automation Engineering | هندسة الأتمتة
+## 05 — Automation Engineering
 
 - **Workflow Automation:** Visuelle und codegestützte Prozessabläufe. · أتمتة العمليات بصرياً وبرمجياً.
 - **API Integration:** Verbindung unterschiedlicher Anwendungen und Dienste. · ربط التطبيقات والخدمات المختلفة.
@@ -139,7 +139,7 @@ flowchart LR
 - **AI-Powered Automation:** Einbindung intelligenter Dienste in Abläufe. · دمج الخدمات الذكية ضمن سير العمل.
 - **Data Processing:** Strukturierung und Weitergabe von Informationen. · تنظيم البيانات وتمريرها بين المكونات.
 
-### Workflow Model | نموذج سير العمل
+### Workflow Model
 ```mermaid
 flowchart LR
     T[Trigger<br/>حدث البدء] --> I[Input<br/>المدخلات]
@@ -157,7 +157,7 @@ flowchart LR
 
 ---
 
-## 06 — Projects Portfolio | معرض المشاريع
+## 06 — Projects Portfolio
 
 ### AI Automation Stack
 **n8n · Agent Zero · ComfyUI · Docker**
@@ -197,7 +197,7 @@ flowchart LR
 
 ---
 
-## 07 — Technology Stack | التقنيات
+## 07 — Technology Stack
 
 Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentationen referenziert. Dies ist eine Projektübersicht und keine pauschale Behauptung gleicher Produktionserfahrung in jedem Bereich.
 
@@ -216,7 +216,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-## 08 — Architecture & Engineering Practice | الممارسات الهندسية
+## 08 — Architecture & Engineering Practice
 
 - **Modularität · الوحدات المستقلة:** Komponenten mit klaren Aufgaben. · مكونات ذات مهام واضحة.
 - **Integration · التكامل:** Definierte Übergänge zwischen Diensten. · نقاط ربط واضحة بين الخدمات.
@@ -226,7 +226,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-## 09 — GitHub & Activity | GitHub والنشاط
+## 09 — GitHub & Activity
 
 **Deutsch:** Mein GitHub-Profil zeigt die tatsächlich veröffentlichten Repositories, Commit-Aktivität und Projektänderungen. Ich verwende bewusst keine manuell erfundenen Kennzahlen oder nicht verifizierten Aktivitätswerte.
 
@@ -236,7 +236,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-## 10 — Vision & Philosophy | الرؤية والفلسفة
+## 10 — Vision & Philosophy
 
 ### Technology is not just code. It is intelligent problem solving.
 
@@ -246,7 +246,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-## 11 — Contact | التواصل
+## 11 — Contact
 
 <div align="center">
 
