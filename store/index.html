@@ -65,15 +65,15 @@ section{padding-block:82px}.section-top{display:flex;justify-content:space-betwe
 <p class="result-count" id="result-count" aria-live="polite">3 Projekte</p>
 </div>
 <div class="cards" id="project-grid">
-<article class="card" data-category="automation" data-search="ai automation stack n8n agent zero comfyui automatisierung ki workflow agenten bildgenerierung">
+<article class="card" data-category="automation" data-search="ai automation stack n8n agent zero comfyui automatisierung ki workflow agenten bildgenerierung الذكاء الاصطناعي أتمتة سير العمل وكلاء توليد الصور">
 <div class="art art-stack"><div class="art-mark">AI</div><span class="art-caption">Automation stack</span></div>
 <div class="cbody"><span class="status" style="--status:#e4a32b"><span class="de">Technischer Aufbau / Prüfung</span><span class="ar">إعداد تقني ومراجعة</span></span><h3>AI Automation Stack</h3><p><span class="de">Eine technische Umgebung, die n8n, Agent Zero und ComfyUI als Ausgangspunkt für Automatisierungs-, Agenten- und Bildgenerierungs-Workflows verbindet.</span><span class="ar">بيئة تقنية تجمع n8n وAgent Zero وComfyUI كنقطة انطلاق للأتمتة ووكلاء الذكاء الاصطناعي وتوليد الصور.</span></p><div class="meta"><span>n8n</span><span>Agent Zero</span><span>ComfyUI</span></div><div class="card-actions"><a class="more" href="product.html?id=stack"><span class="de">Projekt ansehen</span><span class="ar">تفاصيل المشروع</span></a><a class="text-link" href="product.html?id=stack"><span class="de">Details →</span><span class="ar">التفاصيل ←</span></a></div></div>
 </article>
-<article class="card" data-category="automation" data-search="n8n workflow collection workflows sammlung beispiele integrations automations automatisierung">
+<article class="card" data-category="automation" data-search="n8n workflow collection workflows sammlung beispiele integrations automations automatisierung سير العمل تدفقات أمثلة تكاملات أتمتة">
 <div class="art art-n8n"><div class="art-mark">n8n</div><span class="art-caption">Workflow library</span></div>
 <div class="cbody"><span class="status" style="--status:#e27d70"><span class="de">Quellen- und Rechteprüfung</span><span class="ar">مراجعة المصادر والحقوق</span></span><h3>n8n Workflow Collection</h3><p><span class="de">Eine Sammlung von Workflow-Beispielen, die als Orientierung und Lernbasis für eigene Automatisierungen dienen kann.</span><span class="ar">مجموعة أمثلة لسير العمل تساعد على استكشاف أفكار الأتمتة وبناء تدفقات خاصة بك.</span></p><div class="meta"><span>n8n</span><span>Workflows</span><span>Integrationen</span></div><div class="card-actions"><a class="more" href="product.html?id=n8n"><span class="de">Projekt ansehen</span><span class="ar">تفاصيل المشروع</span></a><a class="text-link" href="product.html?id=n8n"><span class="de">Details →</span><span class="ar">التفاصيل ←</span></a></div></div>
 </article>
-<article class="card" data-category="ai" data-search="medcards ai medizin medizinische ausbildung lernen klinische fälle education edtech">
+<article class="card" data-category="ai" data-search="medcards ai medizin medizinische ausbildung lernen klinische fälle education edtech طبي الطب التعليم الطبي حالات سريرية تعلم تعليمي">
 <div class="art art-med"><div class="art-mark">MC</div><span class="art-caption">AI learning concept</span></div>
 <div class="cbody"><span class="status" style="--status:#42b99a"><span class="de">Konzept / in Entwicklung</span><span class="ar">تصوّر / قيد التطوير</span></span><h3>MEDCARDS.AI</h3><p><span class="de">Das Konzept eines KI-gestützten Lernbegleiters für die medizinische Ausbildung mit adaptiven klinischen Fällen und personalisiertem Feedback.</span><span class="ar">تصوّر لمساعد تعلّم مدعوم بالذكاء الاصطناعي للتعليم الطبي، مع حالات سريرية تكيفية وملاحظات تعليمية مخصصة.</span></p><div class="meta"><span>Medical Education</span><span>AI</span><span>EdTech</span></div><div class="card-actions"><a class="more" href="product.html?id=medcards"><span class="de">Projekt ansehen</span><span class="ar">تفاصيل المشروع</span></a><a class="text-link" href="product.html?id=medcards"><span class="de">Details →</span><span class="ar">التفاصيل ←</span></a></div></div>
 </article>
@@ -132,7 +132,7 @@ const empty=document.getElementById('empty-state');
 let active='all';
 function filterProjects(){const q=(search.value||'').trim().toLocaleLowerCase(lang);let visible=0;cards.forEach(card=>{const category=card.dataset.category;const hay=(card.dataset.search+' '+card.innerText).toLocaleLowerCase(lang);const match=(active==='all'||category===active)&&(!q||hay.includes(q));card.hidden=!match;if(match)visible++});count.textContent=lang==='de'?visible+' von '+cards.length+' Projekten angezeigt':visible+' من '+cards.length+' مشاريع معروضة';empty.classList.toggle('show',visible===0)}
 chips.forEach(chip=>chip.addEventListener('click',()=>{active=chip.dataset.filter;chips.forEach(c=>c.setAttribute('aria-pressed',String(c===chip)));filterProjects()}));
-search.addEventListener('input',filterProjects);
+search.addEventListener('input',()=>{active='all';chips.forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.filter==='all')));filterProjects()});
 document.getElementById('year').textContent=new Date().getFullYear();
 setLang(lang);
 })();
