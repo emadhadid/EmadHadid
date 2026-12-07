@@ -23,4 +23,4 @@
 
 > التكنولوجيا ليست مجرد أكواد، بل هي حل ذكي للمشكلات.
 
-[الموقع الشخصي](https://emadhadid.de) · [GitHub](https://github.com/emadhadid)
+[واتساب مباشر](https://wa.me/4917656657466) · [GitHub](https://github.com/emadhadid)

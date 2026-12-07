@@ -9,7 +9,7 @@
 
 *Engineering Intelligence. Building the Future.*
 
-[Website · emadhadid.de](https://emadhadid.de) · [GitHub · @emadhadid](https://github.com/emadhadid)
+[WhatsApp · Direktkontakt](https://wa.me/4917656657466) · [GitHub · @emadhadid](https://github.com/emadhadid)
 
 **DEUTSCH · العربية**
 
@@ -252,7 +252,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 **EMAD HADID · DIGITALE EXZELLENZ**
 
-[Website · emadhadid.de](https://emadhadid.de)  
+[WhatsApp · Direktkontakt](https://wa.me/4917656657466)  
 [GitHub · @emadhadid](https://github.com/emadhadid)
 
 </div>
