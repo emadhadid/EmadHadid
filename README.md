@@ -1,28 +1,21 @@
-
 ## Profile
 
+Schwerpunkte sind die Konzeption digitaler Systeme an der Schnittstelle von Softwareentwicklung, Automatisierung und künstlicher Intelligenz. Dazu gehören Systemarchitektur, Schnittstellen, automatisierte Abläufe und KI-gestützte Anwendungen.
 
-Ich beschäftige mich mit der Konzeption und Entwicklung digitaler Systeme, die Softwareentwicklung, Automatisierung und künstliche Intelligenz miteinander verbinden. Dabei arbeite ich insbesondere an Systemarchitektur, Schnittstellen, Automatisierungsabläufen und Anwendungen mit KI-Bezug.
-
-Mich interessiert, wie klar strukturierte technische Komponenten zusammenwirken und konkrete Probleme lösen können.
-
-
-أعمل على تصميم وتطوير أنظمة رقمية تجمع بين هندسة البرمجيات والأتمتة والذكاء الاصطناعي. أركز على هندسة الأنظمة، وبناء واجهات برمجية موثوقة، وأتمتة سير العمل، وتطوير تطبيقات ذكية.
-
-التكنولوجيا بالنسبة لي ليست مجموعة أدوات منفصلة، بل منظومة من المكونات المترابطة التي تعمل معاً لحل مشكلات حقيقية.
+Im Mittelpunkt stehen klar strukturierte technische Komponenten, ihr Zusammenspiel und die Lösung konkreter Anforderungen.
 
 ---
 
 ## Technical Focus
 
-| Bereich · المجال | Schwerpunkt · التركيز |
+| Bereich | Schwerpunkt |
 |---|---|
-| **AI Engineering · هندسة الذكاء الاصطناعي** | KI-Anwendungen, Agent-Runtimes und Integration intelligenter Dienste · تطبيقات الذكاء الاصطناعي وربط الخدمات الذكية |
-| **Multi-Agent Systems · الأنظمة متعددة الوكلاء** | Architekturmodelle, Rollenverteilung, Koordination und Validierung · المعمارية وتوزيع الأدوار والتنسيق والتحقق |
-| **Automation Engineering · هندسة الأتمتة** | n8n, Workflows, Webhooks und API-Integrationen · سير العمل وواجهات الربط والأتمتة |
-| **Backend & APIs · الأنظمة الخلفية** | Python, FastAPI, REST-Schnittstellen und Datenverarbeitung · تطوير الخوادم وواجهات REST ومعالجة البيانات |
-| **System Architecture · هندسة الأنظمة** | Container, Datenbanken, Deployment und Systemintegration · الحاويات وقواعد البيانات والنشر وتكامل الأنظمة |
-| **Application Engineering · تطوير التطبيقات** | Dokumentierte Web- und Android-Projekte · مشاريع الويب وأندرويد الموثقة |
+| **AI Engineering** | KI-Anwendungen, Agent-Runtimes und Integration intelligenter Dienste |
+| **Multi-Agent Systems** | Architekturmodelle, Rollenverteilung, Koordination und Validierung |
+| **Automation Engineering** | n8n, Workflows, Webhooks und API-Integrationen |
+| **Backend & APIs** | Python, FastAPI, REST-Schnittstellen und Datenverarbeitung |
+| **System Architecture** | Container, Datenbanken, Deployment und Systemintegration |
+| **Application Engineering** | Dokumentierte Web- und Android-Projekte |
 
 ---
 
@@ -32,108 +25,100 @@ Mich interessiert, wie klar strukturierte technische Komponenten zusammenwirken 
 
 **Deutsch:** Das folgende Schaubild ist ein Architekturmodell. Es behauptet nicht, dass alle dargestellten Agenten bereits als ausführbare Komponenten in diesem Repository implementiert sind.
 
-**العربية:** المخطط التالي تصور معماري لنظام متعدد الوكلاء، ولا يعني أن جميع الوكلاء الظاهرين منفذون حالياً كوحدات تشغيل فعلية في هذا المستودع.
-
 ```mermaid
 flowchart TD
-    U[User Request] --> S[Supervisor Agent]
-    S --> R[Research Agent]
-    S --> P[Planning Agent]
-    P --> E[Execution Agent]
-    R --> M[(Shared Memory / Context)]
-    P --> M
-    E --> V[Validation Agent]
-    V -->|Needs revision| P
-    V -->|Approved| O[Final Result]
-    T[Tools & APIs] <--> E
-    T <--> R
+ U[User Request] --> S[Supervisor Agent]
+ S --> R[Research Agent]
+ S --> P[Planning Agent]
+ P --> E[Execution Agent]
+ R --> M[(Shared Memory / Context)]
+ P --> M
+ E --> V[Validation Agent]
+ V -->|Needs revision| P
+ V -->|Approved| O[Final Result]
+ T[Tools & APIs] <--> E
+ T <--> R
 ```
 
-**Agent-Rollen · أدوار الوكلاء**
-- **Supervisor Agent:** Koordiniert Aufgaben und Teilaufgaben. · ينسق المهمة ويوزع المهام الفرعية.
-- **Research Agent:** Sammelt und strukturiert Informationen. · يجمع المعلومات وينظمها.
-- **Planning Agent:** Erstellt einen nachvollziehbaren Plan. · يضع خطة تنفيذ واضحة.
-- **Execution Agent:** Führt freigegebene Schritte und Tool-Aufrufe aus. · ينفذ الخطوات المعتمدة ويستخدم الأدوات.
-- **Validation Agent:** Prüft Ergebnisse und fordert bei Bedarf Korrekturen an. · يراجع النتائج ويحدد ما يحتاج إلى تصحيح.
-- **Memory & Context:** Stellt relevanten Kontext kontrolliert bereit. · يوفر السياق المناسب بصورة منظمة.
-- **Tools & APIs:** Verbinden Agenten mit externen Diensten. · تربط الوكلاء بالخدمات الخارجية.
+**Agent-Rollen**
+- **Supervisor Agent:** Koordiniert Aufgaben und Teilaufgaben.
+- **Research Agent:** Sammelt und strukturiert Informationen.
+- **Planning Agent:** Erstellt einen nachvollziehbaren Plan.
+- **Execution Agent:** Führt freigegebene Schritte und Tool-Aufrufe aus.
+- **Validation Agent:** Prüft Ergebnisse und fordert bei Bedarf Korrekturen an.
+- **Memory & Context:** Stellt relevanten Kontext kontrolliert bereit.
+- **Tools & APIs:** Verbinden Agenten mit externen Diensten.
 
 ### Agent Lifecycle
 
 ```mermaid
 flowchart TD
-    A[Aufgabe empfangen<br/>استقبال المهمة] --> B[Anfrage analysieren<br/>تحليل الطلب]
-    B --> C[Plan erstellen<br/>وضع الخطة]
-    C --> D[Werkzeuge auswählen<br/>اختيار الأدوات]
-    D --> E[Ausführung<br/>التنفيذ]
-    E --> F[Ergebnis prüfen<br/>التحقق من النتيجة]
-    F -->|Korrektur| C
-    F -->|Freigabe| G[Ergebnis übergeben<br/>تسليم النتيجة]
+ A[Aufgabe empfangen] --> B[Anfrage analysieren]
+ B --> C[Plan erstellen]
+ C --> D[Werkzeuge auswählen]
+ D --> E[Ausführung]
+ E --> F[Ergebnis prüfen]
+ F -->|Korrektur| C
+ F -->|Freigabe| G[Ergebnis übergeben]
 ```
 
 ### Agent Communication
 **Deutsch:** Die Kommunikation sollte über klar definierte Aufgaben, strukturierte Ergebnisse, gemeinsame Kontextregeln und nachvollziehbare Übergaben erfolgen.
 
-**العربية:** يجب أن يعتمد التواصل بين الوكلاء على مهام محددة، ونتائج منظمة، وقواعد واضحة للسياق، وتسليم يمكن تتبعه ومراجعته.
-
-Vertiefung · للمزيد: [AI Engineering](./docs/ai-engineering.md) · [Multi-Agent Systems](./docs/multi-agent-systems.md)
+Vertiefung: [AI Engineering](./docs/ai-engineering.md) · [Multi-Agent Systems](./docs/multi-agent-systems.md)
 
 ---
 
 ## System Architecture
 
 ### Architekturprinzipien
-- **Software Architecture:** Klare Verantwortlichkeiten und modulare Komponenten. · مسؤوليات واضحة ومكونات مستقلة.
-- **Backend Engineering:** Serverseitige Logik und Datenverarbeitung. · منطق الخادم ومعالجة البيانات.
-- **API Architecture:** Definierte Schnittstellen zwischen Anwendungen. · واجهات واضحة بين التطبيقات.
-- **Database Systems:** Strukturierte Speicherung und kontrollierter Datenzugriff. · تخزين منظم ووصول مضبوط إلى البيانات.
-- **Containers & Deployment:** Containerisierte Dienste und reproduzierbare Bereitstellung. · خدمات داخل حاويات ونشر قابل للتكرار.
-- **Security:** Sichere Konfiguration, Geheimnisverwaltung und Eingabevalidierung. · إعدادات آمنة وإدارة الأسرار والتحقق من المدخلات.
-- **Integration:** Verbindung interner Komponenten und externer Dienste. · ربط المكونات الداخلية والخدمات الخارجية.
+- **Software Architecture:** Klare Verantwortlichkeiten und modulare Komponenten.
+- **Backend Engineering:** Serverseitige Logik und Datenverarbeitung.
+- **API Architecture:** Definierte Schnittstellen zwischen Anwendungen.
+- **Database Systems:** Strukturierte Speicherung und kontrollierter Datenzugriff.
+- **Containers & Deployment:** Containerisierte Dienste und reproduzierbare Bereitstellung.
+- **Security:** Sichere Konfiguration, Geheimnisverwaltung und Eingabevalidierung.
+- **Integration:** Verbindung interner Komponenten und externer Dienste.
 
 ### System Flow
 ```mermaid
 flowchart LR
-    U[Benutzer / المستخدم] --> UI[Web- oder App-Oberfläche]
-    UI --> API[Backend / API]
-    API --> DB[(Datenbank)]
-    API --> S[Interne Dienste]
-    S --> X[Externe APIs]
-    X --> S
-    S --> API
-    API --> UI
+ U[Benutzer / ] --> UI[Web- oder App-Oberfläche]
+ UI --> API[Backend / API]
+ API --> DB[(Datenbank)]
+ API --> S[Interne Dienste]
+ S --> X[Externe APIs]
+ X --> S
+ S --> API
+ API --> UI
 ```
 
 **Deutsch:** Allgemeines Integrationsmuster; die konkrete Umsetzung hängt vom jeweiligen Projekt ab.
 
-**العربية:** هذا نمط عام لتكامل الأنظمة، ويختلف التنفيذ الفعلي بحسب كل مشروع.
-
-[System Architecture · هندسة الأنظمة](./docs/system-architecture.md)
+[System Architecture](./docs/system-architecture.md)
 
 ---
 
 ## Automation
 
-- **Workflow Automation:** Visuelle und codegestützte Prozessabläufe. · أتمتة العمليات بصرياً وبرمجياً.
-- **API Integration:** Verbindung unterschiedlicher Anwendungen und Dienste. · ربط التطبيقات والخدمات المختلفة.
-- **Webhooks:** Ereignisbasierte Kommunikation zwischen Systemen. · التواصل بين الأنظمة عبر الأحداث.
-- **Event-Driven Systems:** Reaktion auf definierte Ereignisse. · الاستجابة للأحداث المحددة.
-- **AI-Powered Automation:** Einbindung intelligenter Dienste in Abläufe. · دمج الخدمات الذكية ضمن سير العمل.
-- **Data Processing:** Strukturierung und Weitergabe von Informationen. · تنظيم البيانات وتمريرها بين المكونات.
+- **Workflow Automation:** Visuelle und codegestützte Prozessabläufe.
+- **API Integration:** Verbindung unterschiedlicher Anwendungen und Dienste.
+- **Webhooks:** Ereignisbasierte Kommunikation zwischen Systemen.
+- **Event-Driven Systems:** Reaktion auf definierte Ereignisse.
+- **AI-Powered Automation:** Einbindung intelligenter Dienste in Abläufe.
+- **Data Processing:** Strukturierung und Weitergabe von Informationen.
 
 ### Workflow Model
 ```mermaid
 flowchart LR
-    T[Trigger<br/>حدث البدء] --> I[Input<br/>المدخلات]
-    I --> P[Processing<br/>المعالجة]
-    P --> A[API / AI Service<br/>خدمة API أو AI]
-    A --> C[Validation<br/>التحقق]
-    C --> O[Output<br/>النتيجة]
+ T[Trigger] --> I[Input]
+ I --> P[Processing]
+ P --> A[API / AI Service]
+ A --> C[Validation]
+ C --> O[Output]
 ```
 
 **Deutsch:** Der vorhandene n8n-Projektbereich enthält eine Workflow-Sammlung sowie Such- und API-Komponenten. Die ursprüngliche Projektdokumentation und Attribution bleiben erhalten.
-
-**العربية:** يحتوي قسم n8n الحالي على مجموعة تدفقات عمل ومكونات للبحث وواجهات API. وقد تم الحفاظ على توثيق المشروع الأصلي ونسبته إلى مصادره.
 
 [Automation Engineering](./docs/automation.md) · [n8n Project Documentation](./README_PROJECT.md)
 
@@ -146,34 +131,26 @@ flowchart LR
 
 **Deutsch:** Eine dokumentierte lokale Automatisierungsumgebung, die Workflow-Automatisierung, eine Agent-Laufzeitumgebung und Bildgenerierungsdienste in einem gemeinsamen Stack zusammenführt. Die Dokumentation enthält Startanleitungen, Dienstübersicht und Beispiel-Workflows.
 
-**العربية:** بيئة أتمتة محلية موثقة تجمع بين أتمتة سير العمل وبيئة تشغيل للوكلاء وخدمات توليد الصور ضمن منظومة واحدة. يتضمن التوثيق أدلة التشغيل وشرح الخدمات وأمثلة تدفقات العمل.
-
-[Projekt öffnen · فتح المشروع](./ai-stack/README.md)
+[Projekt öffnen](./ai-stack/README.md)
 
 ### n8n Workflow Collection
 **Workflow Automation · Integrations · Search**
 
 **Deutsch:** Eine umfangreiche Sammlung von n8n-Workflows mit Such-, Datenbank- und API-Komponenten. Die ursprünglichen Projektinformationen, Lizenzhinweise und Quellenangaben sind separat bewahrt.
 
-**العربية:** مجموعة كبيرة من تدفقات n8n مع مكونات البحث وقاعدة البيانات وواجهات API. تم الحفاظ على معلومات المشروع الأصلية والترخيص والمصادر في ملف توثيق مستقل.
-
-[Workflows ansehen · استعراض التدفقات](./workflows/) · [Originaldokumentation · التوثيق الأصلي](./README_PROJECT.md)
+[Workflows ansehen](./workflows/) · [Originaldokumentation](./README_PROJECT.md)
 
 ### MEDCARDS.AI
 **Next.js · Supabase · Claude AI**
 
 **Deutsch:** Ein dokumentiertes Konzept für eine KI-gestützte Lernplattform zur Vorbereitung auf medizinische Fachprüfungen. Beschrieben werden adaptive klinische Fälle, persönliches Feedback und ein KI-Lernbegleiter.
 
-**العربية:** تصور موثق لمنصة تعليمية مدعومة بالذكاء الاصطناعي للتحضير للامتحانات الطبية، يتضمن حالات سريرية تكيفية وتغذية راجعة ومساعداً تعليمياً ذكياً.
-
-[Projekt öffnen · فتح المشروع](./medcards-ai/README.md)
+[Projekt öffnen](./medcards-ai/README.md)
 
 ### Backend and API Components
 **Python · FastAPI · SQLite**
 
 **Deutsch:** Das Repository enthält Backend- und Datenbankkomponenten, darunter einen API-Server und Workflow-Datenbankwerkzeuge. Sie werden als technische Bestandteile des vorhandenen Projekts gezeigt, nicht als separates veröffentlichtes Produkt.
-
-**العربية:** يحتوي المستودع على مكونات للخادم وقاعدة البيانات، ومنها خادم API وأدوات لإدارة بيانات تدفقات العمل. نعرضها كأجزاء تقنية من المشروع الحالي، وليس كمنتج مستقل منشور.
 
 [API Server](./api_server.py) · [Workflow Database](./workflow_db.py)
 
@@ -183,9 +160,7 @@ flowchart LR
 
 Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentationen referenziert. Dies ist eine Projektübersicht und keine pauschale Behauptung gleicher Produktionserfahrung in jedem Bereich.
 
-التقنيات التالية موثقة ضمن ملفات ومشاريع المستودع. وهي قائمة بالتقنيات المرتبطة بالمشاريع، وليست ادعاءً بمستوى خبرة إنتاجية متساوٍ في كل مجال.
-
-| Bereich · المجال | Technologien · التقنيات |
+| Bereich | Technologien |
 |---|---|
 | **Backend** | Python · FastAPI · REST APIs |
 | **Data** | SQLite · PostgreSQL / Supabase |
@@ -200,19 +175,17 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ## Engineering Approach
 
-- **Modularität · الوحدات المستقلة:** Komponenten mit klaren Aufgaben. · مكونات ذات مهام واضحة.
-- **Integration · التكامل:** Definierte Übergänge zwischen Diensten. · نقاط ربط واضحة بين الخدمات.
-- **Validation · التحقق:** Ergebnisse prüfen, bevor sie weitergegeben werden. · مراجعة النتائج قبل التسليم.
-- **Security · الأمان:** Sichere Konfiguration und Schutz sensibler Daten. · إعداد آمن وحماية البيانات الحساسة.
-- **Documentation · التوثيق:** Implementiertes von geplantem Umfang unterscheiden. · التمييز بين المنفذ فعلياً وما يزال ضمن الخطة.
+- **Modularität:** Komponenten mit klaren Aufgaben.
+- **Integration:** Definierte Übergänge zwischen Diensten.
+- **Validation:** Ergebnisse prüfen, bevor sie weitergegeben werden.
+- **Security:** Sichere Konfiguration und Schutz sensibler Daten.
+- **Documentation:** Implementiertes von geplantem Umfang unterscheiden.
 
 ---
 
 ## Repository Activity
 
-**Deutsch:** Mein GitHub-Profil zeigt die tatsächlich veröffentlichten Repositories, Commit-Aktivität und Projektänderungen. Ich verwende bewusst keine manuell erfundenen Kennzahlen oder nicht verifizierten Aktivitätswerte.
-
-**العربية:** يعرض حساب GitHub المستودعات المنشورة فعلياً ونشاط المساهمات والتغييرات البرمجية. أتجنب إضافة أرقام يدوية أو إحصائيات غير متحقق منها.
+**Deutsch:** Das GitHub-Profil dokumentiert veröffentlichte Repositories, Commit-Aktivität und Projektänderungen. Es werden keine manuell erstellten oder nicht verifizierten Kennzahlen verwendet.
 
 [GitHub Profile](https://github.com/emadhadid) · [Repositories](https://github.com/emadhadid?tab=repositories) · [Contributions](https://github.com/emadhadid?tab=overview)
 
@@ -220,11 +193,7 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ## Technical Perspective
 
-
-
-**Deutsch:** Technologie bedeutet für mich mehr als das Schreiben von Code. Sie bedeutet, Systeme zu entwerfen, Zusammenhänge zu erkennen und Ideen in zuverlässige, verständliche und nützliche Lösungen zu verwandeln.
-
-**العربية:** أؤمن بأن التكنولوجيا الحقيقية لا تقتصر على كتابة الأكواد، بل تتمثل في بناء أنظمة ذكية قادرة على حل المشكلات، وربط التقنيات، وتحويل الأفكار إلى حلول عملية موثوقة وذات قيمة حقيقية.
+**Deutsch:** Im Mittelpunkt stehen durchdachte Systementwürfe, das Verständnis technischer Zusammenhänge und die Umsetzung von Ideen in zuverlässige, verständliche und nützliche Lösungen.
 
 ---
 
@@ -234,4 +203,4 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-<sub>Projektbezogene Dokumentation, Lizenzen und ursprüngliche Quellenangaben bleiben erhalten. · تبقى وثائق المشاريع وتراخيصها ومصادرها الأصلية محفوظة.</sub>
+<sub>Projektbezogene Dokumentation, Lizenzen und ursprüngliche Quellenangaben bleiben erhalten.</sub>
