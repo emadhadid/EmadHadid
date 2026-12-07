@@ -10,12 +10,12 @@ Im Mittelpunkt stehen klar strukturierte technische Komponenten, ihr Zusammenspi
 
 | Bereich | Schwerpunkt |
 |---|---|
-| **AI Engineering · ** | KI-Anwendungen, Agent-Runtimes und Integration intelligenter Dienste |
-| **Multi-Agent Systems · ** | Architekturmodelle, Rollenverteilung, Koordination und Validierung |
-| **Automation Engineering · ** | n8n, Workflows, Webhooks und API-Integrationen |
-| **Backend & APIs · ** | Python, FastAPI, REST-Schnittstellen und Datenverarbeitung · REST |
-| **System Architecture · ** | Container, Datenbanken, Deployment und Systemintegration |
-| **Application Engineering · ** | Dokumentierte Web- und Android-Projekte |
+| **AI Engineering** | KI-Anwendungen, Agent-Runtimes und Integration intelligenter Dienste |
+| **Multi-Agent Systems** | Architekturmodelle, Rollenverteilung, Koordination und Validierung |
+| **Automation Engineering** | n8n, Workflows, Webhooks und API-Integrationen |
+| **Backend & APIs** | Python, FastAPI, REST-Schnittstellen und Datenverarbeitung |
+| **System Architecture** | Container, Datenbanken, Deployment und Systemintegration |
+| **Application Engineering** | Dokumentierte Web- und Android-Projekte |
 
 ---
 
@@ -40,14 +40,14 @@ flowchart TD
  T <--> R
 ```
 
-**Agent-Rollen · **
-- **Supervisor Agent:** Koordiniert Aufgaben und Teilaufgaben. · .
-- **Research Agent:** Sammelt und strukturiert Informationen. · .
-- **Planning Agent:** Erstellt einen nachvollziehbaren Plan. · .
-- **Execution Agent:** Führt freigegebene Schritte und Tool-Aufrufe aus. · .
-- **Validation Agent:** Prüft Ergebnisse und fordert bei Bedarf Korrekturen an. · .
-- **Memory & Context:** Stellt relevanten Kontext kontrolliert bereit. · .
-- **Tools & APIs:** Verbinden Agenten mit externen Diensten. · .
+**Agent-Rollen**
+- **Supervisor Agent:** Koordiniert Aufgaben und Teilaufgaben.
+- **Research Agent:** Sammelt und strukturiert Informationen.
+- **Planning Agent:** Erstellt einen nachvollziehbaren Plan.
+- **Execution Agent:** Führt freigegebene Schritte und Tool-Aufrufe aus.
+- **Validation Agent:** Prüft Ergebnisse und fordert bei Bedarf Korrekturen an.
+- **Memory & Context:** Stellt relevanten Kontext kontrolliert bereit.
+- **Tools & APIs:** Verbinden Agenten mit externen Diensten.
 
 ### Agent Lifecycle
 
@@ -65,20 +65,20 @@ flowchart TD
 ### Agent Communication
 **Deutsch:** Die Kommunikation sollte über klar definierte Aufgaben, strukturierte Ergebnisse, gemeinsame Kontextregeln und nachvollziehbare Übergaben erfolgen.
 
-Vertiefung · : [AI Engineering](./docs/ai-engineering.md) · [Multi-Agent Systems](./docs/multi-agent-systems.md)
+Vertiefung: [AI Engineering](./docs/ai-engineering.md) · [Multi-Agent Systems](./docs/multi-agent-systems.md)
 
 ---
 
 ## System Architecture
 
 ### Architekturprinzipien
-- **Software Architecture:** Klare Verantwortlichkeiten und modulare Komponenten. · .
-- **Backend Engineering:** Serverseitige Logik und Datenverarbeitung. · .
-- **API Architecture:** Definierte Schnittstellen zwischen Anwendungen. · .
-- **Database Systems:** Strukturierte Speicherung und kontrollierter Datenzugriff. · .
-- **Containers & Deployment:** Containerisierte Dienste und reproduzierbare Bereitstellung. · .
-- **Security:** Sichere Konfiguration, Geheimnisverwaltung und Eingabevalidierung. · .
-- **Integration:** Verbindung interner Komponenten und externer Dienste. · .
+- **Software Architecture:** Klare Verantwortlichkeiten und modulare Komponenten.
+- **Backend Engineering:** Serverseitige Logik und Datenverarbeitung.
+- **API Architecture:** Definierte Schnittstellen zwischen Anwendungen.
+- **Database Systems:** Strukturierte Speicherung und kontrollierter Datenzugriff.
+- **Containers & Deployment:** Containerisierte Dienste und reproduzierbare Bereitstellung.
+- **Security:** Sichere Konfiguration, Geheimnisverwaltung und Eingabevalidierung.
+- **Integration:** Verbindung interner Komponenten und externer Dienste.
 
 ### System Flow
 ```mermaid
@@ -101,12 +101,12 @@ flowchart LR
 
 ## Automation
 
-- **Workflow Automation:** Visuelle und codegestützte Prozessabläufe. · .
-- **API Integration:** Verbindung unterschiedlicher Anwendungen und Dienste. · .
-- **Webhooks:** Ereignisbasierte Kommunikation zwischen Systemen. · .
-- **Event-Driven Systems:** Reaktion auf definierte Ereignisse. · .
-- **AI-Powered Automation:** Einbindung intelligenter Dienste in Abläufe. · .
-- **Data Processing:** Strukturierung und Weitergabe von Informationen. · .
+- **Workflow Automation:** Visuelle und codegestützte Prozessabläufe.
+- **API Integration:** Verbindung unterschiedlicher Anwendungen und Dienste.
+- **Webhooks:** Ereignisbasierte Kommunikation zwischen Systemen.
+- **Event-Driven Systems:** Reaktion auf definierte Ereignisse.
+- **AI-Powered Automation:** Einbindung intelligenter Dienste in Abläufe.
+- **Data Processing:** Strukturierung und Weitergabe von Informationen.
 
 ### Workflow Model
 ```mermaid
@@ -175,11 +175,11 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ## Engineering Approach
 
-- **Modularität · :** Komponenten mit klaren Aufgaben. · .
-- **Integration · :** Definierte Übergänge zwischen Diensten. · .
-- **Validation · :** Ergebnisse prüfen, bevor sie weitergegeben werden. · .
-- **Security · :** Sichere Konfiguration und Schutz sensibler Daten. · .
-- **Documentation · :** Implementiertes von geplantem Umfang unterscheiden. · .
+- **Modularität:** Komponenten mit klaren Aufgaben.
+- **Integration:** Definierte Übergänge zwischen Diensten.
+- **Validation:** Ergebnisse prüfen, bevor sie weitergegeben werden.
+- **Security:** Sichere Konfiguration und Schutz sensibler Daten.
+- **Documentation:** Implementiertes von geplantem Umfang unterscheiden.
 
 ---
 
@@ -203,4 +203,4 @@ Die folgenden Technologien sind in den vorhandenen Projektdateien und Dokumentat
 
 ---
 
-<sub>Projektbezogene Dokumentation, Lizenzen und ursprüngliche Quellenangaben bleiben erhalten. · .</sub>
+<sub>Projektbezogene Dokumentation, Lizenzen und ursprüngliche Quellenangaben bleiben erhalten.</sub>
