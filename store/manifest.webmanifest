@@ -1,0 +1,16 @@
+{
+  "id":"./",
+  "name":"Emad Hadid Digital Studio",
+  "short_name":"Emad Hadid",
+  "description":"Digital projects, intelligent systems and premium templates.",
+  "lang":"ar",
+  "dir":"rtl",
+  "start_url":"./index.html",
+  "scope":"./",
+  "display":"fullscreen",
+  "display_override":["fullscreen","standalone"],
+  "orientation":"any",
+  "background_color":"#000000",
+  "theme_color":"#06142e",
+  "icons":[{"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
