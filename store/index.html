@@ -142,6 +142,53 @@ body>*{
  }
 }
 @media(prefers-reduced-motion:reduce){body::before{animation:none}}
+/* Glassmorphism cards inspired by the Beam reference: translucent navy glass, soft blue light */
+.product,.template,.step,.service,.library-card,.workflow-card{
+ position:relative;
+ overflow:hidden;
+ isolation:isolate;
+ background:
+  radial-gradient(ellipse at 82% 18%,rgba(112,190,255,.30),transparent 58%),
+  radial-gradient(ellipse at 12% 90%,rgba(24,92,255,.30),transparent 62%),
+  linear-gradient(135deg,rgba(16,54,112,.78),rgba(4,17,57,.84) 58%,rgba(7,22,70,.78))!important;
+ border:1px solid rgba(126,177,255,.24)!important;
+ border-radius:28px!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 18px 48px rgba(0,20,75,.34),0 0 26px rgba(24,92,255,.10);
+ backdrop-filter:blur(22px) saturate(1.35);
+ -webkit-backdrop-filter:blur(22px) saturate(1.35);
+ color:#f4f8ff!important;
+ transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;
+}
+.product::before,.template::before,.step::before,.service::before,.library-card::before,.workflow-card::before{
+ content:"";
+ position:absolute;
+ inset:0;
+ z-index:-1;
+ pointer-events:none;
+ background:
+  radial-gradient(ellipse 75% 65% at 92% 18%,rgba(177,218,255,.20),transparent 68%),
+  linear-gradient(115deg,rgba(255,255,255,.055),transparent 42%,rgba(31,106,255,.10));
+}
+.product:hover,.template:hover,.step:hover,.service:hover,.library-card:hover,.workflow-card:hover{
+ transform:translateY(-5px);
+ border-color:rgba(100,174,255,.58)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 22px 58px rgba(0,35,110,.48),0 0 34px rgba(20,105,255,.22);
+}
+.product-body,.template-body{position:relative;z-index:1}
+.product h3,.template-body h3,.step h3,.service h3{color:#f5f8ff!important}
+.product p,.template-body p,.step p,.service p{color:#c0d0e9!important}
+.product-meta,.template-foot span,.step-num{color:#62b2ff!important}
+.product .chips span{background:rgba(120,170,255,.12)!important;color:#d4e4ff!important;border:1px solid rgba(145,190,255,.12)}
+.product .small-btn{background:rgba(0,8,28,.32);color:#edf5ff;border-color:rgba(170,205,255,.25)}
+.product .small-btn.primary,.template .reserve{background:#1768ff;color:#fff;border-color:#3989ff}
+.product .cover,.template img{background:rgba(2,12,38,.42)}
+.product .tag{background:rgba(3,18,48,.82);color:#b9ddff;border-color:rgba(120,180,255,.32)}
+.service-icon{background:rgba(35,108,255,.18)!important;color:#8bc8ff!important}
+.library-card,.workflow-card{padding:22px}
+@media(max-width:650px){
+ .product,.template,.step,.service,.library-card,.workflow-card{border-radius:24px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 14px 36px rgba(0,20,75,.38),0 0 22px rgba(24,92,255,.12)}
+}
+
 </style>
 </head>
 <body>
