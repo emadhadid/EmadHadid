@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>n8n Workflow Explorer | Emad Hadid</title>
+<style>
+:root{color-scheme:dark;--bg:#030817;--panel:#09152d;--line:#244a78;--blue:#168bff;--cyan:#12d9ff;--purple:#873cff;--text:#f4f8ff;--muted:#a9bddb}
+*{box-sizing:border-box}body{margin:0;color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(ellipse at 10% 12%,#063b79 0,transparent 38%),radial-gradient(ellipse at 92% 18%,#32105f 0,transparent 36%),#030817}
+header{text-align:center;padding:56px 20px 34px;background:linear-gradient(120deg,#061a39aa,#140b32aa);border-bottom:1px solid #244a78}
+.brand{display:inline-block;border:1px solid #28527b;border-radius:30px;padding:8px 20px;letter-spacing:3px;font-size:13px;font-weight:800}
+.kicker{margin:40px 0 8px;color:#67d8ff;letter-spacing:4px;font-size:13px;font-weight:800}
+h1{font-size:clamp(38px,7vw,62px);line-height:1.04;margin:12px auto;max-width:760px;letter-spacing:-2px}
+.intro{color:#c3d4ed;font-size:19px;max-width:680px;margin:22px auto 36px}
+.stats{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}.stat{min-width:170px;padding:18px;border:1px solid #244a78;border-radius:22px;background:#08152dcc}.stat b{display:block;font-size:27px}.stat small{color:#9eb5d4;letter-spacing:2px}
+main{max-width:1120px;margin:auto;padding:28px 20px}.filters{padding:22px;border:1px solid #244a78;border-radius:24px;background:#071329dc;box-shadow:0 20px 60px #0005}
+input,select{width:100%;padding:15px 16px;border:1px solid #2a527f;border-radius:14px;background:#0a1a36;color:#edf6ff;font-size:16px;min-width:0}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.controls select:last-child{grid-column:span 2}
+.meta{color:#a9bddb;margin:18px 4px 0;font-size:14px}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:44px 4px 18px}.sectionhead h2{font-size:30px;margin:0}.sectionhead p{color:#a9bddb;margin:4px 0}.mark{color:#69d7ff;letter-spacing:2px;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{padding:20px;border:1px solid #244a78;border-radius:20px;background:linear-gradient(145deg,#0b1c39,#090e25);cursor:pointer;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#26caff;box-shadow:0 12px 35px #087cff22}
+.top,.foot{display:flex;justify-content:space-between;gap:8px;align-items:center}.category,.tag{font-size:12px;color:#81dcff;border:1px solid #24547d;border-radius:30px;padding:4px 9px}.status{font-size:12px;color:#83e5bd}.card h3{margin:17px 0 7px;font-size:20px}.desc{color:#afc2dd;min-height:72px;margin:0 0 15px}.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{color:#b9c9e2;border-color:#263e64}.foot{margin-top:20px;color:#9eb5d4;font-size:12px}.open{color:#62cfff;font-weight:700}
+.empty{display:none;text-align:center;padding:35px;color:#b5c7e2}
+footer{text-align:center;padding:34px 16px 48px;color:#93a9c8;font-size:13px;letter-spacing:1px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.sectionhead{display:block}.mark{margin-top:12px}.controls{grid-template-columns:1fr}.controls select:last-child{grid-column:auto}.stat{flex:1;min-width:95px}.intro{font-size:17px}}
+</style></head>
+<body>
+<header><div class="brand">● &nbsp; EMAD HADID &nbsp; / &nbsp; DIGITAL EXPERIENCE</div><div class="kicker">AUTOMATION WORKFLOW LIBRARY</div><h1>n8n Workflow Explorer</h1><p class="intro">Discover practical workflow automations, explore integrations, and find a starting point for your next idea.</p><div class="stats"><div class="stat"><b>2,000+</b><small>WORKFLOW IDEAS</small></div><div class="stat"><b>Search</b><small>FIND BY KEYWORD</small></div><div class="stat"><b>n8n</b><small>AUTOMATION</small></div></div></header>
+<main><section class="filters"><input id="q" placeholder="Search workflows, apps, integrations..." aria-label="Search workflows"><div class="controls"><select id="type"><option value="all">All Types</option><option>Webhook</option><option>Schedule</option><option>Manual</option><option>AI Agent</option></select><select id="level"><option value="all">All Levels</option><option>Easy</option><option>Medium</option><option>Advanced</option></select><select id="cat"><option value="all">All Categories</option><option>AI & Agents</option><option>Marketing</option><option>Sales & CRM</option><option>Data & Analytics</option><option>Communication</option><option>Productivity</option></select></div><p class="meta" id="count">Showing 9 sample workflow concepts</p></section>
+<div class="sectionhead"><div><h2>Explore workflows</h2><p>Choose a workflow card to view its concept and integrations.</p></div><div class="mark">AUTOMATE · CONNECT · IMPROVE</div></div><section class="grid" id="grid"></section><div class="empty" id="empty">No workflows match your search. Try another keyword or reset the filters.</div></main>
+<footer><b>EMAD HADID · DIGITAL STUDIO</b><br>Independent visual concept only — not connected to the original workflow service.</footer>
+<script>
+const data=[
+{name:"AI Email Assistant",cat:"AI & Agents",level:"Advanced",type:"Webhook",desc:"Classify incoming emails, draft contextual replies, and route important requests.",tags:["Gmail","OpenAI","Slack"]},
+{name:"Social Media Content Pipeline",cat:"Marketing",level:"Medium",type:"Schedule",desc:"Prepare content ideas, generate post drafts, and organize a publishing queue.",tags:["OpenAI","Notion","Instagram"]},
+{name:"Lead Capture & CRM Sync",cat:"Sales & CRM",level:"Easy",type:"Webhook",desc:"Capture new leads, enrich contact details, and sync records into your CRM.",tags:["Forms","HubSpot","Google Sheets"]},
+{name:"Weekly Analytics Digest",cat:"Data & Analytics",level:"Medium",type:"Schedule",desc:"Collect key metrics, summarize performance, and email a weekly report.",tags:["Google Analytics","Sheets","Email"]},
+{name:"Customer Support Router",cat:"Communication",level:"Medium",type:"Webhook",desc:"Detect message intent and send each support request to the right team.",tags:["Telegram","OpenAI","Slack"]},
+{name:"Invoice Processing Flow",cat:"Productivity",level:"Advanced",type:"Webhook",desc:"Extract invoice data, validate fields, and send approved records for processing.",tags:["PDF","OCR","Google Drive"]},
+{name:"AI Research Collector",cat:"AI & Agents",level:"Advanced",type:"Manual",desc:"Gather research sources, summarize findings, and save structured notes.",tags:["HTTP","OpenAI","Notion"]},
+{name:"Appointment Reminder",cat:"Communication",level:"Easy",type:"Schedule",desc:"Check upcoming appointments and send timely reminders to customers.",tags:["Google Calendar","Email","SMS"]},
+{name:"New Order Notification",cat:"Sales & CRM",level:"Easy",type:"Webhook",desc:"Monitor new orders and notify the team with clear order details.",tags:["Shopify","Discord","Email"]}
+];
+const $=id=>document.getElementById(id),grid=$("grid");
+function render(){const q=$("q").value.toLowerCase().trim(),rows=data.filter(x=>(!q||[x.name,x.cat,x.desc,...x.tags].join(" ").toLowerCase().includes(q))&&($("cat").value==="all"||x.cat===$("cat").value)&&($("level").value==="all"||x.level===$("level").value)&&($("type").value==="all"||x.type===$("type").value));$("count").textContent="Showing "+rows.length+" sample workflow concepts";grid.innerHTML=rows.map(x=>'<article class="card"><div class="top"><span class="category">'+x.cat+'</span><span class="status">● Concept</span></div><h3>'+x.name+'</h3><p class="desc">'+x.desc+'</p><div class="tags">'+x.tags.map(t=>'<span class="tag">'+t+'</span>').join("")+'</div><div class="foot"><span>'+x.type+' · '+x.level.toUpperCase()+'</span><span class="open">View concept ↗</span></div></article>').join("");$("empty").style.display=rows.length?"none":"block";grid.style.display=rows.length?"grid":"none"}
+["q","type","level","cat"].forEach(id=>$(id).addEventListener(id==="q"?"input":"change",render));render();
+</script></body></html>
