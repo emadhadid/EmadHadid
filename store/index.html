@@ -67,9 +67,20 @@ html[lang="de"] body{font-family:"DM Sans",sans-serif;font-weight:400}
 .library-empty{display:none;padding:30px;text-align:center;color:#aab3c0;border:1px dashed #35445a;border-radius:12px}
 @media(max-width:850px){.library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.library-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.library-grid{grid-template-columns:1fr}.library-toolbar{grid-template-columns:1fr}.library-stats{grid-template-columns:repeat(2,1fr)}.library-stat strong{font-size:22px}}
+
+/* Animated luminous frame inspired by the supplied reference */
+@property --frame-angle{syntax:"<angle>";inherits:false;initial-value:0deg}
+.site-glow-frame{position:fixed;inset:10px;z-index:9999;pointer-events:none;border-radius:34px;isolation:isolate}
+.site-glow-frame:before{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:5px;background:conic-gradient(from var(--frame-angle),#063bff 0deg,#13cfff 70deg,#d9faff 125deg,#744cff 185deg,#0645ff 250deg,#18d7ff 310deg,#063bff 360deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;filter:drop-shadow(0 0 9px #087cff) drop-shadow(0 0 24px #075dff88);animation:frameOrbit 9s linear infinite}
+.site-glow-frame:after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:1px solid #45caff66;box-shadow:0 0 18px #087cff66,inset 0 0 18px #087cff22;opacity:.8}
+@keyframes frameOrbit{to{--frame-angle:360deg}}
+@media(max-width:650px){.site-glow-frame{inset:5px;border-radius:20px}.site-glow-frame:before{padding:3px}.site-glow-frame:after{inset:-2px}}
+@media(prefers-reduced-motion:reduce){.site-glow-frame:before{animation:none}}
+
 </style>
 </head>
 <body>
+<div class="site-glow-frame" aria-hidden="true"></div>
 <div class="topline"><div class="wrap"><span><b>EMAD HADID STUDIO</b> · حلول رقمية تُبنى لتعمل</span><span class="de">Digitale Produkte · klare Umsetzung</span><span class="ar">تصميم · تطوير · أنظمة ذكية</span></div></div>
 <header class="main-header"><div class="wrap nav"><a class="brand" href="#home"><span class="brand-mark">EH</span><span>EMAD HADID<small>DIGITAL STUDIO</small></span></a><nav class="links" id="navlinks"><a href="#work">Projekte</a><a href="skills/user-stories.html">Skills</a><a href="#templates">Vorlagen</a><a href="#services">Services</a><a href="#contact">Kontakt</a></nav><div class="nav-actions"><button class="lang" id="lang">Deutsch</button></div><button class="menu" id="menu" aria-label="Menü" aria-expanded="false">☰</button></div></header>
 <div class="main-menu-overlay" id="mainMenu" aria-hidden="true"><div class="main-menu-head"><a class="brand" href="#home"><span class="brand-mark">EH</span><span>EMAD HADID<small>DIGITAL STUDIO</small></span></a><button id="menuClose" aria-label="Close menu">×</button></div><div class="main-menu-list">
