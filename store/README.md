@@ -1,17 +1,23 @@
-# Emad Hadid Digital Store
+# Emad Hadid Digital Studio Store
 
-Standalone static storefront in `store/`; it does not replace the repository's existing application or documentation.
+The public storefront is `index.html` (also available as `studio.html`).
 
-- German and Arabic language switch with RTL support
-- Responsive catalogue, search and category filters
-- Individual product detail pages
-- WhatsApp enquiries: +4917656657466
+## Store experience
+- Rebuilt premium storefront with responsive Arabic RTL and German LTR layouts.
+- Project catalogue with keyword search and category filters.
+- Project detail dialogs with scope, current status, and direct enquiry.
+- Original SVG product illustrations and interface previews in `assets/images/`.
+- Template reservation requests for online shops, dashboards, and landing pages.
+- WhatsApp and email contact routes.
+- Public GitHub repositories are discovered at runtime through the GitHub public API and added to the catalogue when available.
+
+## Important operational notes
+- Template reservations and project requests are enquiry flows routed to WhatsApp; they are not paid orders.
+- No payment gateway, customer account, order database, invoice generation, or automatic file delivery is connected yet.
+- Template cards are reservation offers for customization, not a claim that every template is a finished downloadable product.
+- Project status and limitations are stated on each card or detail view.
+- The n8n Workflow Collection is attributed to its original source, Zie619. It is linked as an external reference, not sold as exclusive Emad Hadid work.
+
+## Contact
+- WhatsApp: +4917656657466
 - Email: emadhadid@hotmail.de
-- No online payment or automatic delivery; prices are on request
-
-## Product status
-- AI Automation Stack: repository documentation, scripts and Compose configuration exist; full operational/security testing has not been performed.
-- n8n Workflow Collection: repository attributes the collection to Zie619. No exclusive authorship is claimed; commercial redistribution requires license and rights review.
-- MEDCARDS.AI: presented as a concept/development project, not a finished application.
-
-No secrets or environment files are included in this storefront.
