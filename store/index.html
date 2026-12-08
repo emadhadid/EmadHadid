@@ -77,52 +77,66 @@ html[lang="de"] body{font-family:"DM Sans",sans-serif;font-weight:400}
 @media(max-width:850px){.library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.library-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.library-grid{grid-template-columns:1fr}.library-toolbar{grid-template-columns:1fr}.library-stats{grid-template-columns:repeat(2,1fr)}.library-stat strong{font-size:22px}}
 
-/* Diffuse TV-style LED backlight behind the page — no frame, no page inset */
+/* REBUILT FROM ZERO: strong diffuse ambient LED light behind the entire black website */
 html{
+ background:#000!important;
  min-height:100%;
- background-color:#000;
- background-image:
-  radial-gradient(ellipse 70% 55% at 50% 0%,rgba(0,115,255,.62),transparent 72%),
-  radial-gradient(ellipse 55% 75% at 100% 48%,rgba(20,55,255,.68),transparent 72%),
-  radial-gradient(ellipse 70% 55% at 50% 100%,rgba(0,195,255,.62),transparent 72%),
-  radial-gradient(ellipse 55% 75% at 0% 48%,rgba(32,45,255,.68),transparent 72%),
-  radial-gradient(ellipse 38% 38% at 82% 5%,rgba(155,70,255,.38),transparent 75%);
- background-attachment:fixed;
 }
 body{
  margin:0!important;
  width:100%;
  min-height:100vh;
- border-radius:0!important;
- overflow-x:clip;
- background:transparent!important;
+ color:#f4f4f6;
+ background:#000!important;
  position:relative;
+ isolation:isolate;
+ overflow-x:clip;
  box-shadow:none!important;
+ border:0!important;
+ border-radius:0!important;
 }
 body::before{
  content:"";
  position:fixed;
- inset:-22%;
+ inset:-30%;
  z-index:-1;
  pointer-events:none;
  background:
-  radial-gradient(ellipse 48% 32% at 50% 4%,rgba(0,155,255,.68),transparent 75%),
-  radial-gradient(ellipse 34% 50% at 98% 50%,rgba(30,65,255,.72),transparent 76%),
-  radial-gradient(ellipse 48% 32% at 50% 96%,rgba(0,205,255,.68),transparent 75%),
-  radial-gradient(ellipse 34% 50% at 2% 50%,rgba(35,55,255,.72),transparent 76%),
-  radial-gradient(ellipse 25% 25% at 80% 8%,rgba(180,75,255,.4),transparent 78%);
- filter:blur(58px) saturate(1.5);
- opacity:.95;
- animation:tvHalo 11s ease-in-out infinite alternate;
+  radial-gradient(ellipse 58% 42% at 50% 5%,rgba(0,145,255,.92) 0%,rgba(0,115,255,.52) 38%,transparent 76%),
+  radial-gradient(ellipse 45% 62% at 100% 42%,rgba(30,65,255,.94) 0%,rgba(25,70,255,.52) 42%,transparent 78%),
+  radial-gradient(ellipse 58% 42% at 50% 95%,rgba(0,215,255,.88) 0%,rgba(0,175,255,.5) 40%,transparent 76%),
+  radial-gradient(ellipse 45% 62% at 0% 55%,rgba(40,55,255,.94) 0%,rgba(35,65,255,.52) 42%,transparent 78%),
+  radial-gradient(ellipse 38% 38% at 82% 8%,rgba(185,75,255,.72) 0%,rgba(145,65,255,.3) 42%,transparent 78%),
+  radial-gradient(ellipse 38% 38% at 15% 92%,rgba(0,205,255,.55) 0%,transparent 78%);
+ filter:blur(62px) saturate(1.7);
+ opacity:1;
+ transform:translateZ(0);
+ animation:ambientWallLight 12s ease-in-out infinite alternate;
 }
+/* Let the ambient colour wash sit behind every section, not in a border */
+.main-header{background:rgba(0,0,0,.88)!important}
+.hero,section,.templates,.process,.contact,footer,.trust{
+ background:transparent!important;
+}
+.trust{border-color:rgba(70,140,255,.18)!important}
+.main-menu-overlay{background:#000!important}
 .site-glow-frame{display:none!important}
-@keyframes tvHalo{
- 0%{transform:scale(.96);filter:blur(54px) saturate(1.35);opacity:.78}
- 100%{transform:scale(1.04);filter:blur(68px) saturate(1.65);opacity:1}
+@keyframes ambientWallLight{
+ 0%{transform:scale(.96) translate3d(-1%,0,0);filter:blur(58px) saturate(1.5);opacity:.88}
+ 50%{transform:scale(1.03) translate3d(1%,.5%,0);filter:blur(70px) saturate(1.85);opacity:1}
+ 100%{transform:scale(1) translate3d(0,-.5%,0);filter:blur(64px) saturate(1.7);opacity:.96}
 }
 @media(max-width:650px){
- body{margin:0!important;border-radius:0!important;min-height:100vh}
- body::before{inset:-28%;filter:blur(46px) saturate(1.45)}
+ body::before{
+  inset:-38%;
+  filter:blur(48px) saturate(1.65);
+  background:
+   radial-gradient(ellipse 72% 38% at 50% 4%,rgba(0,145,255,.9),transparent 76%),
+   radial-gradient(ellipse 55% 60% at 100% 40%,rgba(30,65,255,.9),transparent 78%),
+   radial-gradient(ellipse 72% 38% at 50% 96%,rgba(0,215,255,.86),transparent 76%),
+   radial-gradient(ellipse 55% 60% at 0% 55%,rgba(40,55,255,.9),transparent 78%),
+   radial-gradient(ellipse 42% 34% at 82% 8%,rgba(185,75,255,.66),transparent 78%);
+ }
 }
 @media(prefers-reduced-motion:reduce){body::before{animation:none}}
 </style>
