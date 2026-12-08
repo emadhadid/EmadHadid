@@ -35,6 +35,11 @@ jobs:
           test -f dist_emad_hadid.zip
           mkdir -p _site
           unzip -q -o dist_emad_hadid.zip -d _site
+          if [ -f _site/dist/index.html ]; then
+            rm -f _site/dist/dist_emad_hadid.zip
+            cp -R _site/dist/. _site/
+            rm -rf _site/dist
+          fi
           test -f _site/index.html
           mkdir -p _site/store
           cp -R store/. _site/store/
