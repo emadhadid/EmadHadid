@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "dist_emad_hadid.zip"
+      - "store/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -15,7 +16,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -29,12 +30,14 @@ jobs:
         with:
           enablement: true
 
-      - name: Prepare website files
+      - name: Prepare website and store files
         run: |
           test -f dist_emad_hadid.zip
           mkdir -p _site
           unzip -q -o dist_emad_hadid.zip -d _site
           test -f _site/index.html
+          mkdir -p _site/store
+          cp -R store/. _site/store/
           touch _site/.nojekyll
 
       - name: Upload Pages artifact
