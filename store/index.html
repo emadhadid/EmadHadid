@@ -552,4 +552,10 @@ $$("[data-reserve]").forEach(b=>b.addEventListener("click",()=>{const name=b.dat
 (()=>{const q=document.getElementById('rs-search'),cards=[...document.querySelectorAll('.rs-card')];q?.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();cards.forEach(c=>c.hidden=!((c.innerText+' '+c.dataset.words).toLowerCase().includes(v)))})})();
 </script>
 
+<nav class="store-bottom-nav" aria-label="التنقل الرئيسي">
+ <a href="#home"><b>⌂</b><span class="ar">الرئيسية</span><span class="de">Home</span></a>
+ <a href="#work" class="active"><b>▦</b><span class="ar">المتجر</span><span class="de">Shop</span></a>
+ <a href="#templates"><b>🛒</b><span class="ar">القوالب</span><span class="de">Vorlagen</span></a>
+ <a href="#contact"><b>♙</b><span class="ar">حسابي</span><span class="de">Kontakt</span></a>
+</nav>
 </body></html>
