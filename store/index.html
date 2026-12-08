@@ -189,6 +189,43 @@ body>*{
  .product,.template,.step,.service,.library-card,.workflow-card{border-radius:24px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 14px 36px rgba(0,20,75,.38),0 0 22px rgba(24,92,255,.12)}
 }
 
+
+/* Exact mobile storefront rebuild based on supplied visual reference */
+body{background:#020817!important;color:#fff!important;font-family:"IBM Plex Sans Arabic","DM Sans",sans-serif!important}
+body>header,body>main,body>footer{display:none!important}
+#reference-store{position:relative;min-height:100vh;overflow:hidden;background:radial-gradient(ellipse at 2% 20%,#064cff 0,transparent 28%),radial-gradient(ellipse at 98% 30%,#8300e8 0,transparent 27%),radial-gradient(ellipse at 0% 78%,#00aaff 0,transparent 25%),radial-gradient(ellipse at 100% 83%,#153dff 0,transparent 28%),#020817;color:#fff;padding-bottom:92px}
+#reference-store:before{content:"";position:fixed;inset:-10%;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 0 35%,#007bff99,transparent 35%),radial-gradient(ellipse at 100% 40%,#a000ff88,transparent 34%),radial-gradient(ellipse at 0 90%,#00bfff88,transparent 32%),radial-gradient(ellipse at 100% 90%,#203fff88,transparent 34%);filter:blur(48px)}
+.rs-inner{position:relative;z-index:1;max-width:980px;margin:auto;padding:0 24px}
+.rs-header{height:88px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.rs-brand{display:flex;align-items:center;gap:12px;font:800 21px "DM Sans";letter-spacing:.4px}
+.rs-mark{font-size:36px;letter-spacing:-9px;color:#fff;transform:skew(-20deg);margin-left:8px}
+.rs-menu{font-size:30px;background:none;border:0;color:white}
+.rs-lang{border:1px solid #ffffff36;border-radius:28px;padding:11px 20px;background:#06132d;color:white;font-weight:700}
+.rs-hero{text-align:center;padding:20px 0 26px}
+.rs-hero h1{font-size:clamp(28px,6vw,42px);line-height:1.45;margin:8px 0 2px;max-width:none;letter-spacing:0}
+.rs-hero p{font-size:17px;color:#b9c5d8;margin:0 0 24px}
+.rs-search{height:56px;border:1px solid #7d8fc655;border-radius:32px;background:#07152ccc;display:flex;align-items:center;padding:0 20px;box-shadow:0 0 22px #006eff22}
+.rs-search input{background:none;border:0;outline:0;color:white;width:100%;font-size:16px;text-align:right}
+.rs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:6px 0 26px}
+.rs-card{border:1px solid #83aaff3b;border-radius:28px;overflow:hidden;background:linear-gradient(145deg,#102b66cc,#0a1745e8 62%,#122e64d9);box-shadow:0 12px 30px #00133e55,inset 0 1px #ffffff18;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);min-width:0}
+.rs-photo{height:auto;aspect-ratio:1.73;background-image:url("./assets/images/store-cards-sprite.webp");background-size:300% 200%;background-repeat:no-repeat}
+.rs-card:nth-child(1) .rs-photo{background-position:0 0}
+.rs-card:nth-child(2) .rs-photo{background-position:50% 0}
+.rs-card:nth-child(3) .rs-photo{background-position:100% 0}
+.rs-card:nth-child(4) .rs-photo{background-position:0 100%}
+.rs-card:nth-child(5) .rs-photo{background-position:50% 100%}
+.rs-card:nth-child(6) .rs-photo{background-position:100% 100%}
+.rs-card-info{min-height:78px;padding:12px 14px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.rs-card h2{font-size:17px;margin:0 0 3px;line-height:1.45}
+.rs-card p{font-size:12px;color:#d0d9eb;margin:0;line-height:1.5}
+.rs-arrow{width:48px;height:48px;flex:0 0 48px;border:0;border-radius:13px;background:#0879f4;color:#fff;font-size:28px;box-shadow:0 0 20px #007bff44}
+.rs-bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;height:78px;display:flex;justify-content:space-around;align-items:center;background:#020817ed;border-top:1px solid #ffffff20;backdrop-filter:blur(18px)}
+.rs-bottom a{color:#eaf1ff;text-align:center;font-size:12px;display:grid;gap:2px;justify-items:center}
+.rs-bottom b{font-size:24px;line-height:1;color:#fff;font-weight:400}
+.rs-bottom .active{color:#079bff}
+@media(min-width:700px){.rs-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.rs-card-info{min-height:90px}.rs-card h2{font-size:18px}.rs-photo{aspect-ratio:1.65}}
+@media(max-width:390px){.rs-inner{padding:0 14px}.rs-header{height:76px}.rs-brand{font-size:18px}.rs-grid{gap:12px}.rs-card{border-radius:22px}.rs-card-info{padding:9px 10px;min-height:72px}.rs-card h2{font-size:14px}.rs-card p{font-size:11px}.rs-arrow{width:40px;height:40px;flex-basis:40px}}
+
 </style>
 </head>
 <body>
@@ -373,4 +410,32 @@ if(window.matchMedia("(display-mode: standalone)").matches||window.navigator.sta
 })();
 
 </script>
+
+<div id="reference-store" dir="rtl" lang="ar">
+ <div class="rs-inner">
+  <header class="rs-header">
+   <button class="rs-menu" aria-label="القائمة">☰</button>
+   <button class="rs-lang" id="rs-lang">العربية ⌄</button>
+   <div class="rs-brand"><span>EMAD HADID<small style="display:block;text-align:center;font-size:10px;letter-spacing:2px;color:#aab8d2">DIGITAL STUDIO</small></span><span class="rs-mark">Ⅲ</span></div>
+  </header>
+  <div class="rs-hero">
+   <h1>متجر رقمي للأعمال والحلول</h1>
+   <p>أدوات • تطبيقات • قوالب • خدمات رقمية</p>
+   <label class="rs-search"><span>⌕</span><input id="rs-search" type="search" placeholder="ابحث عن منتج أو خدمة ..."></label>
+  </div>
+  <div class="rs-grid" id="rs-grid">
+   <a class="rs-card" href="#work" data-words="gold player مشغل وسائط"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>GOLD PLAYER</h2><p>مشغل وسائط احترافي</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
+   <a class="rs-card" href="#templates" data-words="قوالب مواقع احترافية مواقع"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>قوالب مواقع احترافية</h2><p>جاهزة وقابلة للتخصيص</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
+   <a class="rs-card" href="#work" data-words="تطبيقات أندرويد tv مشغلات"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>تطبيقات أندرويد TV</h2><p>مشغلات وأدوات ذكية</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
+   <a class="rs-card" href="#services" data-words="حلول البث والخوادم استضافة"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>حلول البث والخوادم</h2><p>إعداد • تشغيل • إدارة</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
+   <a class="rs-card" href="#services" data-words="أدوات التصميم والإبداع"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>أدوات التصميم والإبداع</h2><p>تحرير • توليد • تحسين</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
+   <a class="rs-card" href="#templates" data-words="متاجر إلكترونية جاهزة"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>متاجر إلكترونية جاهزة</h2><p>متكاملة وسريعة الإطلاق</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
+  </div>
+ </div>
+ <nav class="rs-bottom"><a href="#home"><b>⌂</b>الرئيسية</a><a href="#work" class="active"><b>▦</b>المتجر</a><a href="#templates"><b>🛒</b>السلة</a><a href="#contact"><b>♙</b>حسابي</a></nav>
+</div>
+<script>
+(()=>{const q=document.getElementById('rs-search'),cards=[...document.querySelectorAll('.rs-card')];q?.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();cards.forEach(c=>c.hidden=!((c.innerText+' '+c.dataset.words).toLowerCase().includes(v)))})})();
+</script>
+
 </body></html>
