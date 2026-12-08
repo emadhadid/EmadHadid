@@ -525,37 +525,4 @@ $$("[data-reserve]").forEach(b=>b.addEventListener("click",()=>{const name=b.dat
 
 </script>
 
-<div id="reference-store" dir="rtl" lang="ar">
- <div class="rs-inner">
-  <header class="rs-header">
-   <button class="rs-menu" aria-label="القائمة">☰</button>
-   <button class="rs-lang" id="rs-lang">العربية ⌄</button>
-   <div class="rs-brand"><span>EMAD HADID<small style="display:block;text-align:center;font-size:10px;letter-spacing:2px;color:#aab8d2">DIGITAL STUDIO</small></span><span class="rs-mark">Ⅲ</span></div>
-  </header>
-  <div class="rs-hero">
-   <h1>متجر رقمي للأعمال والحلول</h1>
-   <p>أدوات • تطبيقات • قوالب • خدمات رقمية</p>
-   <label class="rs-search"><span>⌕</span><input id="rs-search" type="search" placeholder="ابحث عن منتج أو خدمة ..."></label>
-  </div>
-  <div class="rs-grid" id="rs-grid">
-   <a class="rs-card" href="#work" data-words="gold player مشغل وسائط"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>GOLD PLAYER</h2><p>مشغل وسائط احترافي</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
-   <a class="rs-card" href="#templates" data-words="قوالب مواقع احترافية مواقع"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>قوالب مواقع احترافية</h2><p>جاهزة وقابلة للتخصيص</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
-   <a class="rs-card" href="#work" data-words="تطبيقات أندرويد tv مشغلات"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>تطبيقات أندرويد TV</h2><p>مشغلات وأدوات ذكية</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
-   <a class="rs-card" href="#services" data-words="حلول البث والخوادم استضافة"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>حلول البث والخوادم</h2><p>إعداد • تشغيل • إدارة</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
-   <a class="rs-card" href="#services" data-words="أدوات التصميم والإبداع"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>أدوات التصميم والإبداع</h2><p>تحرير • توليد • تحسين</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
-   <a class="rs-card" href="#templates" data-words="متاجر إلكترونية جاهزة"><div class="rs-photo"></div><div class="rs-card-info"><div><h2>متاجر إلكترونية جاهزة</h2><p>متكاملة وسريعة الإطلاق</p></div><button class="rs-arrow" aria-label="عرض">→</button></div></a>
-  </div>
- </div>
- <nav class="rs-bottom"><a href="#home"><b>⌂</b>الرئيسية</a><a href="#work" class="active"><b>▦</b>المتجر</a><a href="#templates"><b>🛒</b>السلة</a><a href="#contact"><b>♙</b>حسابي</a></nav>
-</div>
-<script>
-(()=>{const q=document.getElementById('rs-search'),cards=[...document.querySelectorAll('.rs-card')];q?.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();cards.forEach(c=>c.hidden=!((c.innerText+' '+c.dataset.words).toLowerCase().includes(v)))})})();
-</script>
-
-<nav class="store-bottom-nav" aria-label="التنقل الرئيسي">
- <a href="#home"><b>⌂</b><span class="ar">الرئيسية</span><span class="de">Home</span></a>
- <a href="#work" class="active"><b>▦</b><span class="ar">المتجر</span><span class="de">Shop</span></a>
- <a href="#templates"><b>🛒</b><span class="ar">القوالب</span><span class="de">Vorlagen</span></a>
- <a href="#contact"><b>♙</b><span class="ar">حسابي</span><span class="de">Kontakt</span></a>
-</nav>
 </body></html>
