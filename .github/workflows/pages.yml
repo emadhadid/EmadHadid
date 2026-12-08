@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "site-deploy.zip"
+      - "dist_emad_hadid.zip"
   workflow_dispatch:
 
 permissions:
@@ -30,9 +30,9 @@ jobs:
 
       - name: Prepare website files
         run: |
-          test -f site-deploy.zip
+          test -f dist_emad_hadid.zip
           mkdir -p _site
-          unzip -q -o site-deploy.zip -d _site
+          unzip -q -o dist_emad_hadid.zip -d _site
           test -f _site/index.html
           touch _site/.nojekyll
 
