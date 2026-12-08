@@ -43,6 +43,30 @@ html,body{background:#000;color:#f4f4f6}body{font-family:Arial,"IBM Plex Sans Ar
 html[lang="ar"] body{font-family:"Cairo","IBM Plex Sans Arabic",sans-serif;font-weight:700}
 html[lang="ar"] .ar,html[lang="ar"] input,html[lang="ar"] button{font-family:"Cairo","IBM Plex Sans Arabic",sans-serif;font-weight:700}
 html[lang="de"] body{font-family:"DM Sans",sans-serif;font-weight:400}
+
+/* Large searchable workflow library */
+.library-section{background:#07090d;color:#f5f7fb;border-top:1px solid #20242c;border-bottom:1px solid #20242c}
+.library-section .section-head p{color:#a7afbd}.library-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
+.library-stat{background:#111722;border:1px solid #252c39;border-radius:14px;padding:17px}.library-stat strong{display:block;color:#55b4ff;font:800 25px "DM Sans",sans-serif}.library-stat span{font-size:11px;color:#aab3c0}
+.library-toolbar{display:grid;grid-template-columns:minmax(180px,1.5fr) repeat(3,minmax(130px,.7fr));gap:10px;background:#101722;border:1px solid #252c39;border-radius:16px;padding:14px;margin:22px 0}
+.library-toolbar input,.library-toolbar select{width:100%;height:44px;background:#080c12;color:#f5f7fb;border:1px solid #303949;border-radius:9px;padding:0 12px;min-width:0;outline:none}
+.library-toolbar input:focus,.library-toolbar select:focus{border-color:#55b4ff}
+.library-status{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#aab3c0;font-size:12px;margin:14px 0}
+.library-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.workflow-card{background:#101722;border:1px solid #242d3b;border-radius:15px;padding:17px;min-width:0;display:flex;flex-direction:column;gap:10px;transition:.2s}
+.workflow-card:hover{border-color:#277bdc;transform:translateY(-3px)}
+.workflow-card h3{font-size:15px;line-height:1.45;margin:0;color:#f7f8fb;overflow-wrap:anywhere}
+.workflow-card p{font-size:11px;line-height:1.8;color:#aab3c0;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.workflow-tags{display:flex;gap:6px;flex-wrap:wrap}.workflow-tags span{font-size:9px;padding:4px 7px;border-radius:5px;background:#1b2635;color:#b9dfff}
+.workflow-meta{display:flex;gap:8px;flex-wrap:wrap;color:#7f91a7;font-size:10px}
+.workflow-actions{display:flex;gap:8px;margin-top:auto}.workflow-actions a,.workflow-actions button{flex:1;text-align:center;border:1px solid #35445a;background:#151f2d;color:#f4f7fb;border-radius:8px;padding:9px 8px;font-size:10px;font-weight:700}
+.workflow-actions a.primary{background:#1768ff;border-color:#1768ff;color:#fff}
+.library-pages{display:flex;justify-content:center;align-items:center;gap:12px;margin:24px 0 0}.library-pages button{background:#121c2a;color:#fff;border:1px solid #33445b;border-radius:8px;padding:10px 15px}.library-pages button:disabled{opacity:.35;cursor:not-allowed}
+.library-credit{margin-top:24px;padding:16px 18px;background:#101722;border:1px solid #273244;border-radius:12px;color:#9daaba;font-size:11px;line-height:1.9}
+.library-credit a{color:#55b4ff;text-decoration:underline}
+.library-empty{display:none;padding:30px;text-align:center;color:#aab3c0;border:1px dashed #35445a;border-radius:12px}
+@media(max-width:850px){.library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.library-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.library-grid{grid-template-columns:1fr}.library-toolbar{grid-template-columns:1fr}.library-stats{grid-template-columns:repeat(2,1fr)}.library-stat strong{font-size:22px}}
 </style>
 </head>
 <body>
@@ -82,6 +106,39 @@ html[lang="de"] body{font-family:"DM Sans",sans-serif;font-weight:400}
 <div class="cover"><img src="assets/images/project-stack.svg" alt="رسم توضيحي لمكتبة تدفقات الأتمتة"><span class="tag"><span class="ar">مصدر خارجي</span><span class="de">EXTERNE QUELLE</span></span></div><div class="product-body"><div class="product-meta"><span>N8N · WORKFLOW LIBRARY</span><i class="dot"></i><span><span class="ar">مكتبة مرجعية</span><span class="de">Referenz</span></span></div><h3>n8n Workflow Collection</h3><p><span class="ar">مكتبة خارجية كبيرة من أمثلة سير العمل. يمكن تصفحها والبحث فيها عبر المصدر الأصلي. لا ننسب ملكيتها الحصرية إلى Emad Hadid.</span><span class="de">Große externe Sammlung von Workflow-Beispielen. Suche und Browse über die Originalquelle; keine exklusive Urheberschaft durch Emad Hadid.</span></p><div class="chips"><span>n8n</span><span>Integrations</span><span>JSON</span></div><div class="product-actions"><a class="small-btn" href="https://github.com/Zie619/n8n-workflows" target="_blank" rel="noopener"><span class="ar">المصدر الأصلي</span><span class="de">Quelle</span></a><a class="small-btn primary" href="https://zie619.github.io/n8n-workflows" target="_blank" rel="noopener"><span class="ar">تصفح المكتبة</span><span class="de">Bibliothek öffnen</span></a></div></div></article>
 </div><div class="empty" id="empty">لا توجد نتائج مطابقة. جرّب كلمة بحث أخرى.</div>
 </div></section>
+
+<section class="library-section" id="workflow-library">
+ <div class="wrap">
+  <div class="section-head">
+   <div><span class="overline"><span class="ar">مكتبة سير العمل</span><span class="de">WORKFLOW BIBLIOTHEK</span></span>
+   <h2><span class="ar">أكثر من ألفي نموذج قابل للبحث.</span><span class="de">Über 2.000 durchsuchbare Workflows.</span></h2>
+   <p><span class="ar">استكشف مكتبة تضم 2,057 سير عمل مفهرساً: ابحث بالاسم أو التطبيق أو التكامل، صفِّ حسب المجال والمحفّز والتعقيد، ثم افتح ملف JSON أو حمّله.</span><span class="de">Durchsuchen Sie 2.057 indexierte Workflows nach Name, App oder Integration. Filtern Sie nach Kategorie, Trigger und Komplexität und öffnen oder laden Sie die JSON-Datei.</span></p></div>
+  </div>
+  <div class="library-stats">
+   <div class="library-stat"><strong id="lib-total">2,057</strong><span><span class="ar">سير عمل مفهرس</span><span class="de">Indexierte Workflows</span></span></div>
+   <div class="library-stat"><strong id="lib-integrations">268</strong><span><span class="ar">تكامل وخدمة</span><span class="de">Integrationen</span></span></div>
+   <div class="library-stat"><strong id="lib-nodes">29,528</strong><span><span class="ar">عقدة في الإحصاءات</span><span class="de">Nodes laut Statistik</span></span></div>
+   <div class="library-stat"><strong id="lib-categories">15</strong><span><span class="ar">تصنيف</span><span class="de">Kategorien</span></span></div>
+  </div>
+  <div class="library-toolbar">
+   <input id="lib-search" type="search" placeholder="ابحث: OpenAI، Telegram، CRM..." aria-label="بحث في مكتبة سير العمل">
+   <select id="lib-category" aria-label="التصنيف"><option value="">كل التصنيفات</option></select>
+   <select id="lib-trigger" aria-label="نوع التشغيل"><option value="">كل أنواع التشغيل</option><option value="Manual">Manual</option><option value="Webhook">Webhook</option><option value="Scheduled">Scheduled</option><option value="Complex">Complex</option></select>
+   <select id="lib-complexity" aria-label="مستوى التعقيد"><option value="">كل مستويات التعقيد</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select>
+  </div>
+  <div class="library-status"><span id="lib-results">جارٍ تحميل المكتبة…</span><span id="lib-page-label"></span></div>
+  <div class="library-grid" id="library-grid"></div>
+  <div class="library-empty" id="library-empty"><span class="ar">لا توجد نتائج مطابقة. جرّب كلمة بحث أخرى.</span><span class="de">Keine passenden Ergebnisse. Bitte ändern Sie die Suche.</span></div>
+  <div class="library-pages"><button id="lib-prev" disabled>← <span class="ar">السابق</span><span class="de">Zurück</span></button><span id="lib-page-number">1 / 1</span><button id="lib-next" disabled><span class="ar">التالي</span><span class="de">Weiter</span> →</button></div>
+  <div class="library-credit"><strong><span class="ar">ملاحظة المصدر والترخيص:</span><span class="de">Quelle und Lizenz:</span></strong>
+   <span class="ar">هذه مكتبة خارجية مجمّعة ومفهرسة وليست جميع عناصرها من تأليف Emad Hadid ولا تُباع على أنها أعمال أصلية له. مصدر ملفات سير العمل هو مشروع </span>
+   <span class="de">Dies ist eine externe, indexierte Sammlung. Die Workflows wurden nicht alle von Emad Hadid erstellt und werden nicht als eigene Originalarbeiten verkauft. Quelle:</span>
+   <a href="https://github.com/Zie619/n8n-workflows" target="_blank" rel="noopener">Zie619/n8n-workflows</a>.
+   <span class="ar">راجع الترخيص وشروط الاستخدام الخاصة بالمصدر قبل إعادة التوزيع أو الاستخدام التجاري.</span><span class="de">Bitte prüfen Sie vor Weitergabe oder kommerzieller Nutzung die Lizenz- und Nutzungsbedingungen des Ursprungsprojekts.</span>
+  </div>
+ </div>
+</section>
+
 <section class="templates" id="templates"><div class="wrap">
 <div class="section-head"><div><span class="overline"><span class="ar">احجز قالبك</span><span class="de">TEMPLATES RESERVIEREN</span></span><h2><span class="ar">قوالب جاهزة لتبدأ أسرع.</span><span class="de">Mit einer Vorlage schneller starten.</span></h2><p><span class="ar">اختر نوع الواجهة، احجزها، ثم نحدد الألوان والمحتوى والوظائف المطلوبة قبل بدء التخصيص. الحجز هنا طلب مبدئي وليس دفعاً إلكترونياً.</span><span class="de">Wählen Sie einen Vorlagentyp und reservieren Sie ihn. Farben, Inhalte und Funktionen werden vor der Anpassung abgestimmt. Die Reservierung ist eine Anfrage, keine Online-Zahlung.</span></p></div></div>
 <div class="template-grid">
@@ -127,5 +184,60 @@ $("#close").addEventListener("click",closeModal);$("#modal-close2").addEventList
 $("#year").textContent=new Date().getFullYear();setLang("ar");filter();
 // Live repository catalogue: public repositories are added automatically when GitHub is reachable.
 (async()=>{try{let repos=[],page=1;while(page<=3){const r=await fetch("https://api.github.com/users/EmadHadid/repos?per_page=100&page="+page+"&sort=updated");if(!r.ok)break;const batch=await r.json();repos.push(...batch);if(batch.length<100)break;page++}const known=new Set(["EmadHadid","EmadHadid-Player"]);const extra=repos.filter(r=>!known.has(r.name));if(!extra.length)return;const grid=$("#products");extra.forEach(r=>{const el=document.createElement("article");el.className="product";el.dataset.cat="web";el.dataset.search=(r.name+" "+(r.description||"")+" "+(r.language||"")).toLowerCase();const cover=document.createElement("div");cover.className="cover";const img=document.createElement("img");img.src="assets/images/template-web.svg";img.alt="Project preview illustration";cover.append(img);const tag=document.createElement("span");tag.className="tag";tag.textContent=r.language||"GITHUB PROJECT";cover.append(tag);const body=document.createElement("div");body.className="product-body";const meta=document.createElement("div");meta.className="product-meta";meta.textContent=(r.language||"SOFTWARE")+" · "+(r.private?"PRIVATE":"PUBLIC");const title=document.createElement("h3");title.textContent=r.name;const desc=document.createElement("p");desc.textContent=r.description||"Repository and project files. Open the source to review its current contents.";const chips=document.createElement("div");chips.className="chips";const chip=document.createElement("span");chip.textContent="GitHub";chips.append(chip);const actions=document.createElement("div");actions.className="product-actions";const link=document.createElement("a");link.className="small-btn primary";link.href=r.html_url;link.target="_blank";link.rel="noopener";link.textContent=lang==="ar"?"افتح المشروع ↗":"Projekt öffnen ↗";actions.append(link);body.append(meta,title,desc,chips,actions);el.append(cover,body);grid.append(el)});filter()}catch(e){/* catalogue remains usable when GitHub API is unavailable */}})();
+
+/* Searchable catalogue backed by the repository's 2,057-entry workflow index */
+(async function initWorkflowLibrary(){
+ const $id=id=>document.getElementById(id);
+ const grid=$id("library-grid"),search=$id("lib-search"),category=$id("lib-category"),trigger=$id("lib-trigger"),complexity=$id("lib-complexity");
+ const empty=$id("library-empty"),results=$id("lib-results"),pageLabel=$id("lib-page-label"),pageNumber=$id("lib-page-number"),prev=$id("lib-prev"),next=$id("lib-next");
+ const pageSize=24;let all=[],filtered=[],page=1;
+ const arabic=()=>document.documentElement.lang==="ar";
+ const number=n=>Number(n||0).toLocaleString(arabic()?"ar":"de");
+ function render(){
+  const pages=Math.max(1,Math.ceil(filtered.length/pageSize));page=Math.min(page,pages);
+  const start=(page-1)*pageSize,items=filtered.slice(start,start+pageSize);grid.replaceChildren();
+  items.forEach(w=>{
+   const card=document.createElement("article");card.className="workflow-card";
+   const meta=document.createElement("div");meta.className="workflow-meta";
+   [w.category,w.trigger_type,(w.complexity||"").toUpperCase(),(w.node_count||0)+" nodes"].forEach(t=>{const s=document.createElement("span");s.textContent=t;meta.append(s)});
+   const title=document.createElement("h3");title.textContent=w.name||w.filename;
+   const desc=document.createElement("p");desc.textContent=w.description||"Workflow JSON template";
+   const tags=document.createElement("div");tags.className="workflow-tags";
+   (w.integrations||[]).slice(0,5).forEach(t=>{const s=document.createElement("span");s.textContent=t;tags.append(s)});
+   const actions=document.createElement("div");actions.className="workflow-actions";
+   const open=document.createElement("a");open.href=w.download_url;open.target="_blank";open.rel="noopener";open.textContent=arabic()?"عرض JSON":"JSON ansehen";
+   const download=document.createElement("a");download.href=w.download_url;download.target="_blank";download.rel="noopener";download.className="primary";download.textContent=arabic()?"تحميل الملف":"Datei laden";
+   actions.append(open,download);card.append(meta,title,desc,tags,actions);grid.append(card);
+  });
+  empty.style.display=filtered.length?"none":"block";
+  results.textContent=arabic()?number(filtered.length)+" نتيجة من "+number(all.length):number(filtered.length)+" von "+number(all.length)+" Ergebnissen";
+  pageLabel.textContent=arabic()?"عرض "+number(start+1)+"–"+number(Math.min(start+pageSize,filtered.length)):"Anzeige "+number(start+1)+"–"+number(Math.min(start+pageSize,filtered.length));
+  pageNumber.textContent=page+" / "+pages;prev.disabled=page<=1;next.disabled=page>=pages;
+ }
+ function filter(){
+  const q=search.value.trim().toLowerCase(),c=category.value,t=trigger.value,x=complexity.value;
+  filtered=all.filter(w=>(!q||(w.searchable_text||"").includes(q))&&(!c||w.category===c)&&(!t||w.trigger_type===t)&&(!x||w.complexity===x));
+  page=1;render();
+ }
+ [search,category,trigger,complexity].forEach(el=>el.addEventListener("input",filter));
+ [category,trigger,complexity].forEach(el=>el.addEventListener("change",filter));
+ prev.addEventListener("click",()=>{page=Math.max(1,page-1);render();});
+ next.addEventListener("click",()=>{page++;render();});
+ try{
+  const response=await fetch("../docs/api/search-index.json");
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const index=await response.json();all=index.workflows||[];
+  $id("lib-total").textContent=number(all.length);
+  $id("lib-integrations").textContent=number(index.stats?.unique_integrations||index.integrations?.length||0);
+  $id("lib-nodes").textContent=number(index.stats?.total_nodes||0);
+  $id("lib-categories").textContent=number(index.categories?.length||0);
+  (index.categories||[]).forEach(name=>{const option=document.createElement("option");option.value=name;option.textContent=name;category.append(option)});
+  filter();
+ }catch(error){
+  results.textContent=arabic()?"تعذر تحميل فهرس المكتبة. أعد المحاولة لاحقاً.":"Der Bibliotheksindex konnte nicht geladen werden.";
+  console.error("Workflow library:",error);
+ }
+})();
+
 </script>
 </body></html>
