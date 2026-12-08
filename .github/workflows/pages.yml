@@ -41,6 +41,11 @@ jobs:
             rm -rf _site/dist
           fi
           test -f _site/index.html
+          # GitHub Pages serves this project under /EmadHadid/, not at domain root.
+          # Make built asset references relative so the browser loads JS and CSS correctly.
+          find _site -type f \( -name '*.html' -o -name '*.css' \) -exec sed -i \
+            -e 's|="/assets/|="./assets/|g' \
+            -e 's|url(/assets/|url(./assets/|g' {} +
           mkdir -p _site/store
           cp -R store/. _site/store/
           touch _site/.nojekyll
