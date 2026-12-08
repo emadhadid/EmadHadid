@@ -77,17 +77,18 @@ html[lang="de"] body{font-family:"DM Sans",sans-serif;font-weight:400}
 @media(max-width:850px){.library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.library-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.library-grid{grid-template-columns:1fr}.library-toolbar{grid-template-columns:1fr}.library-stats{grid-template-columns:repeat(2,1fr)}.library-stat strong{font-size:22px}}
 
-/* TV-style ambient backlight: diffuse colour spill behind the black page, no frame */
+/* Strong full-page ambient LED spill behind the black storefront */
 html{
- background:
-  radial-gradient(ellipse 52% 30% at 50% -7%,rgba(0,170,255,.82),transparent 72%),
-  radial-gradient(ellipse 38% 55% at 106% 48%,rgba(25,65,255,.86),transparent 72%),
-  radial-gradient(ellipse 52% 30% at 50% 107%,rgba(0,205,255,.78),transparent 72%),
-  radial-gradient(ellipse 38% 55% at -6% 48%,rgba(38,55,255,.82),transparent 72%),
-  radial-gradient(ellipse 30% 28% at 82% 0%,rgba(160,85,255,.5),transparent 75%),
-  #000;
+ background-color:#02030a;
+ background-image:
+  radial-gradient(ellipse 75% 65% at 50% 0%,rgba(0,125,255,.82) 0%,rgba(0,105,255,.46) 35%,transparent 76%),
+  radial-gradient(ellipse 68% 78% at 100% 42%,rgba(20,65,255,.82) 0%,rgba(24,60,255,.44) 38%,transparent 78%),
+  radial-gradient(ellipse 75% 65% at 50% 100%,rgba(0,205,255,.78) 0%,rgba(0,170,255,.42) 36%,transparent 76%),
+  radial-gradient(ellipse 68% 78% at 0% 42%,rgba(30,55,255,.82) 0%,rgba(25,60,255,.45) 38%,transparent 78%),
+  radial-gradient(ellipse 48% 45% at 82% 8%,rgba(180,75,255,.58) 0%,transparent 75%),
+  radial-gradient(ellipse 48% 45% at 18% 92%,rgba(0,210,255,.5) 0%,transparent 75%);
  background-attachment:fixed;
- animation:tvBacklight 12s ease-in-out infinite alternate;
+ animation:fullAmbientLED 10s ease-in-out infinite alternate;
  min-height:100%;
 }
 body{
@@ -96,16 +97,16 @@ body{
  min-height:calc(100vh - 36px);
  border-radius:22px;
  overflow-x:clip;
- background:#000!important;
+ background:rgba(0,0,0,.94)!important;
  position:relative;
- box-shadow:0 18px 70px rgba(0,0,0,.72);
+ box-shadow:0 18px 70px rgba(0,0,0,.62);
 }
 body::before{content:none!important}
 .site-glow-frame{display:none!important}
-@keyframes tvBacklight{
- 0%{filter:hue-rotate(-9deg) saturate(1.05);background-position:0 0}
- 50%{filter:hue-rotate(4deg) saturate(1.22);background-position:0 7px}
- 100%{filter:hue-rotate(12deg) saturate(1.35);background-position:0 -5px}
+@keyframes fullAmbientLED{
+ 0%{filter:saturate(1.35) brightness(1.02);background-position:0 0}
+ 50%{filter:saturate(1.65) brightness(1.16);background-position:0 10px}
+ 100%{filter:saturate(1.8) brightness(1.24);background-position:0 -8px}
 }
 @media(max-width:650px){
  body{margin:9px;min-height:calc(100vh - 18px);border-radius:16px}
