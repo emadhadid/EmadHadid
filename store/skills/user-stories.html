@@ -22,15 +22,49 @@ html[lang=de] body{font-family:Arial,"Segoe UI",sans-serif}html[lang=de] .ar{dis
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.two-col{gap:25px}.workflow-grid,.cards{grid-template-columns:1fr 1fr}.menu{gap:14px}}
 @media(max-width:620px){.wrap{width:calc(100% - 30px)}.nav{height:66px;gap:10px}.hamb{display:block;margin-inline-start:auto}.menu{display:none;position:absolute;top:66px;inset-inline:0;background:#111923;padding:16px 22px 22px;flex-direction:column;align-items:stretch;border-top:1px solid #ffffff20}.menu.open{display:flex}.contact-link{display:none}.brand{font-size:13px}.hero{padding:48px 0}.hero-grid{gap:25px}h1{font-size:39px}.lead{font-size:14px}.meta{gap:20px}.two-col{grid-template-columns:1fr}.workflow-grid,.cards{grid-template-columns:1fr}section{padding:48px 0}.slide{aspect-ratio:4/3}.gallery-caption{display:block}.cta{padding:35px 18px}.footer{display:block}.footer-links{margin-top:14px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Beam-inspired visual direction, built with Emad Hadid identity */
+:root{--bg:#000;--ink:#f4f5f7;--muted:#92949a;--line:#202126;--card:#050b22;--accent:#1768ff;--accent-ink:#fff;--soft:#071b42;--dark:#000;--radius:22px}
+body{background:#000;color:#f4f5f7;font-family:Arial,"Segoe UI",Tahoma,sans-serif}
+.site-nav{background:#050505;border:0;position:sticky;top:0}
+.nav{height:88px}.brand{font-size:17px}.mark{border-color:#1768ff;color:#fff;background:#071b42;border-radius:50%;width:43px;height:43px}.brand small{color:#777;letter-spacing:1.6px}
+.desktop-links{display:flex;gap:28px;margin-inline-start:auto;color:#b9bbc2;font-size:13px}.desktop-links a:hover{color:#fff}.actions{margin-inline-start:24px}
+.lang{border-color:#34363c;border-radius:999px;padding:9px 15px}.hamb{display:block;border:0;background:none;color:#fff;font-size:30px;line-height:1;padding:4px 8px}
+.hero{background:#000;padding:82px 0 58px}.hero:before{background:radial-gradient(ellipse at 70% 45%,#102b7840,transparent 45%)}
+.hero-grid{grid-template-columns:1fr;gap:36px}.hero-grid>div:first-child{max-width:850px}.eyebrow{display:inline-flex;border:1px solid #17416b;color:#4ba9ff;border-radius:17px;padding:9px 16px;letter-spacing:0;font-size:14px}.eyebrow:before{display:none}
+h1{font-size:clamp(42px,7vw,72px);font-weight:500;letter-spacing:-2px;max-width:900px;margin:32px 0 18px}h1 em{color:#fff}.lead{font-size:clamp(18px,2.4vw,25px);line-height:1.65;color:#92949a;max-width:900px}
+.primary{background:#1768ff;border-color:#1768ff;color:#fff;border-radius:12px}.outline{border-color:#303136;color:#fff;border-radius:12px}.btn{font-size:15px;min-height:54px;padding:13px 22px}
+.meta{border-color:#202126}.meta dt{color:#777}.meta dd{color:#f5f5f5}
+.visual{border:0;border-radius:24px;background:#02091c;box-shadow:0 0 0 1px #1557ff,0 0 32px #075bff80,0 0 85px #173dff55;overflow:hidden}.visual img{width:100%;display:block}
+section{background:#000}.two-col{grid-template-columns:1fr;gap:55px;border-color:#202126}.eyebrow-dark{color:#3c91ff}h2{font-size:clamp(30px,4vw,44px);font-weight:500;color:#f2f2f4}.section-copy{font-size:clamp(17px,2.3vw,23px);line-height:1.8;color:#999}.feature-list li{color:#a7a7ad;font-size:16px}.feature-list li:before{color:#2675ff}
+.workflows{padding-top:48px}.workflow-grid{grid-template-columns:1fr;gap:0}.workflow{background:transparent;border:0;border-bottom:1px solid #202126;border-radius:0;padding:19px 0}.number{color:#1768ff}.workflow h3{font-size:21px;font-weight:500}.workflow p{font-size:16px;color:#999}
+.slider{border:0;border-radius:24px;background:#03091b;box-shadow:0 0 0 1px #174dcb,0 0 36px #104bff80}.slide{aspect-ratio:16/10}.arrow{background:#080d1b;border-color:#1a3b85;color:#fff}.dots button{background:#555}.dots button[aria-current=true]{background:#1768ff}.gallery-caption{color:#85858c;font-size:13px}
+.more{border-color:#202126;background:linear-gradient(180deg,#020617,#061b43 70%,#000)}.cards{grid-template-columns:1fr;gap:15px}.card{background:linear-gradient(145deg,#061943,#020b2b);border:1px solid #17305b;border-radius:24px;padding:32px 28px;min-height:220px}.card:hover{border-color:#1768ff;transform:translateY(-2px)}.card small{color:#3b8cff}.card h3{font-size:24px;font-weight:500}.card p{font-size:15px;color:#9da8bd}.card span{font-size:16px;color:#2675ff}
+.cta{background:#000;border:1px solid #202126;border-radius:24px;padding:55px 25px}.cta p{font-size:17px;color:#999}
+footer{background:#000;border-top:1px solid #202126;color:#85858c}.footer strong{color:#fff}
+.menu-overlay{position:fixed;inset:0;z-index:100;background:#000;color:#fff;display:flex;flex-direction:column;padding:28px max(24px,calc((100vw - 1160px)/2));opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .22s ease,transform .22s ease,visibility .22s}
+.menu-overlay.open{opacity:1;visibility:visible;transform:none}.menu-top{display:flex;align-items:center;justify-content:space-between;min-height:62px}.menu-close{background:none;border:0;color:#fff;font-size:42px;font-weight:200;line-height:1}.menu-content{margin-top:42px;overflow:auto;flex:1}.menu-content details{border:0}.menu-content summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:17px 0;font-size:21px;cursor:pointer}.menu-content summary::-webkit-details-marker{display:none}.menu-content summary:after{content:"";width:11px;height:11px;border-right:2px solid #ddd;border-bottom:2px solid #ddd;transform:rotate(45deg);margin-inline-end:7px;transition:transform .2s}.menu-content details[open] summary:after{transform:rotate(225deg)}.menu-content details>a{display:block;padding:12px 0 12px 38px;color:#c5c5ca;font-size:18px}.menu-bottom{display:flex;justify-content:center;gap:12px;padding:25px 0 10px}.menu-bottom .btn{min-width:190px}
+@media(max-width:700px){.wrap{width:calc(100% - 40px)}.nav{height:74px}.desktop-links{display:none}.actions{margin-inline-start:auto}.hero{padding:68px 0 42px}.hero-grid{gap:28px}h1{font-size:42px;letter-spacing:-1px;margin:27px 0 13px}.lead{font-size:18px}.hero-actions{gap:10px}.meta{flex-wrap:wrap;gap:18px}.visual{border-radius:20px}.two-col{grid-template-columns:1fr;gap:43px}section{padding:53px 0}.workflow-grid,.cards{grid-template-columns:1fr}.card{min-height:190px;padding:28px 25px}.cta{padding:38px 20px}.menu-overlay{padding:22px 24px}.menu-content{margin-top:28px}.menu-content summary{font-size:20px;padding:17px 0}.menu-bottom{padding-bottom:max(12px,env(safe-area-inset-bottom));gap:10px}.menu-bottom .btn{min-width:0;flex:1;padding:12px 10px;font-size:14px}.footer{display:block}.footer-links{margin-top:15px}}
+@media(prefers-reduced-motion:reduce){.menu-overlay,.menu-content summary:after{transition:none}}
 </style>
 </head>
 <body>
-<nav><div class="wrap nav">
+<nav class="site-nav"><div class="wrap nav">
 <a class="brand" href="../index.html" aria-label="Emad Hadid Studio"><span class="mark">EH</span><span>EMAD HADID<small>DIGITAL STUDIO</small></span></a>
-<button class="hamb" id="hamb" aria-label="Open menu" aria-expanded="false">☰</button>
-<div class="menu" id="menu"><a href="../index.html"><span class="ar">المتجر الرئيسي</span><span class="de">Hauptshop</span></a><a href="#what"><span class="ar">ماذا تقدم</span><span class="de">Funktionen</span></a><a href="#how"><span class="ar">كيف تعمل</span><span class="de">Ablauf</span></a><a href="#workflows"><span class="ar">سير العمل</span><span class="de">Workflows</span></a><a href="#more"><span class="ar">مهارات أخرى</span><span class="de">Weitere Skills</span></a></div>
-<div class="actions"><button class="lang" id="lang" type="button">Deutsch</button><a class="contact-link" href="https://wa.me/4917656657466?text=Ich%20m%C3%B6chte%20die%20User-Stories-Skill%20anfragen" target="_blank" rel="noopener"><span class="ar">اطلب هذه المهارة</span><span class="de">Skill anfragen</span></a></div>
+<div class="desktop-links"><a href="../index.html"><span class="ar">المتجر</span><span class="de">Shop</span></a><a href="#what"><span class="ar">المهارة</span><span class="de">Skill</span></a><a href="#workflows"><span class="ar">سير العمل</span><span class="de">Workflows</span></a></div>
+<div class="actions"><button class="lang" id="lang" type="button">Deutsch</button><button class="hamb" id="hamb" aria-label="Open menu" aria-expanded="false">☰</button></div>
 </div></nav>
+<div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+<div class="menu-top"><a class="brand" href="../index.html"><span class="mark">EH</span><span>EMAD HADID<small>DIGITAL STUDIO</small></span></a><button class="menu-close" id="menuClose" aria-label="Close menu">×</button></div>
+<div class="menu-content">
+<details><summary><span class="ar">المنصة</span><span class="de">Plattform</span></summary><a href="../index.html#work"><span class="ar">المشاريع والأعمال</span><span class="de">Projekte</span></a><a href="../index.html#templates"><span class="ar">القوالب الرقمية</span><span class="de">Digitale Vorlagen</span></a></details>
+<details><summary><span class="ar">المهارات</span><span class="de">Skills</span></summary><a href="#what">User Stories</a><a href="#workflows"><span class="ar">سير العمل</span><span class="de">Workflows</span></a></details>
+<details><summary><span class="ar">الحلول</span><span class="de">Lösungen</span></summary><a href="../index.html#services"><span class="ar">حلول رقمية</span><span class="de">Digitale Lösungen</span></a><a href="../index.html#services"><span class="ar">تطوير الأنظمة</span><span class="de">Systementwicklung</span></a></details>
+<details><summary><span class="ar">الموارد</span><span class="de">Ressourcen</span></summary><a href="#gallery"><span class="ar">معاينة المهارة</span><span class="de">Skill-Vorschau</span></a><a href="https://github.com/EmadHadid" target="_blank" rel="noopener">GitHub</a></details>
+<details><summary><span class="ar">حول Emad Hadid</span><span class="de">Über uns</span></summary><a href="../index.html#contact"><span class="ar">تواصل معنا</span><span class="de">Kontakt</span></a><a href="mailto:emadhadid@hotmail.de">E-Mail</a></details>
+</div>
+<div class="menu-bottom"><a class="btn menu-try" href="../index.html"><span class="ar">استكشف المتجر</span><span class="de">Shop entdecken</span></a><a class="btn primary" href="https://wa.me/4917656657466?text=Ich%20m%C3%B6chte%20die%20User-Stories-Skill%20anfragen" target="_blank" rel="noopener"><span class="ar">احجز استشارة</span><span class="de">Demo buchen</span></a></div>
+</div>
 <main>
 <header class="hero"><div class="wrap hero-grid">
 <div><div class="eyebrow"><span class="ar">مهارة لتطوير المنتجات الرقمية</span><span class="de">PRODUCT DEVELOPMENT SKILL</span></div>
@@ -80,9 +114,11 @@ html[lang=de] body{font-family:Arial,"Segoe UI",sans-serif}html[lang=de] .ar{dis
  const root=document.documentElement, langButton=document.getElementById('lang');
  function setLanguage(lang){const ar=lang==='ar';root.lang=lang;root.dir=ar?'rtl':'ltr';langButton.textContent=ar?'Deutsch':'العربية';document.title=ar?'مهارة قصص المستخدم | Emad Hadid':'User Stories Skill | Emad Hadid';}
  langButton.addEventListener('click',()=>setLanguage(root.lang==='ar'?'de':'ar'));
- const menu=document.getElementById('menu'),hamb=document.getElementById('hamb');
- hamb.addEventListener('click',()=>{const open=menu.classList.toggle('open');hamb.setAttribute('aria-expanded',String(open));});
- menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');hamb.setAttribute('aria-expanded','false');}));
+ const overlay=document.getElementById('menuOverlay'),hamb=document.getElementById('hamb'),close=document.getElementById('menuClose');
+ function menuOpen(open){overlay.classList.toggle('open',open);overlay.setAttribute('aria-hidden',String(!open));hamb.setAttribute('aria-expanded',String(open));document.body.style.overflow=open?'hidden':'';}
+ hamb.addEventListener('click',()=>menuOpen(true));close.addEventListener('click',()=>menuOpen(false));
+ overlay.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menuOpen(false)));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')menuOpen(false);});
  const slides=document.getElementById('slides'),dots=document.getElementById('dots'),count=slides.children.length,countLabel=document.getElementById('slideCount');let current=0;
  function go(n){current=(n+count)%count;slides.style.transform='translateX('+(-100*current)+'%)';[...dots.children].forEach((d,k)=>d.setAttribute('aria-current',String(k===current)));countLabel.textContent=String(current+1).padStart(2,'0')+' / '+String(count).padStart(2,'0');}
  for(let n=0;n<count;n++){const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Go to screenshot '+(n+1));b.addEventListener('click',()=>go(n));dots.appendChild(b);}
