@@ -4,7 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Emad Hadid Studio — متجر المشاريع الرقمية</title>
 <meta name="description" content="متجر رقمي للأعمال والواجهات والأنظمة والقوالب. استكشف المشاريع، شاهد الشروحات، واحجز قالبك أو اطلب تنفيذه.">
-<meta name="theme-color" content="#101722">
+<meta name="theme-color" content="#06142e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Emad Hadid">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Cairo:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -70,16 +77,18 @@ html[lang="de"] body{font-family:"DM Sans",sans-serif;font-weight:400}
 
 /* Animated luminous frame inspired by the supplied reference */
 @property --frame-angle{syntax:"<angle>";inherits:false;initial-value:0deg}
-.site-glow-frame{position:fixed;inset:10px;z-index:9999;pointer-events:none;border-radius:34px;isolation:isolate}
-.site-glow-frame:before{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:5px;background:conic-gradient(from var(--frame-angle),#063bff 0deg,#13cfff 70deg,#d9faff 125deg,#744cff 185deg,#0645ff 250deg,#18d7ff 310deg,#063bff 360deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;filter:drop-shadow(0 0 9px #087cff) drop-shadow(0 0 24px #075dff88);animation:frameOrbit 9s linear infinite}
-.site-glow-frame:after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:1px solid #45caff66;box-shadow:0 0 18px #087cff66,inset 0 0 18px #087cff22;opacity:.8}
-@keyframes frameOrbit{to{--frame-angle:360deg}}
+.site-glow-frame{position:fixed;inset:8px;z-index:9999;pointer-events:none;border-radius:34px;isolation:isolate;overflow:visible}
+.site-glow-frame:before{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:6px;background:conic-gradient(from var(--frame-angle),#003cff 0deg,#00d9ff 55deg,#ffffff 95deg,#8b5cff 145deg,#004bff 205deg,#00eaff 270deg,#1745ff 325deg,#003cff 360deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;filter:drop-shadow(0 0 5px #00bfff) drop-shadow(0 0 16px #087cff) drop-shadow(0 0 38px #075dff) drop-shadow(0 0 70px #087cff99);animation:frameOrbit 4s linear infinite}
+.site-glow-frame:after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px solid #49caffaa;box-shadow:0 0 25px #087cff,inset 0 0 24px #087cff66,0 0 65px #075dff99;opacity:1;animation:framePulse 2.4s ease-in-out infinite alternate}
+@keyframes frameOrbit{to{--frame-angle:360deg}}\n@keyframes framePulse{from{filter:brightness(1);opacity:.72}to{filter:brightness(1.7);opacity:1}}
 @media(max-width:650px){.site-glow-frame{inset:5px;border-radius:20px}.site-glow-frame:before{padding:3px}.site-glow-frame:after{inset:-2px}}
 @media(prefers-reduced-motion:reduce){.site-glow-frame:before{animation:none}}
 
 </style>
 </head>
 <body>
+<div class="site-glow-frame" aria-hidden="true"></div>
+<button id="install-app" type="button" style="display:none;position:fixed;z-index:10001;bottom:22px;inset-inline-end:22px;border:1px solid #7ddcff;background:linear-gradient(135deg,#075cff,#00bfff);color:#fff;border-radius:999px;padding:12px 19px;font-weight:700;box-shadow:0 0 18px #078bff,0 0 38px #075dff88">تثبيت الموقع</button>
 <div class="site-glow-frame" aria-hidden="true"></div>
 <div class="topline"><div class="wrap"><span><b>EMAD HADID STUDIO</b> · حلول رقمية تُبنى لتعمل</span><span class="de">Digitale Produkte · klare Umsetzung</span><span class="ar">تصميم · تطوير · أنظمة ذكية</span></div></div>
 <header class="main-header"><div class="wrap nav"><a class="brand" href="#home"><span class="brand-mark">EH</span><span>EMAD HADID<small>DIGITAL STUDIO</small></span></a><nav class="links" id="navlinks"><a href="#work">Projekte</a><a href="skills/user-stories.html">Skills</a><a href="#templates">Vorlagen</a><a href="#services">Services</a><a href="#contact">Kontakt</a></nav><div class="nav-actions"><button class="lang" id="lang">Deutsch</button></div><button class="menu" id="menu" aria-label="Menü" aria-expanded="false">☰</button></div></header>
@@ -193,6 +202,12 @@ $$("[data-reserve]").forEach(b=>b.addEventListener("click",()=>{const name=b.dat
 function closeModal(){$("#modal").classList.remove("open")}
 $("#close").addEventListener("click",closeModal);$("#modal-close2").addEventListener("click",closeModal);$("#modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
 $("#year").textContent=new Date().getFullYear();setLang("ar");filter();
+// Install as a standalone app so browser address bars disappear after installation.
+let deferredInstallPrompt=null;const installButton=document.getElementById("install-app");
+window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();deferredInstallPrompt=event;installButton.style.display="block";});
+installButton.addEventListener("click",async()=>{if(deferredInstallPrompt){deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;installButton.style.display="none";}else{alert(/iPhone|iPad|iPod/i.test(navigator.userAgent)?"على iPhone: اضغط زر المشاركة ثم اختر Add to Home Screen (إضافة إلى الشاشة الرئيسية).":"استخدم قائمة المتصفح واختر Install app أو Add to Home Screen.");}});
+if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}
+if(window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone){installButton.style.display="none";}
 // Live repository catalogue: public repositories are added automatically when GitHub is reachable.
 (async()=>{try{let repos=[],page=1;while(page<=3){const r=await fetch("https://api.github.com/users/EmadHadid/repos?per_page=100&page="+page+"&sort=updated");if(!r.ok)break;const batch=await r.json();repos.push(...batch);if(batch.length<100)break;page++}const known=new Set(["EmadHadid","EmadHadid-Player"]);const extra=repos.filter(r=>!known.has(r.name));if(!extra.length)return;const grid=$("#products");extra.forEach(r=>{const el=document.createElement("article");el.className="product";el.dataset.cat="web";el.dataset.search=(r.name+" "+(r.description||"")+" "+(r.language||"")).toLowerCase();const cover=document.createElement("div");cover.className="cover";const img=document.createElement("img");img.src="assets/images/template-web.svg";img.alt="Project preview illustration";cover.append(img);const tag=document.createElement("span");tag.className="tag";tag.textContent=r.language||"GITHUB PROJECT";cover.append(tag);const body=document.createElement("div");body.className="product-body";const meta=document.createElement("div");meta.className="product-meta";meta.textContent=(r.language||"SOFTWARE")+" · "+(r.private?"PRIVATE":"PUBLIC");const title=document.createElement("h3");title.textContent=r.name;const desc=document.createElement("p");desc.textContent=r.description||"Repository and project files. Open the source to review its current contents.";const chips=document.createElement("div");chips.className="chips";const chip=document.createElement("span");chip.textContent="GitHub";chips.append(chip);const actions=document.createElement("div");actions.className="product-actions";const link=document.createElement("a");link.className="small-btn primary";link.href=r.html_url;link.target="_blank";link.rel="noopener";link.textContent=lang==="ar"?"افتح المشروع ↗":"Projekt öffnen ↗";actions.append(link);body.append(meta,title,desc,chips,actions);el.append(cover,body);grid.append(el)});filter()}catch(e){/* catalogue remains usable when GitHub API is unavailable */}})();
 
