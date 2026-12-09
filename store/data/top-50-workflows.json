@@ -31,7 +31,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/0735_Telegram_GoogleCalendar_Automation_Webhook.json",
-      "source_file": "0735_Telegram_GoogleCalendar_Automation_Webhook.json"
+      "source_file": "0735_Telegram_GoogleCalendar_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، قاعدة متجهات Qdrant، تنسيق المخرجات، OpenAI وغيرها من الخدمات، ويضم 36 عقدة ويتكامل مع 13 خدمات."
     },
     {
       "rank": 2,
@@ -59,7 +60,8 @@
         "Lmchatopenai"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1113_Telegram_Splitout_Automation_Scheduled.json",
-      "source_file": "1113_Telegram_Splitout_Automation_Scheduled.json"
+      "source_file": "1113_Telegram_Splitout_Automation_Scheduled.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Converttofile، تنفيذ سير عمل فرعي، Telegram، أداة سير العمل وغيرها من الخدمات، ويضم 49 عقدة ويتكامل مع 14 خدمات."
     },
     {
       "rank": 3,
@@ -92,7 +94,8 @@
         "Google Drive"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1836_Code_Googledocs_Automation_Webhook.json",
-      "source_file": "1836_Code_Googledocs_Automation_Webhook.json"
+      "source_file": "1836_Code_Googledocs_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Webhook، ذاكرة المحادثة، Lmchatgroq، سلسلة نماذج لغوية وغيرها من الخدمات، ويضم 53 عقدة ويتكامل مع 19 خدمات."
     },
     {
       "rank": 4,
@@ -115,7 +118,8 @@
         "Splitinbatches"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Splitout/1437_Splitout_Code_Automation_Triggered.json",
-      "source_file": "1437_Splitout_Code_Automation_Triggered.json"
+      "source_file": "1437_Splitout_Code_Automation_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Crypto، تنسيق المخرجات، نموذج OpenAI، Html وغيرها من الخدمات، ويضم 44 عقدة ويتكامل مع 9 خدمات."
     },
     {
       "rank": 5,
@@ -138,7 +142,8 @@
         "Lmchatopenai"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1904_Telegram_Limit_Process_Webhook.json",
-      "source_file": "1904_Telegram_Limit_Process_Webhook.json"
+      "source_file": "1904_Telegram_Limit_Process_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، Google Sheets، Textclassifier، Webhook وغيرها من الخدمات، ويضم 54 عقدة ويتكامل مع 9 خدمات."
     },
     {
       "rank": 6,
@@ -166,7 +171,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1539_Telegram_Splitout_Automation_Triggered.json",
-      "source_file": "1539_Telegram_Splitout_Automation_Triggered.json"
+      "source_file": "1539_Telegram_Splitout_Automation_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، قاعدة متجهات Supabase، Toolthink، نموذج Gemini وغيرها من الخدمات، ويضم 28 عقدة ويتكامل مع 14 خدمات."
     },
     {
       "rank": 7,
@@ -192,7 +198,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1596_Telegram_Code_Automate_Webhook.json",
-      "source_file": "1596_Telegram_Code_Automate_Webhook.json"
+      "source_file": "1596_Telegram_Code_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Toolhttprequest، Telegram، قاعدة متجهات Qdrant، أداة سير العمل وغيرها من الخدمات، ويضم 27 عقدة ويتكامل مع 12 خدمات."
     },
     {
       "rank": 8,
@@ -214,7 +221,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Microsofttodo/1494_Microsofttodo_Webhook_Automation_Webhook.json",
-      "source_file": "1494_Microsofttodo_Webhook_Automation_Webhook.json"
+      "source_file": "1494_Microsofttodo_Webhook_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين OneDrive، تنسيق المخرجات، Webhook، Microsoft Teams وغيرها من الخدمات، ويضم 45 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 9,
@@ -236,7 +244,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1982_Telegram_Splitout_Automation_Scheduled.json",
-      "source_file": "1982_Telegram_Splitout_Automation_Scheduled.json"
+      "source_file": "1982_Telegram_Splitout_Automation_Scheduled.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، قارئ RSS، OpenAI، طلبات HTTP وغيرها من الخدمات، ويضم 41 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 10,
@@ -258,7 +267,8 @@
         "Splitinbatches"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Splitout/1591_Splitout_Code_Automate_Webhook.json",
-      "source_file": "1591_Splitout_Code_Automate_Webhook.json"
+      "source_file": "1591_Splitout_Code_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين QuickChart، Cal.com، Webhook، طلبات HTTP وغيرها من الخدمات، ويضم 40 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 11,
@@ -280,7 +290,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Splitout/1930_Splitout_Code_Automate_Webhook.json",
-      "source_file": "1930_Splitout_Code_Automate_Webhook.json"
+      "source_file": "1930_Splitout_Code_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين تنسيق المخرجات، OpenAI، Webhook، Slack وغيرها من الخدمات، ويضم 34 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 12,
@@ -302,7 +313,8 @@
         "Splitinbatches"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Wait/2000_Wait_Code_Automate_Webhook.json",
-      "source_file": "2000_Wait_Code_Automate_Webhook.json"
+      "source_file": "2000_Wait_Code_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Removeduplicates، OpenAI، نموذج Gemini، Youtube وغيرها من الخدمات، ويضم 33 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 13,
@@ -327,7 +339,8 @@
         "Splitinbatches"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1765_Code_Filter_Process_Triggered.json",
-      "source_file": "1765_Code_Filter_Process_Triggered.json"
+      "source_file": "1765_Code_Filter_Process_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال معالجة البيانات والتحليل. يربط بين Google Sheets، Xml، تنسيق المخرجات، OpenAI وغيرها من الخدمات، ويضم 23 عقدة ويتكامل مع 11 خدمات."
     },
     {
       "rank": 14,
@@ -348,7 +361,8 @@
         "Lmchatopenai"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1182_Telegram_Webhook_Automation_Webhook.json",
-      "source_file": "1182_Telegram_Webhook_Automation_Webhook.json"
+      "source_file": "1182_Telegram_Webhook_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Converttofile، Telegram، Textclassifier، OpenAI وغيرها من الخدمات، ويضم 39 عقدة ويتكامل مع 7 خدمات."
     },
     {
       "rank": 15,
@@ -369,7 +383,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Splitout/1753_Splitout_Code_Automation_Webhook.json",
-      "source_file": "1753_Splitout_Code_Automation_Webhook.json"
+      "source_file": "1753_Splitout_Code_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين OpenAI، Toolwikipedia، طلبات HTTP، WordPress وغيرها من الخدمات، ويضم 37 عقدة ويتكامل مع 7 خدمات."
     },
     {
       "rank": 16,
@@ -390,7 +405,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Limit/1711_Limit_Code_Automate_Webhook.json",
-      "source_file": "1711_Limit_Code_Automate_Webhook.json"
+      "source_file": "1711_Limit_Code_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Converttofile، OpenAI، Webhook، طلبات HTTP وغيرها من الخدمات، ويضم 63 عقدة ويتكامل مع 7 خدمات."
     },
     {
       "rank": 17,
@@ -413,7 +429,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1813_Code_GoogleCalendar_Automation_Triggered.json",
-      "source_file": "1813_Code_GoogleCalendar_Automation_Triggered.json"
+      "source_file": "1813_Code_GoogleCalendar_Automation_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين تقويم Google، تنفيذ سير عمل فرعي، أداة سير العمل، تنسيق المخرجات وغيرها من الخدمات، ويضم 25 عقدة ويتكامل مع 9 خدمات."
     },
     {
       "rank": 18,
@@ -435,7 +452,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1178_Code_HTTP_Automation_Webhook.json",
-      "source_file": "1178_Code_HTTP_Automation_Webhook.json"
+      "source_file": "1178_Code_HTTP_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Twitter/X، Facebook، OpenAI، طلبات HTTP وغيرها من الخدمات، ويضم 30 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 19,
@@ -457,7 +475,8 @@
         "Splitout"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/0931_Telegram_Splitout_Monitor_Scheduled.json",
-      "source_file": "0931_Telegram_Splitout_Monitor_Scheduled.json"
+      "source_file": "0931_Telegram_Splitout_Monitor_Scheduled.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين QuickChart، Telegram، Notion، تنسيق المخرجات وغيرها من الخدمات، ويضم 28 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 20,
@@ -481,7 +500,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Datetime/1296_Datetime_Splitout_Process.json",
-      "source_file": "1296_Datetime_Splitout_Process.json"
+      "source_file": "1296_Datetime_Splitout_Process.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Emailsend، MySQL، Xml، Renamekeys وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 10 خدمات."
     },
     {
       "rank": 21,
@@ -510,7 +530,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Limit/0971_Limit_Splitout_Automation_Webhook.json",
-      "source_file": "0971_Limit_Splitout_Automation_Webhook.json"
+      "source_file": "0971_Limit_Splitout_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين قاعدة متجهات Qdrant، تنسيق المخرجات، نموذج Gemini، Embeddingsgooglegemini وغيرها من الخدمات، ويضم 72 عقدة ويتكامل مع 15 خدمات."
     },
     {
       "rank": 22,
@@ -527,7 +548,8 @@
         "Ssh"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1966_Code_Webhook_Automation_Webhook.json",
-      "source_file": "1966_Code_Webhook_Automation_Webhook.json"
+      "source_file": "1966_Code_Webhook_Automation_Webhook.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال أتمتة الأعمال. يربط بين Webhook، Respondtowebhook، SSH، ويضم 35 عقدة ويتكامل مع 3 خدمات."
     },
     {
       "rank": 23,
@@ -544,7 +566,8 @@
         "Ssh"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1825_Code_Webhook_Automation_Webhook.json",
-      "source_file": "1825_Code_Webhook_Automation_Webhook.json"
+      "source_file": "1825_Code_Webhook_Automation_Webhook.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال أتمتة الأعمال. يربط بين Webhook، Respondtowebhook، SSH، ويضم 34 عقدة ويتكامل مع 3 خدمات."
     },
     {
       "rank": 24,
@@ -567,7 +590,8 @@
         "Chainretrievalqa"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Stopanderror/1061_Stopanderror_Telegram_Automation_Triggered.json",
-      "source_file": "1061_Stopanderror_Telegram_Automation_Triggered.json"
+      "source_file": "1061_Stopanderror_Telegram_Automation_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، Retrievervectorstore، OpenAI، Lmchatgroq وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 9 خدمات."
     },
     {
       "rank": 25,
@@ -590,7 +614,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Airtoptool/1681_Airtoptool_Slack_Automation_Triggered.json",
-      "source_file": "1681_Airtoptool_Slack_Automation_Triggered.json"
+      "source_file": "1681_Airtoptool_Slack_Automation_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Lmchatanthropic، تنفيذ سير عمل فرعي، أداة سير العمل، تنسيق المخرجات وغيرها من الخدمات، ويضم 19 عقدة ويتكامل مع 9 خدمات."
     },
     {
       "rank": 26,
@@ -613,7 +638,8 @@
         "Splitinbatches"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1843_Telegram_Code_Automate_Triggered.json",
-      "source_file": "1843_Telegram_Code_Automate_Triggered.json"
+      "source_file": "1843_Telegram_Code_Automate_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين PostgreSQL، Telegram، Cal.com، OpenAI وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 9 خدمات."
     },
     {
       "rank": 27,
@@ -636,7 +662,8 @@
         "Documentbinaryinputloader"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Webhook/1255_Webhook_Respondtowebhook_Automate_Webhook.json",
-      "source_file": "1255_Webhook_Respondtowebhook_Automate_Webhook.json"
+      "source_file": "1255_Webhook_Respondtowebhook_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Retrievervectorstore، قاعدة متجهات Qdrant، OpenAI، Webhook وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 9 خدمات."
     },
     {
       "rank": 28,
@@ -657,7 +684,8 @@
         "Airtable"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Linkedin/1280_Linkedin_Telegram_Automation_Scheduled.json",
-      "source_file": "1280_Linkedin_Telegram_Automation_Scheduled.json"
+      "source_file": "1280_Linkedin_Telegram_Automation_Scheduled.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال إدارة التواصل الاجتماعي. يربط بين Twitter/X، Telegram، OpenAI، Markdown وغيرها من الخدمات، ويضم 26 عقدة ويتكامل مع 7 خدمات."
     },
     {
       "rank": 29,
@@ -677,7 +705,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Webhook/1252_Webhook_Respondtowebhook_Automation_Webhook.json",
-      "source_file": "1252_Webhook_Respondtowebhook_Automation_Webhook.json"
+      "source_file": "1252_Webhook_Respondtowebhook_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Cal.com، OpenAI، Webhook، طلبات HTTP وغيرها من الخدمات، ويضم 30 عقدة ويتكامل مع 6 خدمات."
     },
     {
       "rank": 30,
@@ -700,7 +729,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/1535_HTTP_Form_Automate_Webhook.json",
-      "source_file": "1535_HTTP_Form_Automate_Webhook.json"
+      "source_file": "1535_HTTP_Form_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Notion، نموذج OpenAI، Slack، طلبات HTTP وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 9 خدمات."
     },
     {
       "rank": 31,
@@ -722,7 +752,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Googledocs/1287_Googledocs_Googledrivetool_Monitor_Triggered.json",
-      "source_file": "1287_Googledocs_Googledrivetool_Monitor_Triggered.json"
+      "source_file": "1287_Googledocs_Googledrivetool_Monitor_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التخزين وإدارة الملفات. يربط بين Googledrivetool، Google Drive، Lmchatgroq، Googlesheetstool وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 32,
@@ -744,7 +775,8 @@
         "Informationextractor"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Googlesheets/1661_GoogleSheets_Stickynote_Monitor_Triggered.json",
-      "source_file": "1661_GoogleSheets_Stickynote_Monitor_Triggered.json"
+      "source_file": "1661_GoogleSheets_Stickynote_Monitor_Triggered.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين تنفيذ سير عمل فرعي، Google Sheets، أداة سير العمل، OpenAI وغيرها من الخدمات، ويضم 10 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 33,
@@ -765,7 +797,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1756_Code_HTTP_Automation_Webhook.json",
-      "source_file": "1756_Code_HTTP_Automation_Webhook.json"
+      "source_file": "1756_Code_HTTP_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين تنفيذ سير عمل فرعي، أداة سير العمل، OpenAI، طلبات HTTP وغيرها من الخدمات، ويضم 23 عقدة ويتكامل مع 7 خدمات."
     },
     {
       "rank": 34,
@@ -789,7 +822,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Extractfromfile/0741_Extractfromfile_Stickynote_Automation_Triggered.json",
-      "source_file": "0741_Extractfromfile_Stickynote_Automation_Triggered.json"
+      "source_file": "0741_Extractfromfile_Stickynote_Automation_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال معالجة البيانات والتحليل. يربط بين OpenAI، Google Drive، ذاكرة المحادثة، قاعدة متجهات Milvus وغيرها من الخدمات، ويضم 14 عقدة ويتكامل مع 10 خدمات."
     },
     {
       "rank": 35,
@@ -811,7 +845,8 @@
         "Google Sheets"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Extractfromfile/1764_Extractfromfile_HTTP_Automation_Webhook.json",
-      "source_file": "1764_Extractfromfile_HTTP_Automation_Webhook.json"
+      "source_file": "1764_Extractfromfile_HTTP_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين تنسيق المخرجات، OpenAI، Google Drive، طلبات HTTP وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 36,
@@ -833,7 +868,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Executiondata/1754_Executiondata_Slack_Automate_Webhook.json",
-      "source_file": "1754_Executiondata_Slack_Automate_Webhook.json"
+      "source_file": "1754_Executiondata_Slack_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Toolcode، Toolhttprequest، Executiondata، OpenAI وغيرها من الخدمات، ويضم 16 عقدة ويتكامل مع 8 خدمات."
     },
     {
       "rank": 37,
@@ -852,7 +888,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Stickynote/1907_Stickynote_Converttofile_Automation_Triggered.json",
-      "source_file": "1907_Stickynote_Converttofile_Automation_Triggered.json"
+      "source_file": "1907_Stickynote_Converttofile_Automation_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال معالجة البيانات والتحليل. يربط بين Converttofile، Lmchatollama، Chat، وكيل ذكاء اصطناعي وغيرها من الخدمات، ويضم 28 عقدة ويتكامل مع 5 خدمات."
     },
     {
       "rank": 38,
@@ -871,7 +908,8 @@
         "Mautic"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Mautic/1526_Mautic_Webhook_Automation_Webhook.json",
-      "source_file": "1526_Mautic_Webhook_Automation_Webhook.json"
+      "source_file": "1526_Mautic_Webhook_Automation_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التسويق والإعلانات. يربط بين Shopify، Crypto، Webhook، Graph QL وغيرها من الخدمات، ويضم 26 عقدة ويتكامل مع 5 خدمات."
     },
     {
       "rank": 39,
@@ -892,7 +930,8 @@
         "Google Sheets"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/1811_HTTP_GoogleSheets_Automate_Webhook.json",
-      "source_file": "1811_HTTP_GoogleSheets_Automate_Webhook.json"
+      "source_file": "1811_HTTP_GoogleSheets_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين وكيل ذكاء اصطناعي، Webhook، نموذج Gemini، طلبات HTTP وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 7 خدمات."
     },
     {
       "rank": 40,
@@ -909,7 +948,8 @@
         "Google Sheets"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/0347_HTTP_GoogleSheets_Sync_Webhook.json",
-      "source_file": "0347_HTTP_GoogleSheets_Sync_Webhook.json"
+      "source_file": "0347_HTTP_GoogleSheets_Sync_Webhook.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال استخراج البيانات والويب. يربط بين Webhook، طلبات HTTP، Google Sheets، ويضم 22 عقدة ويتكامل مع 3 خدمات."
     },
     {
       "rank": 41,
@@ -926,7 +966,8 @@
         "Extractfromfile"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1814_Code_Extractfromfile_Automate_Webhook.json",
-      "source_file": "1814_Code_Extractfromfile_Automate_Webhook.json"
+      "source_file": "1814_Code_Extractfromfile_Automate_Webhook.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين Google Drive، طلبات HTTP، استخراج البيانات من الملفات، ويضم 21 عقدة ويتكامل مع 3 خدمات."
     },
     {
       "rank": 42,
@@ -946,7 +987,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/0739_HTTP_Form_Automate_Webhook.json",
-      "source_file": "0739_HTTP_Form_Automate_Webhook.json"
+      "source_file": "0739_HTTP_Form_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Zoom، Google Sheets، طلبات HTTP، Gmail وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 6 خدمات."
     },
     {
       "rank": 43,
@@ -963,7 +1005,8 @@
         "Extractfromfile"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/1885_HTTP_Extractfromfile_Automation_Webhook.json",
-      "source_file": "1885_HTTP_Extractfromfile_Automation_Webhook.json"
+      "source_file": "1885_HTTP_Extractfromfile_Automation_Webhook.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال استخراج البيانات والويب. يربط بين Webhook، طلبات HTTP، استخراج البيانات من الملفات، ويضم 21 عقدة ويتكامل مع 3 خدمات."
     },
     {
       "rank": 44,
@@ -980,7 +1023,8 @@
         "Httprequest"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Noop/0083_Noop_HTTP_Automation_Webhook.json",
-      "source_file": "0083_Noop_HTTP_Automation_Webhook.json"
+      "source_file": "0083_Noop_HTTP_Automation_Webhook.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال استخراج البيانات والويب. يربط بين Cal.com، Webhook، طلبات HTTP، ويضم 21 عقدة ويتكامل مع 3 خدمات."
     },
     {
       "rank": 45,
@@ -1000,7 +1044,8 @@
         "Agent"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Mongodbtool/0511_Mongodbtool_Stickynote_Automation_Triggered.json",
-      "source_file": "0511_Mongodbtool_Stickynote_Automation_Triggered.json"
+      "source_file": "0511_Mongodbtool_Stickynote_Automation_Triggered.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين أداة سير العمل، OpenAI، ذاكرة المحادثة، MongoDB وغيرها من الخدمات، ويضم 8 عقدة ويتكامل مع 6 خدمات."
     },
     {
       "rank": 46,
@@ -1020,7 +1065,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Form/1420_Form_Extractfromfile_Automate_Triggered.json",
-      "source_file": "1420_Form_Extractfromfile_Automate_Triggered.json"
+      "source_file": "1420_Form_Extractfromfile_Automate_Triggered.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين نموذج Gemini، سلسلة نماذج لغوية، Gmail، استخراج البيانات من الملفات وغيرها من الخدمات، ويضم 7 عقدة ويتكامل مع 6 خدمات."
     },
     {
       "rank": 47,
@@ -1040,7 +1086,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Linkedin/1951_Linkedin_Webhook_Automate_Webhook.json",
-      "source_file": "1951_Linkedin_Webhook_Automate_Webhook.json"
+      "source_file": "1951_Linkedin_Webhook_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال إدارة التواصل الاجتماعي. يربط بين Emailsend، Cal.com، Webhook، LinkedIn وغيرها من الخدمات، ويضم 16 عقدة ويتكامل مع 6 خدمات."
     },
     {
       "rank": 48,
@@ -1059,7 +1106,8 @@
         "Splitinbatches"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Dropbox/0969_Dropbox_Manual_Automate_Webhook.json",
-      "source_file": "0969_Dropbox_Manual_Automate_Webhook.json"
+      "source_file": "0969_Dropbox_Manual_Automate_Webhook.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التخزين وإدارة الملفات. يربط بين Dropbox، Movebinarydata، طلبات HTTP، Airtable وغيرها من الخدمات، ويضم 19 عقدة ويتكامل مع 5 خدمات."
     },
     {
       "rank": 49,
@@ -1078,7 +1126,8 @@
         "Google Sheets"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Googleslides/0754_Googleslides_Noop_Automation_Triggered.json",
-      "source_file": "0754_Googleslides_Noop_Automation_Triggered.json"
+      "source_file": "0754_Googleslides_Noop_Automation_Triggered.json",
+      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال المحتوى والفيديو. يربط بين Google Drive، Googleslides، Gmail، Server-Sent Events وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 5 خدمات."
     },
     {
       "rank": 50,
@@ -1096,7 +1145,8 @@
         "Form Trigger"
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Webhook/1770_Webhook_Extractfromfile_Automation_Webhook.json",
-      "source_file": "1770_Webhook_Extractfromfile_Automation_Webhook.json"
+      "source_file": "1770_Webhook_Extractfromfile_Automation_Webhook.json",
+      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين Cal.com، Webhook، طلبات HTTP، مشغّل النماذج، ويضم 9 عقدة ويتكامل مع 4 خدمات."
     }
   ]
 }
