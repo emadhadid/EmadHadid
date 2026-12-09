@@ -10,7 +10,7 @@
       "rank": 1,
       "id": "0735_Telegram_GoogleCalendar_Automation_Webhook",
       "name": "AI Phone Agent with RetellAI",
-      "description": "Complex multi-step automation that orchestrates Telegram, Vectorstoreqdrant, and Outputparserstructured for data processing. Uses 36 nodes and integrates with 13 services.",
+      "description": "Turn incoming conversations into an AI-powered phone assistant. This workflow connects Telegram, OpenAI and a retrieval knowledge base, with webhook and Cal.com steps for handling requests and scheduling.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -32,13 +32,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/0735_Telegram_GoogleCalendar_Automation_Webhook.json",
       "source_file": "0735_Telegram_GoogleCalendar_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، قاعدة متجهات Qdrant، تنسيق المخرجات، OpenAI وغيرها من الخدمات، ويضم 36 عقدة ويتكامل مع 13 خدمات."
+      "description_ar": "حوّل المحادثات إلى خدمة هاتفية ذكية: وكيل صوتي يستقبل الطلبات عبر Telegram، يفهمها بالذكاء الاصطناعي، ويستعين بقاعدة معرفة ومواعيد Cal.com لتنظيم الردود والحجوزات. مناسب لبناء مساعد تفاعلي يعمل عبر قنوات متعددة."
     },
     {
       "rank": 2,
       "id": "1113_Telegram_Splitout_Automation_Scheduled",
       "name": "🤖🧑‍💻 AI Agent  for Top n8n Creators Leaderboard Reporting",
-      "description": "Complex multi-step automation that orchestrates Converttofile, Executeworkflow, and Telegram for data processing. Uses 49 nodes and integrates with 14 services.",
+      "description": "Build an automated leaderboard and reporting pipeline for n8n creators. Gather and process creator data, generate shareable reports, and distribute the results through Telegram and Gmail with files stored in Google Drive.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -61,13 +61,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1113_Telegram_Splitout_Automation_Scheduled.json",
       "source_file": "1113_Telegram_Splitout_Automation_Scheduled.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Converttofile، تنفيذ سير عمل فرعي، Telegram، أداة سير العمل وغيرها من الخدمات، ويضم 49 عقدة ويتكامل مع 14 خدمات."
+      "description_ar": "حوّل بيانات منشئي محتوى n8n إلى لوحة ترتيب وتقارير تلقائية. يجمع الوكيل المعلومات، يعالجها ويولّد تقارير قابلة للمشاركة، ثم يرسل النتائج عبر Telegram وGmail مع إمكانية حفظ الملفات على Google Drive."
     },
     {
       "rank": 3,
       "id": "1836_Code_Googledocs_Automation_Webhook",
       "name": "Tech Radar",
-      "description": "Complex multi-step automation that orchestrates Webhook, Memorybufferwindow, and Lmchatgroq for data processing. Uses 53 nodes and integrates with 19 services.",
+      "description": "Create a technology radar from scattered information. This workflow combines multiple AI models, webhooks, knowledge retrieval and database connections to organize signals into structured Google Sheets and Docs reports.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -95,13 +95,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1836_Code_Googledocs_Automation_Webhook.json",
       "source_file": "1836_Code_Googledocs_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Webhook، ذاكرة المحادثة، Lmchatgroq، سلسلة نماذج لغوية وغيرها من الخدمات، ويضم 53 عقدة ويتكامل مع 19 خدمات."
+      "description_ar": "راقب التقنيات والاتجاهات من مكان واحد. يجمع هذا النظام البيانات من مصادر متعددة، ويحللها بمساعدة نماذج ذكاء اصطناعي مختلفة، ثم ينظم النتائج في قاعدة بيانات وتقارير Google Sheets وDocs لتكوين رؤية أوضح لاتخاذ القرار."
     },
     {
       "rank": 4,
       "id": "1437_Splitout_Code_Automation_Triggered",
       "name": "AI Logo Sheet Extractor to Airtable",
-      "description": "Complex multi-step automation that orchestrates Crypto, Outputparserstructured, and Lmchatopenai for data processing. Uses 44 nodes and integrates with 9 services.",
+      "description": "Extract logos from image sheets and organize the results in Airtable. The workflow accepts submissions, processes image-related data and structures the output for easier review and asset management.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -119,13 +119,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Splitout/1437_Splitout_Code_Automation_Triggered.json",
       "source_file": "1437_Splitout_Code_Automation_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Crypto، تنسيق المخرجات، نموذج OpenAI، Html وغيرها من الخدمات، ويضم 44 عقدة ويتكامل مع 9 خدمات."
+      "description_ar": "استخرج الشعارات من الصور وأنشئ منها لوحة منظمة تلقائياً. يستقبل القالب الملفات، يعالج الصور والبيانات، ثم يرسل النتائج إلى Airtable لتسهيل مراجعة الأصول البصرية وتصنيفها وإدارتها."
     },
     {
       "rank": 5,
       "id": "1904_Telegram_Limit_Process_Webhook",
       "name": "✨🔪 Advanced AI Powered Document Parsing & Text Extraction with Llama Parse",
-      "description": "Complex multi-step automation that orchestrates Telegram, Google Sheets, and Textclassifier for data processing. Uses 54 nodes and integrates with 9 services.",
+      "description": "Turn incoming documents into searchable, structured information. Extract and classify text, apply AI analysis, then route useful results through Telegram, Gmail, Google Sheets and Drive.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -143,13 +143,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1904_Telegram_Limit_Process_Webhook.json",
       "source_file": "1904_Telegram_Limit_Process_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، Google Sheets، Textclassifier، Webhook وغيرها من الخدمات، ويضم 54 عقدة ويتكامل مع 9 خدمات."
+      "description_ar": "حوّل المستندات الطويلة إلى معلومات قابلة للاستخدام. يستقبل الملفات والرسائل، يستخرج النصوص، يصنّف المحتوى ويحلله بالذكاء الاصطناعي، ثم يوزّع النتائج عبر Telegram وGmail ويحفظ البيانات في Google Sheets وDrive."
     },
     {
       "rank": 6,
       "id": "1539_Telegram_Splitout_Automation_Triggered",
       "name": "AI Document Assistant via Telegram + Supabase",
-      "description": "Complex multi-step automation that orchestrates Telegram, Vectorstoresupabase, and Toolthink for data processing. Uses 28 nodes and integrates with 14 services.",
+      "description": "Give your Telegram users a document-aware AI assistant. It retrieves relevant passages from a Supabase knowledge base and uses Gemini to compose context-aware answers from submitted files and questions.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -172,13 +172,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1539_Telegram_Splitout_Automation_Triggered.json",
       "source_file": "1539_Telegram_Splitout_Automation_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، قاعدة متجهات Supabase، Toolthink، نموذج Gemini وغيرها من الخدمات، ويضم 28 عقدة ويتكامل مع 14 خدمات."
+      "description_ar": "اجعل Telegram مكتباً لمساعدك الذكي في المستندات. أرسل ملفاً أو سؤالاً، ليبحث الوكيل داخل قاعدة معرفة Supabase ويسترجع المقاطع المناسبة، ثم يصوغ إجابة مدعومة بالمحتوى باستخدام Gemini."
     },
     {
       "rank": 7,
       "id": "1596_Telegram_Code_Automate_Webhook",
       "name": "Parents smart bot",
-      "description": "Complex multi-step automation that orchestrates Toolhttprequest, Telegram, and Vectorstoreqdrant for data processing. Uses 27 nodes and integrates with 12 services.",
+      "description": "An always-available family assistant in Telegram. It combines conversational AI, memory, knowledge lookup, calculations and calendar scheduling tools in one practical chat experience.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -199,13 +199,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1596_Telegram_Code_Automate_Webhook.json",
       "source_file": "1596_Telegram_Code_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Toolhttprequest، Telegram، قاعدة متجهات Qdrant، أداة سير العمل وغيرها من الخدمات، ويضم 27 عقدة ويتكامل مع 12 خدمات."
+      "description_ar": "مساعد ذكي للعائلة عبر Telegram: يجيب عن الأسئلة، يستعين بمصادر معرفة وأدوات بحث وحساب، ويمكنه تنظيم المواعيد عبر Cal.com. يجمع بين فهم الطلبات والذاكرة والوصول إلى المعلومات في تجربة محادثة واحدة."
     },
     {
       "rank": 8,
       "id": "1494_Microsofttodo_Webhook_Automation_Webhook",
       "name": "MiniBear Webhook",
-      "description": "Complex multi-step automation that orchestrates OneDrive, Outputparserstructured, and Webhook for data processing. Uses 45 nodes and integrates with 8 services.",
+      "description": "Route incoming web requests into a structured processing pipeline. Extract key details, format the results and pass them to Microsoft Teams, OneDrive and task follow-up steps.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -222,13 +222,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Microsofttodo/1494_Microsofttodo_Webhook_Automation_Webhook.json",
       "source_file": "1494_Microsofttodo_Webhook_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين OneDrive، تنسيق المخرجات، Webhook، Microsoft Teams وغيرها من الخدمات، ويضم 45 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "استقبل طلبات الويب تلقائياً، واستخرج منها البيانات المهمة، ثم نسّقها وأرسلها إلى Microsoft Teams وOneDrive مع إمكانية إنشاء مهام متابعة. نقطة انطلاق عملية لمعالجة الطلبات وتوجيهها دون إدخال يدوي متكرر."
     },
     {
       "rank": 9,
       "id": "1982_Telegram_Splitout_Automation_Scheduled",
       "name": "🎦💌Advanced YouTube RSS Feed Buddy for Your Favorite Channels",
-      "description": "Complex multi-step automation that orchestrates Telegram, Rssfeedread, and OpenAI for data processing. Uses 41 nodes and integrates with 8 services.",
+      "description": "Keep up with new videos from selected YouTube channels. Monitor RSS feeds, generate AI summaries and deliver useful updates through Telegram or email.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -245,13 +245,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1982_Telegram_Splitout_Automation_Scheduled.json",
       "source_file": "1982_Telegram_Splitout_Automation_Scheduled.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، قارئ RSS، OpenAI، طلبات HTTP وغيرها من الخدمات، ويضم 41 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "لا تفوّت فيديو جديداً من قنواتك المفضلة. يتابع القالب خلاصات YouTube عبر RSS، يلخص المحتوى بالذكاء الاصطناعي، ثم يرسل لك أبرز المستجدات عبر Telegram أو البريد الإلكتروني."
     },
     {
       "rank": 10,
       "id": "1591_Splitout_Code_Automate_Webhook",
       "name": "n8n Subworkflow Dependency Graph & Auto-Tagging",
-      "description": "Complex multi-step automation that orchestrates Quickchart, Cal.com, and Webhook for data processing. Uses 40 nodes and integrates with 8 services.",
+      "description": "Map dependencies between n8n sub-workflows and make complex automations easier to understand. Generate visual summaries and organize workflow metadata for maintenance and oversight.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -268,13 +268,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Splitout/1591_Splitout_Code_Automate_Webhook.json",
       "source_file": "1591_Splitout_Code_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين QuickChart، Cal.com، Webhook، طلبات HTTP وغيرها من الخدمات، ويضم 40 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "افهم ترابط سير العمل داخل n8n بصورة أوضح. يحلل القالب الاعتماديات بين العمليات، ويجهز مخططاً بصرياً عبر QuickChart، ثم يساعد على تصنيفها وتنظيمها تلقائياً."
     },
     {
       "rank": 11,
       "id": "1930_Splitout_Code_Automate_Webhook",
       "name": "AI powered SEO Keyword Research Automation - The vibe Marketer",
-      "description": "Complex multi-step automation that orchestrates Outputparserstructured, OpenAI, and Webhook for data processing. Uses 34 nodes and integrates with 8 services.",
+      "description": "Turn seed keywords into a focused SEO research process. Expand and analyze keyword ideas with OpenAI, organize findings in NocoDB and keep the team updated through Slack.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -291,13 +291,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Splitout/1930_Splitout_Code_Automate_Webhook.json",
       "source_file": "1930_Splitout_Code_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين تنسيق المخرجات، OpenAI، Webhook، Slack وغيرها من الخدمات، ويضم 34 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "ابحث عن فرص SEO بذكاء: يستقبل الكلمات المفتاحية، يوسعها ويحللها باستخدام OpenAI، ثم ينظم النتائج في NocoDB ويرسل تحديثات الفريق عبر Slack لتسريع إعداد خطة المحتوى."
     },
     {
       "rank": 12,
       "id": "2000_Wait_Code_Automate_Webhook",
       "name": "Youtube_Automation",
-      "description": "Complex multi-step automation that orchestrates Removeduplicates, OpenAI, and Lmchatgooglegemini for data processing. Uses 33 nodes and integrates with 8 services.",
+      "description": "Streamline a YouTube content workflow with AI-assisted processing, duplicate removal and structured task handling, from submitted inputs through the next production steps.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -314,13 +314,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Wait/2000_Wait_Code_Automate_Webhook.json",
       "source_file": "2000_Wait_Code_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Removeduplicates، OpenAI، نموذج Gemini، Youtube وغيرها من الخدمات، ويضم 33 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "حوّل أفكار الفيديو إلى عملية نشر أكثر تنظيماً. يعالج القالب بيانات YouTube، يزيل التكرار، ويستخدم الذكاء الاصطناعي للمساعدة في تجهيز المحتوى وتقسيم المهام قبل متابعة التنفيذ."
     },
     {
       "rank": 13,
       "id": "1765_Code_Filter_Process_Triggered",
       "name": "Colombian Invoices Processing",
-      "description": "Complex multi-step automation that orchestrates Google Sheets, Xml, and Outputparserstructured for data processing. Uses 23 nodes and integrates with 11 services.",
+      "description": "Automate invoice intake and data capture. Extract fields from documents, validate and calculate values, then update Google Sheets while archiving source files in Drive.",
       "category": "Data Processing & Analysis",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -340,13 +340,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1765_Code_Filter_Process_Triggered.json",
       "source_file": "1765_Code_Filter_Process_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال معالجة البيانات والتحليل. يربط بين Google Sheets، Xml، تنسيق المخرجات، OpenAI وغيرها من الخدمات، ويضم 23 عقدة ويتكامل مع 11 خدمات."
+      "description_ar": "سرّع معالجة الفواتير: يستخرج البيانات من المستندات، يقرأ الحقول المنظمة، ويتحقق من الحسابات ثم يحدّث Google Sheets ويحفظ الملفات في Drive. مناسب لتقليل الإدخال اليدوي في دورة الفواتير."
     },
     {
       "rank": 14,
       "id": "1182_Telegram_Webhook_Automation_Webhook",
       "name": "🤖 Telegram Messaging Agent for Text/Audio/Images",
-      "description": "Complex multi-step automation that orchestrates Converttofile, Telegram, and Textclassifier for data processing. Uses 39 nodes and integrates with 7 services.",
+      "description": "A multimodal Telegram assistant that can process text, audio and images. Classify incoming messages, extract useful content and use OpenAI to prepare structured responses.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -362,13 +362,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1182_Telegram_Webhook_Automation_Webhook.json",
       "source_file": "1182_Telegram_Webhook_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Converttofile، Telegram، Textclassifier، OpenAI وغيرها من الخدمات، ويضم 39 عقدة ويتكامل مع 7 خدمات."
+      "description_ar": "مساعد Telegram متعدد الوسائط يفهم الرسائل النصية والصوتية والصور. يصنّف المدخلات، يستخرج محتواها ويستعين بـ OpenAI لصياغة رد أو تحويل المعلومات إلى مخرجات منظمة."
     },
     {
       "rank": 15,
       "id": "1753_Splitout_Code_Automation_Webhook",
       "name": "Write a WordPress post with AI (starting from a few keywords)",
-      "description": "Complex multi-step automation that orchestrates OpenAI, Toolwikipedia, and Httprequest for data processing. Uses 37 nodes and integrates with 7 services.",
+      "description": "Create WordPress article drafts from a handful of keywords. Research supporting information, shape it into a coherent post and pass the draft into a customizable publishing workflow.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -384,13 +384,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Splitout/1753_Splitout_Code_Automation_Webhook.json",
       "source_file": "1753_Splitout_Code_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين OpenAI، Toolwikipedia، طلبات HTTP، WordPress وغيرها من الخدمات، ويضم 37 عقدة ويتكامل مع 7 خدمات."
+      "description_ar": "ابدأ من بضع كلمات مفتاحية ودع الذكاء الاصطناعي يساعدك في إعداد مسودة مقال WordPress. يجمع المعلومات، ينظم النص ويجهزه للإرسال إلى موقعك ضمن مسار عمل قابل للتخصيص."
     },
     {
       "rank": 16,
       "id": "1711_Limit_Code_Automate_Webhook",
       "name": "Selenium Ultimate Scraper Workflow",
-      "description": "Complex multi-step automation that orchestrates Converttofile, OpenAI, and Webhook for data processing. Uses 63 nodes and integrates with 7 services.",
+      "description": "Collect and process web data with a Selenium-based scraping pipeline. Accept a request, extract page content and return structured results for downstream analysis.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -406,13 +406,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Limit/1711_Limit_Code_Automate_Webhook.json",
       "source_file": "1711_Limit_Code_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Converttofile، OpenAI، Webhook، طلبات HTTP وغيرها من الخدمات، ويضم 63 عقدة ويتكامل مع 7 خدمات."
+      "description_ar": "اجمع البيانات من صفحات الويب باستخدام Selenium ثم مرر النتائج إلى خطوات المعالجة والتحليل. يتضمن القالب استقبال الطلبات وإرجاع المخرجات، ما يجعله أساساً قابلاً للتطوير لمهام جمع البيانات المتكررة."
     },
     {
       "rank": 17,
       "id": "1813_Code_GoogleCalendar_Automation_Triggered",
       "name": "Inverview Scheduler",
-      "description": "Complex multi-step automation that orchestrates Google Calendar, Executeworkflow, and Toolworkflow for data processing. Uses 25 nodes and integrates with 9 services.",
+      "description": "Coordinate interview scheduling with Google Calendar and Cal.com. Use AI-assisted conversation handling and workflow steps to keep candidate details and appointment planning organized.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -430,13 +430,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1813_Code_GoogleCalendar_Automation_Triggered.json",
       "source_file": "1813_Code_GoogleCalendar_Automation_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين تقويم Google، تنفيذ سير عمل فرعي، أداة سير العمل، تنسيق المخرجات وغيرها من الخدمات، ويضم 25 عقدة ويتكامل مع 9 خدمات."
+      "description_ar": "نظّم مواعيد المقابلات دون تبادل طويل للرسائل. ينسق القالب بيانات المرشحين والمواعيد مع Google Calendar وCal.com، ويستخدم الذكاء الاصطناعي للمساعدة في إدارة المحادثة وتحديث سير العملية."
     },
     {
       "rank": 18,
       "id": "1178_Code_HTTP_Automation_Webhook",
       "name": "Publish Videos & Images - Blotato",
-      "description": "Complex multi-step automation that orchestrates Twitter/X, Facebook, and OpenAI for data processing. Uses 30 nodes and integrates with 8 services.",
+      "description": "Prepare and publish social content across Instagram, Facebook, LinkedIn and X. Keep post information organized in Airtable and coordinate publishing through Blotato.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -453,13 +453,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1178_Code_HTTP_Automation_Webhook.json",
       "source_file": "1178_Code_HTTP_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Twitter/X، Facebook، OpenAI، طلبات HTTP وغيرها من الخدمات، ويضم 30 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "جهّز المحتوى وانشره عبر عدة منصات اجتماعية من مسار واحد. يربط Blotato مع Instagram وFacebook وLinkedIn وX، ويستخدم Airtable لتنظيم بيانات المنشورات ومتابعة عمليات النشر."
     },
     {
       "rank": 19,
       "id": "0931_Telegram_Splitout_Monitor_Scheduled",
       "name": "N8N Financial Tracker Telegram Invoices to Notion with AI Summaries & Reports",
-      "description": "Complex multi-step automation that orchestrates Quickchart, Telegram, and Notion for data processing. Uses 28 nodes and integrates with 8 services.",
+      "description": "Turn Telegram invoice submissions into organized financial records in Notion. Extract details, generate AI summaries and reports, and create visual overviews for expense tracking.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -476,13 +476,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/0931_Telegram_Splitout_Monitor_Scheduled.json",
       "source_file": "0931_Telegram_Splitout_Monitor_Scheduled.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين QuickChart، Telegram، Notion، تنسيق المخرجات وغيرها من الخدمات، ويضم 28 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "حوّل فواتير Telegram إلى سجل مالي مفهوم في Notion. يستخرج المعلومات، ينشئ ملخصات وتقارير مدعومة بالذكاء الاصطناعي، ويمكنه إعداد رسوم توضيحية لتسهيل متابعة المصروفات."
     },
     {
       "rank": 20,
       "id": "1296_Datetime_Splitout_Process",
       "name": "Parse DMARC reports",
-      "description": "Complex multi-step automation that orchestrates Emailsend, MySQL, and Xml for data processing. Uses 20 nodes and integrates with 10 services.",
+      "description": "Parse incoming DMARC reports, extract XML fields, store the results in MySQL and send relevant alerts or summaries to Slack for email-authentication monitoring.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -501,13 +501,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Datetime/1296_Datetime_Splitout_Process.json",
       "source_file": "1296_Datetime_Splitout_Process.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين Emailsend، MySQL، Xml، Renamekeys وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 10 خدمات."
+      "description_ar": "حلّل تقارير DMARC الواردة بالبريد، واستخرج بيانات XML، ثم نظمها في MySQL وأرسل التنبيهات أو الملخصات عبر Slack. أداة عملية لمراقبة مصادقة البريد واكتشاف المشكلات."
     },
     {
       "rank": 21,
       "id": "0971_Limit_Splitout_Automation_Webhook",
       "name": "⚡AI-Powered YouTube Playlist & Video Summarization and Analysis v2",
-      "description": "Complex multi-step automation that orchestrates Vectorstoreqdrant, Outputparserstructured, and Lmchatgooglegemini for data processing. Uses 72 nodes and integrates with 15 services.",
+      "description": "Convert YouTube playlists and videos into a searchable knowledge source. Summarize content, split it into retrievable sections and use Qdrant-powered retrieval for question answering.",
       "category": "Business Process Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -531,13 +531,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Limit/0971_Limit_Splitout_Automation_Webhook.json",
       "source_file": "0971_Limit_Splitout_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال أتمتة الأعمال. يربط بين قاعدة متجهات Qdrant، تنسيق المخرجات، نموذج Gemini، Embeddingsgooglegemini وغيرها من الخدمات، ويضم 72 عقدة ويتكامل مع 15 خدمات."
+      "description_ar": "حوّل قوائم تشغيل YouTube والفيديوهات إلى معرفة قابلة للبحث. يلخص المحتوى ويجزئه ويخزنه في قاعدة متجهات Qdrant، لتتمكن من طرح الأسئلة واسترجاع المعلومات عبر مساعد ذكي."
     },
     {
       "rank": 22,
       "id": "1966_Code_Webhook_Automation_Webhook",
       "name": "puq-docker-immich-deploy",
-      "description": "Webhook-triggered automation that orchestrates Webhook, Respondtowebhook, and Ssh for data processing. Uses 35 nodes.",
+      "description": "Trigger a remote Immich Docker deployment through a webhook. Execute the configured server command over SSH and return the operation response.",
       "category": "Business Process Automation",
       "trigger_type": "Webhook",
       "complexity": "high",
@@ -549,13 +549,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1966_Code_Webhook_Automation_Webhook.json",
       "source_file": "1966_Code_Webhook_Automation_Webhook.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال أتمتة الأعمال. يربط بين Webhook، Respondtowebhook، SSH، ويضم 35 عقدة ويتكامل مع 3 خدمات."
+      "description_ar": "نفّذ نشر Immich على خادم Docker عن بُعد من خلال طلب Webhook. يمرر القالب أمر التنفيذ عبر SSH ويعيد نتيجة العملية، مع ضرورة ضبط بيانات الخادم وصلاحيات الوصول قبل الاستخدام."
     },
     {
       "rank": 23,
       "id": "1825_Code_Webhook_Automation_Webhook",
       "name": "puq-docker-n8n-deploy",
-      "description": "Webhook-triggered automation that orchestrates Webhook, Respondtowebhook, and Ssh for data processing. Uses 34 nodes.",
+      "description": "Deploy n8n to a remote Docker host from a webhook request. Run the deployment command over SSH and return status information for integration with other systems.",
       "category": "Business Process Automation",
       "trigger_type": "Webhook",
       "complexity": "high",
@@ -567,13 +567,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1825_Code_Webhook_Automation_Webhook.json",
       "source_file": "1825_Code_Webhook_Automation_Webhook.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال أتمتة الأعمال. يربط بين Webhook، Respondtowebhook، SSH، ويضم 34 عقدة ويتكامل مع 3 خدمات."
+      "description_ar": "بسّط نشر n8n على خادم Docker خاص بك. يبدأ التنفيذ بطلب Webhook، يشغّل أوامر النشر عبر SSH ثم يعيد حالة العملية، لتكون لديك نقطة تشغيل قابلة للربط مع أنظمة أخرى."
     },
     {
       "rank": 24,
       "id": "1061_Stopanderror_Telegram_Automation_Triggered",
       "name": "Telegram RAG pdf",
-      "description": "Complex multi-step automation that orchestrates Telegram, Retrievervectorstore, and OpenAI for data processing. Uses 20 nodes and integrates with 9 services.",
+      "description": "Ask questions about PDF documents directly in Telegram. Extract and chunk document text, index it in Pinecone and retrieve relevant passages for grounded answers.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -591,13 +591,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Stopanderror/1061_Stopanderror_Telegram_Automation_Triggered.json",
       "source_file": "1061_Stopanderror_Telegram_Automation_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Telegram، Retrievervectorstore، OpenAI، Lmchatgroq وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 9 خدمات."
+      "description_ar": "اسأل ملفات PDF عبر Telegram بدلاً من البحث اليدوي داخلها. يستخرج القالب النص ويجزئه ويخزنه في Pinecone، ثم يستخدم الاسترجاع التوليدي لتقديم إجابات مرتبطة بمحتوى المستندات."
     },
     {
       "rank": 25,
       "id": "1681_Airtoptool_Slack_Automation_Triggered",
       "name": "Airtop Web Agent",
-      "description": "Complex multi-step automation that orchestrates Lmchatanthropic, Executeworkflow, and Toolworkflow for data processing. Uses 19 nodes and integrates with 9 services.",
+      "description": "An AI web agent that carries out browser-based tasks through Airtop. Claude interprets instructions, structures results and can send progress updates to Slack.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -615,13 +615,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Airtoptool/1681_Airtoptool_Slack_Automation_Triggered.json",
       "source_file": "1681_Airtoptool_Slack_Automation_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Lmchatanthropic، تنفيذ سير عمل فرعي، أداة سير العمل، تنسيق المخرجات وغيرها من الخدمات، ويضم 19 عقدة ويتكامل مع 9 خدمات."
+      "description_ar": "وكيل ويب ذكي ينفذ مهام التصفح عبر Airtop، ويفهم التعليمات باستخدام نموذج Claude، ثم ينسق النتائج ويرسل التحديثات إلى Slack. مناسب لأتمتة خطوات البحث والتفاعل مع صفحات الويب."
     },
     {
       "rank": 26,
       "id": "1843_Telegram_Code_Automate_Triggered",
       "name": "e-mail Chatbot with both semantic and structured RAG, using Telegram and Pgvector",
-      "description": "Complex multi-step automation that orchestrates PostgreSQL, Telegram, and Cal.com for data processing. Uses 20 nodes and integrates with 9 services.",
+      "description": "An email-aware conversational assistant with both semantic document retrieval and structured data access. Telegram, PostgreSQL and conversation memory work together to provide contextual answers.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -639,13 +639,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Telegram/1843_Telegram_Code_Automate_Triggered.json",
       "source_file": "1843_Telegram_Code_Automate_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين PostgreSQL، Telegram، Cal.com، OpenAI وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 9 خدمات."
+      "description_ar": "حوّل البريد الإلكتروني إلى مساعد محادثة يفهم الأسئلة ويسترجع المعلومات من بيانات منظمة ووثائق مخزنة. يجمع Telegram وPostgreSQL وذاكرة المحادثة لتقديم إجابات أكثر ارتباطاً بالسياق."
     },
     {
       "rank": 27,
       "id": "1255_Webhook_Respondtowebhook_Automate_Webhook",
       "name": "Stock Q&A Workflow",
-      "description": "Complex multi-step automation that orchestrates Retrievervectorstore, Vectorstoreqdrant, and OpenAI for data processing. Uses 17 nodes and integrates with 9 services.",
+      "description": "Ask natural-language questions about stock information stored in your knowledge sources. Retrieve relevant material from Qdrant and use OpenAI to produce a concise, context-based response.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -663,13 +663,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Webhook/1255_Webhook_Respondtowebhook_Automate_Webhook.json",
       "source_file": "1255_Webhook_Respondtowebhook_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Retrievervectorstore، قاعدة متجهات Qdrant، OpenAI، Webhook وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 9 خدمات."
+      "description_ar": "اسأل عن بيانات الأسهم بلغة طبيعية. يبحث القالب في مستندات ومصادر مخزنة ضمن Qdrant، ثم يستخدم OpenAI لتكوين إجابة مستندة إلى المعلومات المسترجعة بدلاً من التنقل اليدوي بين الملفات."
     },
     {
       "rank": 28,
       "id": "1280_Linkedin_Telegram_Automation_Scheduled",
       "name": "Social Media AI Agent - Telegram",
-      "description": "Complex multi-step automation that orchestrates Twitter/X, Telegram, and OpenAI for data processing. Uses 26 nodes and integrates with 7 services.",
+      "description": "Manage social content from a Telegram-based AI assistant. Draft and organize posts, connect X and LinkedIn, and keep content records in Airtable.",
       "category": "Social Media Management",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -685,13 +685,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Linkedin/1280_Linkedin_Telegram_Automation_Scheduled.json",
       "source_file": "1280_Linkedin_Telegram_Automation_Scheduled.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال إدارة التواصل الاجتماعي. يربط بين Twitter/X، Telegram، OpenAI، Markdown وغيرها من الخدمات، ويضم 26 عقدة ويتكامل مع 7 خدمات."
+      "description_ar": "مساعد لإدارة حضورك الاجتماعي من Telegram: يجهز المحتوى، يساعد في صياغة المنشورات، ويربط قنوات X وLinkedIn مع Airtable لتنظيم الأفكار والمواد قبل النشر."
     },
     {
       "rank": 29,
       "id": "1252_Webhook_Respondtowebhook_Automation_Webhook",
       "name": "AI Agent to chat with you Search Console Data, using OpenAI and Postgres",
-      "description": "Complex multi-step automation that orchestrates Cal.com, OpenAI, and Webhook for data processing. Uses 30 nodes and integrates with 6 services.",
+      "description": "Query Google Search Console data through a conversational interface. A webhook receives the question, PostgreSQL supplies the data and an OpenAI agent turns results into an understandable answer.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -706,13 +706,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Webhook/1252_Webhook_Respondtowebhook_Automation_Webhook.json",
       "source_file": "1252_Webhook_Respondtowebhook_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Cal.com، OpenAI، Webhook، طلبات HTTP وغيرها من الخدمات، ويضم 30 عقدة ويتكامل مع 6 خدمات."
+      "description_ar": "تحدث مع بيانات Google Search Console واسأل عن أداء الموقع بلغة طبيعية. يستقبل القالب الاستفسار عبر Webhook، يستعلم من PostgreSQL ويستخدم وكيل OpenAI لصياغة إجابة مفهومة."
     },
     {
       "rank": 30,
       "id": "1535_HTTP_Form_Automate_Webhook",
       "name": "💥🛠️Automate Blog Content Creation with GPT-4, Perplexity & WordPress",
-      "description": "Complex multi-step automation that orchestrates Notion, Lmchatopenai, and Slack for data processing. Uses 17 nodes and integrates with 9 services.",
+      "description": "Generate blog content with GPT-4, Perplexity and WordPress. Combine ideas and research from connected sources, then shape them into drafts ready for editorial review.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -730,13 +730,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/1535_HTTP_Form_Automate_Webhook.json",
       "source_file": "1535_HTTP_Form_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Notion، نموذج OpenAI، Slack، طلبات HTTP وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 9 خدمات."
+      "description_ar": "أنشئ مسودات مقالات للمدونة انطلاقاً من فكرة أو طلب. يجمع القالب مصادر ومعلومات عبر Notion والويب، ويستعين بنماذج GPT وPerplexity ثم يجهز المحتوى لمسار WordPress."
     },
     {
       "rank": 31,
       "id": "1287_Googledocs_Googledrivetool_Monitor_Triggered",
       "name": "AI Agent - Cv Resume - Automated Screening , Sorting , Rating and Tracker System",
-      "description": "Complex multi-step automation that orchestrates Googledrivetool, Google Drive, and Lmchatgroq for data processing. Uses 20 nodes and integrates with 8 services.",
+      "description": "Screen and organize CVs with AI assistance. Extract candidate details, assess relevant experience and track screening outcomes in Google Sheets, with Gmail available for follow-up.",
       "category": "Cloud Storage & File Management",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -753,13 +753,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Googledocs/1287_Googledocs_Googledrivetool_Monitor_Triggered.json",
       "source_file": "1287_Googledocs_Googledrivetool_Monitor_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التخزين وإدارة الملفات. يربط بين Googledrivetool، Google Drive، Lmchatgroq، Googlesheetstool وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "نظّم فرز السير الذاتية ومراجعتها: يستخرج بيانات المرشحين من الملفات، يحلل الخبرات بمساعدة الذكاء الاصطناعي، ثم يسجل النتائج في Google Sheets ويدعم متابعة التواصل عبر Gmail."
     },
     {
       "rank": 32,
       "id": "1661_GoogleSheets_Stickynote_Monitor_Triggered",
       "name": "AI agent: expense tracker in Google Sheets and n8n chat",
-      "description": "Webhook-triggered automation that orchestrates Executeworkflow, Google Sheets, and Toolworkflow for data processing. Uses 10 nodes and integrates with 8 services.",
+      "description": "Capture expenses through a chat interface and write structured entries to Google Sheets. The AI agent extracts key details and retains conversational context for follow-up questions.",
       "category": "Data Processing & Analysis",
       "trigger_type": "Webhook",
       "complexity": "medium",
@@ -776,13 +776,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Googlesheets/1661_GoogleSheets_Stickynote_Monitor_Triggered.json",
       "source_file": "1661_GoogleSheets_Stickynote_Monitor_Triggered.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين تنفيذ سير عمل فرعي، Google Sheets، أداة سير العمل، OpenAI وغيرها من الخدمات، ويضم 10 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "سجّل المصروفات مباشرة في محادثة، ودع الوكيل يستخرج المعلومات ويضيفها إلى Google Sheets. يحتفظ بسياق المحادثة ويتيح بناء سجل مالي قابل للتحديث والاستعلام."
     },
     {
       "rank": 33,
       "id": "1756_Code_HTTP_Automation_Webhook",
       "name": "Auto Knowledge Base Article Generator",
-      "description": "Complex multi-step automation that orchestrates Executeworkflow, Toolworkflow, and OpenAI for data processing. Uses 23 nodes and integrates with 7 services.",
+      "description": "Generate knowledge-base articles from supplied topics and online information. OpenAI structures the material into draft support content that can be reviewed before publication.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -798,13 +798,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1756_Code_HTTP_Automation_Webhook.json",
       "source_file": "1756_Code_HTTP_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين تنفيذ سير عمل فرعي، أداة سير العمل، OpenAI، طلبات HTTP وغيرها من الخدمات، ويضم 23 عقدة ويتكامل مع 7 خدمات."
+      "description_ar": "حوّل مصادر المعرفة إلى مقالات جاهزة لقاعدة الدعم. يجمع القالب المعلومات عبر الويب، ويستخدم OpenAI لصياغة مقالات منظمة يمكن مراجعتها ونشرها ضمن نظامك."
     },
     {
       "rank": 34,
       "id": "0741_Extractfromfile_Stickynote_Automation_Triggered",
       "name": "RAG AI Agent with Milvus and Cohere",
-      "description": "Complex multi-step automation that orchestrates OpenAI, Google Drive, and Memorybufferwindow for data processing. Uses 14 nodes and integrates with 10 services.",
+      "description": "Build a retrieval-augmented assistant over Google Drive files using Milvus and Cohere embeddings. Load, split and index documents so the agent can answer questions from relevant source passages.",
       "category": "Data Processing & Analysis",
       "trigger_type": "Complex",
       "complexity": "medium",
@@ -823,13 +823,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Extractfromfile/0741_Extractfromfile_Stickynote_Automation_Triggered.json",
       "source_file": "0741_Extractfromfile_Stickynote_Automation_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال معالجة البيانات والتحليل. يربط بين OpenAI، Google Drive، ذاكرة المحادثة، قاعدة متجهات Milvus وغيرها من الخدمات، ويضم 14 عقدة ويتكامل مع 10 خدمات."
+      "description_ar": "ابنِ مساعد RAG يعتمد على Milvus وCohere للبحث داخل ملفات Google Drive. يستخرج المستندات ويجزئها ويخزن تمثيلاتها، ثم يجيب عن الأسئلة بالاستناد إلى محتوى الملفات."
     },
     {
       "rank": 35,
       "id": "1764_Extractfromfile_HTTP_Automation_Webhook",
       "name": "Attachments Gmail to drive and google sheets",
-      "description": "Complex multi-step automation that orchestrates Outputparserstructured, OpenAI, and Google Drive for data processing. Uses 17 nodes and integrates with 8 services.",
+      "description": "Automatically process Gmail attachments, extract useful information and save files to Google Drive. Record the extracted details in Google Sheets for tracking and review.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -846,13 +846,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Extractfromfile/1764_Extractfromfile_HTTP_Automation_Webhook.json",
       "source_file": "1764_Extractfromfile_HTTP_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين تنسيق المخرجات، OpenAI، Google Drive، طلبات HTTP وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "وفّر وقت تنزيل مرفقات Gmail وفرزها يدوياً. يستخرج القالب الملفات من الرسائل، يعالج محتواها بالذكاء الاصطناعي، ثم يحفظها في Google Drive ويسجل البيانات في Google Sheets."
     },
     {
       "rank": 36,
       "id": "1754_Executiondata_Slack_Automate_Webhook",
       "name": "ClockifyBlockiaWorkflow",
-      "description": "Complex multi-step automation that orchestrates Toolcode, Toolhttprequest, and Executiondata for data processing. Uses 16 nodes and integrates with 8 services.",
+      "description": "Connect Clockify-related activity data with Slack and AI-assisted processing. The workflow supports calculations, structured handling and conversational access to operational information.",
       "category": "Communication & Messaging",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -869,13 +869,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Executiondata/1754_Executiondata_Slack_Automate_Webhook.json",
       "source_file": "1754_Executiondata_Slack_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التواصل والرسائل. يربط بين Toolcode، Toolhttprequest، Executiondata، OpenAI وغيرها من الخدمات، ويضم 16 عقدة ويتكامل مع 8 خدمات."
+      "description_ar": "اربط بيانات Clockify مع Slack وأدوات المعالجة لتجميع معلومات الوقت والأنشطة. يساعد الوكيل على تنفيذ عمليات حسابية ومعالجة الطلبات وإرسال تحديثات ضمن سير عمل واحد."
     },
     {
       "rank": 37,
       "id": "1907_Stickynote_Converttofile_Automation_Triggered",
       "name": "Business Canvas Generator",
-      "description": "Complex multi-step automation that orchestrates Converttofile, Lmchatollama, and Chat for data processing. Uses 28 nodes and integrates with 5 services.",
+      "description": "Turn business inputs into a structured business canvas. An Ollama-powered language model helps shape the submitted information into a document for review and refinement.",
       "category": "Data Processing & Analysis",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -889,13 +889,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Stickynote/1907_Stickynote_Converttofile_Automation_Triggered.json",
       "source_file": "1907_Stickynote_Converttofile_Automation_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال معالجة البيانات والتحليل. يربط بين Converttofile، Lmchatollama، Chat، وكيل ذكاء اصطناعي وغيرها من الخدمات، ويضم 28 عقدة ويتكامل مع 5 خدمات."
+      "description_ar": "أنشئ مخطط عمل تجاري انطلاقاً من مدخلات بسيطة. يحول القالب إجابات المستخدم إلى مخرجات منظمة بمساعدة نموذج لغوي، ثم يجهزها كملف يمكن مراجعته وتطويره."
     },
     {
       "rank": 38,
       "id": "1526_Mautic_Webhook_Automation_Webhook",
       "name": "Shopify + Mautic",
-      "description": "Complex multi-step automation that orchestrates Shopify, Crypto, and Webhook for data processing. Uses 26 nodes and integrates with 5 services.",
+      "description": "Connect Shopify events with Mautic marketing operations. Webhooks and GraphQL provide the integration layer for synchronizing store activity with marketing workflows.",
       "category": "Marketing & Advertising Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -909,13 +909,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Mautic/1526_Mautic_Webhook_Automation_Webhook.json",
       "source_file": "1526_Mautic_Webhook_Automation_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التسويق والإعلانات. يربط بين Shopify، Crypto، Webhook، Graph QL وغيرها من الخدمات، ويضم 26 عقدة ويتكامل مع 5 خدمات."
+      "description_ar": "اربط Shopify مع Mautic لمزامنة بيانات المتجر والتسويق. يستقبل الأحداث عبر Webhook ويتعامل مع واجهات GraphQL، ما يوفر أساساً لبناء حملات ومتابعات أكثر ترابطاً."
     },
     {
       "rank": 39,
       "id": "1811_HTTP_GoogleSheets_Automate_Webhook",
       "name": "Line_Chatbot_Extract_Text_from_Pay_Slip_with_Gemini",
-      "description": "Complex multi-step automation that orchestrates Agent, Webhook, and Lmchatgooglegemini for data processing. Uses 17 nodes and integrates with 7 services.",
+      "description": "Extract information from payslip documents using Gemini. The AI agent reads relevant fields and organizes the results in Google Sheets for review and follow-up.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -931,13 +931,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/1811_HTTP_GoogleSheets_Automate_Webhook.json",
       "source_file": "1811_HTTP_GoogleSheets_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين وكيل ذكاء اصطناعي، Webhook، نموذج Gemini، طلبات HTTP وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 7 خدمات."
+      "description_ar": "استخرج بيانات قسائم الرواتب من الصور أو الملفات باستخدام Gemini. يحلل الوكيل النصوص والحقول، ثم ينظم النتائج في Google Sheets لتسهيل مراجعتها ومتابعتها."
     },
     {
       "rank": 40,
       "id": "0347_HTTP_GoogleSheets_Sync_Webhook",
       "name": "Dialpad to Syncro",
-      "description": "Webhook-triggered automation that orchestrates Webhook, Httprequest, and Google Sheets to synchronize data. Uses 22 nodes.",
+      "description": "Synchronize Dialpad and Syncro data through webhook and HTTP requests, using Google Sheets as a simple integration and tracking layer.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Webhook",
       "complexity": "high",
@@ -949,13 +949,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/0347_HTTP_GoogleSheets_Sync_Webhook.json",
       "source_file": "0347_HTTP_GoogleSheets_Sync_Webhook.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال استخراج البيانات والويب. يربط بين Webhook، طلبات HTTP، Google Sheets، ويضم 22 عقدة ويتكامل مع 3 خدمات."
+      "description_ar": "زامن بيانات Dialpad مع Syncro عبر Webhook وطلبات HTTP وGoogle Sheets. قالب تكامل مباشر لنقل البيانات بين النظامين وتقليل التحديث اليدوي."
     },
     {
       "rank": 41,
       "id": "1814_Code_Extractfromfile_Automate_Webhook",
       "name": "n8n workflow deployer",
-      "description": "Webhook-triggered automation that orchestrates Google Drive, Httprequest, and Extractfromfile for data processing. Uses 21 nodes.",
+      "description": "Use files stored in Google Drive as inputs for n8n workflow deployment or management. The pipeline reads and extracts file data for the next configured processing steps.",
       "category": "Data Processing & Analysis",
       "trigger_type": "Webhook",
       "complexity": "high",
@@ -967,13 +967,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Code/1814_Code_Extractfromfile_Automate_Webhook.json",
       "source_file": "1814_Code_Extractfromfile_Automate_Webhook.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين Google Drive، طلبات HTTP، استخراج البيانات من الملفات، ويضم 21 عقدة ويتكامل مع 3 خدمات."
+      "description_ar": "سهّل نشر وتوزيع سير العمل في n8n من ملفات محفوظة على Google Drive. يقرأ الملفات ويعالجها ثم يمرر البيانات إلى خطوات النشر أو الإدارة التي تضبطها."
     },
     {
       "rank": 42,
       "id": "0739_HTTP_Form_Automate_Webhook",
       "name": "Streamline Your Zoom Meetings with Secure, Automated Stripe Payments",
-      "description": "Complex multi-step automation that orchestrates Zoom, Google Sheets, and Httprequest for data processing. Uses 20 nodes and integrates with 6 services.",
+      "description": "Connect Zoom meeting requests with a Stripe payment flow. Process booking details and coordinate confirmation or follow-up emails through Gmail.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -988,13 +988,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/0739_HTTP_Form_Automate_Webhook.json",
       "source_file": "0739_HTTP_Form_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال استخراج البيانات والويب. يربط بين Zoom، Google Sheets، طلبات HTTP، Gmail وغيرها من الخدمات، ويضم 20 عقدة ويتكامل مع 6 خدمات."
+      "description_ar": "اربط اجتماعات Zoom بعملية دفع Stripe منظمة. يجمع بيانات التسجيل أو الطلب، يمررها عبر خطوات المعالجة، ويرسل رسائل Gmail لتنسيق تجربة الحجز والدفع."
     },
     {
       "rank": 43,
       "id": "1885_HTTP_Extractfromfile_Automation_Webhook",
       "name": "Chinese Translator",
-      "description": "Webhook-triggered automation that orchestrates Webhook, Httprequest, and Extractfromfile for data processing. Uses 21 nodes.",
+      "description": "Translate submitted text into Chinese through a webhook-based processing endpoint, then return the result to the calling application over HTTP.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Webhook",
       "complexity": "high",
@@ -1006,13 +1006,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Http/1885_HTTP_Extractfromfile_Automation_Webhook.json",
       "source_file": "1885_HTTP_Extractfromfile_Automation_Webhook.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال استخراج البيانات والويب. يربط بين Webhook، طلبات HTTP، استخراج البيانات من الملفات، ويضم 21 عقدة ويتكامل مع 3 خدمات."
+      "description_ar": "حوّل النصوص والملفات إلى ترجمة صينية ضمن مسار قابل للربط مع تطبيقاتك. يستقبل الطلب عبر Webhook، يعالج المحتوى ويعيد النتيجة عبر HTTP."
     },
     {
       "rank": 44,
       "id": "0083_Noop_HTTP_Automation_Webhook",
       "name": "Plex Automatic Throttler",
-      "description": "Webhook-triggered automation that orchestrates Cal.com, Webhook, and Httprequest for data processing. Uses 21 nodes.",
+      "description": "Control and regulate incoming service requests through webhook and HTTP steps, with Cal.com available as part of the connected scheduling flow.",
       "category": "Web Scraping & Data Extraction",
       "trigger_type": "Webhook",
       "complexity": "high",
@@ -1024,13 +1024,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Noop/0083_Noop_HTTP_Automation_Webhook.json",
       "source_file": "0083_Noop_HTTP_Automation_Webhook.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال استخراج البيانات والويب. يربط بين Cal.com، Webhook، طلبات HTTP، ويضم 21 عقدة ويتكامل مع 3 خدمات."
+      "description_ar": "نظّم معدل الطلبات المتجهة إلى خدماتك عبر Webhook وCal.com وطلبات HTTP. يصلح كنقطة تحكم لتخفيف الضغط وتنظيم تدفق الاتصالات وفق القواعد التي تضيفها."
     },
     {
       "rank": 45,
       "id": "0511_Mongodbtool_Stickynote_Automation_Triggered",
       "name": "MongoDB Agent",
-      "description": "Webhook-triggered automation that orchestrates Toolworkflow, OpenAI, and Memorybufferwindow for data processing. Uses 8 nodes and integrates with 6 services.",
+      "description": "Chat with MongoDB-backed information through an OpenAI agent. Conversation memory and workflow tools help turn natural-language requests into useful data interactions.",
       "category": "Data Processing & Analysis",
       "trigger_type": "Webhook",
       "complexity": "medium",
@@ -1045,13 +1045,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Mongodbtool/0511_Mongodbtool_Stickynote_Automation_Triggered.json",
       "source_file": "0511_Mongodbtool_Stickynote_Automation_Triggered.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين أداة سير العمل، OpenAI، ذاكرة المحادثة، MongoDB وغيرها من الخدمات، ويضم 8 عقدة ويتكامل مع 6 خدمات."
+      "description_ar": "تحدث مع بيانات MongoDB عبر وكيل OpenAI. يستفيد القالب من ذاكرة المحادثة وأدوات سير العمل لتحويل الأسئلة إلى عمليات استعلام ومساعدة تفاعلية على البيانات."
     },
     {
       "rank": 46,
       "id": "1420_Form_Extractfromfile_Automate_Triggered",
       "name": "AI CV Screening Workflow",
-      "description": "Webhook-triggered automation that orchestrates Lmchatgooglegemini, Chainllm, and Gmail for data processing. Uses 7 nodes and integrates with 6 services.",
+      "description": "Screen CV submissions with Gemini, extract candidate information and organize the results in Google Sheets, with Gmail supporting candidate communication.",
       "category": "Data Processing & Analysis",
       "trigger_type": "Webhook",
       "complexity": "medium",
@@ -1066,13 +1066,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Form/1420_Form_Extractfromfile_Automate_Triggered.json",
       "source_file": "1420_Form_Extractfromfile_Automate_Triggered.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين نموذج Gemini، سلسلة نماذج لغوية، Gmail، استخراج البيانات من الملفات وغيرها من الخدمات، ويضم 7 عقدة ويتكامل مع 6 خدمات."
+      "description_ar": "فرز السير الذاتية آلياً باستخدام Gemini: يستخرج بيانات الملفات، يمررها للتحليل، ثم ينظم المرشحين ونتائج التقييم في Google Sheets ويرسل المراسلات عبر Gmail."
     },
     {
       "rank": 47,
       "id": "1951_Linkedin_Webhook_Automate_Webhook",
       "name": "Training Feedback Automation",
-      "description": "Complex multi-step automation that orchestrates Emailsend, Cal.com, and Webhook for data processing. Uses 16 nodes and integrates with 6 services.",
+      "description": "Collect post-training feedback automatically. Send evaluation requests, receive webhook submissions and organize responses in Airtable for follow-up through LinkedIn or email.",
       "category": "Social Media Management",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -1087,13 +1087,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Linkedin/1951_Linkedin_Webhook_Automate_Webhook.json",
       "source_file": "1951_Linkedin_Webhook_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال إدارة التواصل الاجتماعي. يربط بين Emailsend، Cal.com، Webhook، LinkedIn وغيرها من الخدمات، ويضم 16 عقدة ويتكامل مع 6 خدمات."
+      "description_ar": "اجمع آراء المشاركين بعد التدريب تلقائياً. يرسل طلبات التقييم، يستقبل الردود عبر Webhook، ثم ينظم النتائج في Airtable ويربطها بمتابعة LinkedIn والبريد."
     },
     {
       "rank": 48,
       "id": "0969_Dropbox_Manual_Automate_Webhook",
       "name": "Workflow management",
-      "description": "Complex multi-step automation that orchestrates Dropbox, Movebinarydata, and Httprequest for data processing. Uses 19 nodes and integrates with 5 services.",
+      "description": "Coordinate file records between Dropbox and Airtable. Move binary data in batches and connect stored assets with structured records for easier file management.",
       "category": "Cloud Storage & File Management",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -1107,13 +1107,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Dropbox/0969_Dropbox_Manual_Automate_Webhook.json",
       "source_file": "0969_Dropbox_Manual_Automate_Webhook.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال التخزين وإدارة الملفات. يربط بين Dropbox، Movebinarydata، طلبات HTTP، Airtable وغيرها من الخدمات، ويضم 19 عقدة ويتكامل مع 5 خدمات."
+      "description_ar": "نظّم إدارة الملفات بين Dropbox وAirtable. ينقل القالب البيانات الثنائية ويعالج الطلبات على دفعات، لتسهيل مزامنة الملفات وربطها بسجلاتها."
     },
     {
       "rank": 49,
       "id": "0754_Googleslides_Noop_Automation_Triggered",
       "name": "DSP Certificate w/ Google Forms",
-      "description": "Complex multi-step automation that orchestrates Google Drive, Googleslides, and Gmail for data processing. Uses 17 nodes and integrates with 5 services.",
+      "description": "Generate participation certificates from Google Forms submissions. Combine form responses with Google Slides and Gmail to prepare and distribute certificate communications.",
       "category": "Creative Content & Video Automation",
       "trigger_type": "Complex",
       "complexity": "high",
@@ -1127,13 +1127,13 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Googleslides/0754_Googleslides_Noop_Automation_Triggered.json",
       "source_file": "0754_Googleslides_Noop_Automation_Triggered.json",
-      "description_ar": "ينفّذ هذا القالب سلسلة خطوات مترابطة بشكل آلي، ضمن مجال المحتوى والفيديو. يربط بين Google Drive، Googleslides، Gmail، Server-Sent Events وغيرها من الخدمات، ويضم 17 عقدة ويتكامل مع 5 خدمات."
+      "description_ar": "أنشئ شهادات مشاركة انطلاقاً من إجابات Google Forms. يجمع بيانات النماذج، يجهز شرائح Google Slides ويرسل الشهادات أو الإشعارات عبر Gmail."
     },
     {
       "rank": 50,
       "id": "1770_Webhook_Extractfromfile_Automation_Webhook",
       "name": "Image-Based Data Extraction API using Gemini AI",
-      "description": "Webhook-triggered automation that orchestrates Cal.com, Webhook, and Httprequest for data processing. Uses 9 nodes and integrates with 4 services.",
+      "description": "Extract structured information from images through a Gemini-powered webhook endpoint. Receive a file, process its contents and return data that other applications can consume.",
       "category": "Data Processing & Analysis",
       "trigger_type": "Webhook",
       "complexity": "medium",
@@ -1146,7 +1146,7 @@
       ],
       "download_url": "https://raw.githubusercontent.com/Zie619/n8n-workflows/main/workflows/Webhook/1770_Webhook_Extractfromfile_Automation_Webhook.json",
       "source_file": "1770_Webhook_Extractfromfile_Automation_Webhook.json",
-      "description_ar": "يبدأ هذا القالب تلقائياً عند استقبال طلب عبر Webhook، ضمن مجال معالجة البيانات والتحليل. يربط بين Cal.com، Webhook، طلبات HTTP، مشغّل النماذج، ويضم 9 عقدة ويتكامل مع 4 خدمات."
+      "description_ar": "استخرج البيانات من الصور باستخدام Gemini عبر واجهة Webhook. يستقبل الطلب، يمرر الملف إلى خطوات المعالجة ويعيد بيانات منظمة يمكن ربطها بنموذج أو نظام آخر."
     }
   ]
 }
