@@ -26,7 +26,7 @@ wheels/
 .env.production
 
 # Virtual environments
-.venv/
+.venv
 env/
 venv/
 ENV/
@@ -75,6 +75,8 @@ test_*.json
 workflow_backups/
 workflows_backup*/
 workflows_backup_*/
+
+# Database files (SQLite)
 *.db
 *.sqlite
 *.sqlite3
@@ -93,7 +95,7 @@ package-lock.json
 # versions
 .python-version
 
-# Claude Code local settings
+# Claude Code local settings (created during development)
 .claude/settings.local.json
 
 # E3D development directory
@@ -104,16 +106,12 @@ package-lock.json
 
 # Import logs
 import_log.json
-
 # Archive folder for old files
 archive/
 
-# Secret and environment files
+# Secret and environment files (never commit real local configuration)
 ai-stack/.env
 **/.env
 **/.env.*
 !**/.env.example
 !**/.env.sample
-
-# Private distribution archives
-/dist_emad_hadid.zip
