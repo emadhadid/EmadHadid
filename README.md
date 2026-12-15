@@ -1,137 +1,100 @@
-## Profile
+<div align="center">
 
-Konzeption und technische Umsetzung digitaler Systeme mit Schwerpunkt auf Softwarearchitektur, KI-gestützter Automatisierung und Backend-Entwicklung. Der Fokus liegt auf nachvollziehbaren Systemstrukturen, klaren Schnittstellen und der Integration spezialisierter Dienste.
+<img src="assets/profile/banner.svg" alt="Emad Hadid, Softwarearchitektur, KI-Automatisierung und Backend-Entwicklung" width="100%">
 
-Die Repository-Inhalte umfassen eine lokale KI-Automatisierungsumgebung, eine n8n-Workflow-Sammlung mit Such- und Dokumentationskomponenten sowie dokumentierte Anwendungsarchitekturen.
+<br>
 
----
+**Konzeption und technische Umsetzung digitaler Systeme**
+mit Schwerpunkt auf Softwarearchitektur, KI-gestützter Automatisierung und Backend-Entwicklung.
 
-## Technical Focus
+<br>
 
-| Bereich | Technischer Schwerpunkt |
-|---|---|
-| **AI Engineering** | Integration von KI-Diensten, Agent-Laufzeitumgebungen und kontrollierter Kontextübergabe |
-| **Workflow Automation** | Ereignisgesteuerte Abläufe, Webhooks und Dienstintegration mit n8n |
-| **Backend Engineering** | Python, FastAPI, Datenvalidierung und REST-Schnittstellen |
-| **Data & Search** | SQLite, relationale Datenmodelle, Indizierung und Volltextsuche mit FTS5 |
-| **Container Architecture** | Docker Compose, Service-Netzwerke, persistente Volumes und Health Checks |
-| **Application Concepts** | Dokumentierte Web- und Android-Projekte |
+[Projekt-Store](https://emadhadid.github.io/EmadHadid/store/) &nbsp;|&nbsp; [Repositories](https://github.com/emadhadid?tab=repositories) &nbsp;|&nbsp; [Aktivität](https://github.com/emadhadid?tab=overview)
 
----
+<img src="assets/profile/divider.svg" alt="" width="100%">
 
-## AI Automation Stack
+</div>
 
-**n8n · Agent Zero · ComfyUI · Docker Compose**
+## Projekte
 
-Der Ordner `ai-stack/` beschreibt eine containerisierte lokale Umgebung mit drei getrennten Diensten:
+<table>
+  <tr>
+    <td width="50%"><a href="ai-stack/README.md"><img src="assets/profile/card-ai-stack.svg" alt="AI Automation Stack" width="100%"></a></td>
+    <td width="50%"><a href="api_server.py"><img src="assets/profile/card-workflow-api.svg" alt="Workflow Documentation API" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="medcards-ai/README.md"><img src="assets/profile/card-medcards.svg" alt="MEDCARDS.AI" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/emadhadid?tab=repositories"><img src="assets/profile/card-android.svg" alt="Android und Media" width="100%"></a></td>
+  </tr>
+</table>
 
-- **n8n** übernimmt Workflow-Orchestrierung, Trigger und die Verbindung der Dienste.
-- **Agent Zero** stellt eine eigenständige Agent-Laufzeitumgebung bereit.
-- **ComfyUI** verarbeitet Workflows zur Bild- und Mediengenerierung.
-- **Shared Volumes** ermöglichen den vorgesehenen Austausch gemeinsamer Dateien.
+<div align="center"><img src="assets/profile/divider.svg" alt="" width="100%"></div>
 
-![AI Automation Stack Architecture](./assets/diagrams/multi-agent-architecture.svg)
+## Architektur
 
-Die Architektur und Startkonfiguration sind in `ai-stack/docker-compose.yml` dokumentiert. Die Darstellung beschreibt die konfigurierte Dienststruktur; sie ist kein Nachweis eines dauerhaft betriebenen öffentlichen Systems.
+<details open>
+<summary><b>AI Automation Stack</b> &nbsp;(n8n, Agent Zero, ComfyUI, Docker Compose)</summary>
+<br>
 
-[Stack-Dokumentation](./ai-stack/README.md) · [Docker-Compose-Konfiguration](./ai-stack/docker-compose.yml)
+Der Ordner [`ai-stack/`](ai-stack/README.md) beschreibt eine containerisierte lokale Umgebung mit drei getrennten Diensten. n8n übernimmt Orchestrierung und Trigger, Agent Zero stellt eine eigenständige Agent-Laufzeitumgebung bereit, ComfyUI verarbeitet Bild- und Medien-Workflows. Gemeinsame Volumes ermöglichen den Dateiaustausch.
 
----
+<img src="assets/diagrams/multi-agent-architecture.svg" alt="AI Automation Stack Architektur" width="100%">
 
-## Workflow Documentation API
+Die Darstellung beschreibt die konfigurierte Dienststruktur in [`docker-compose.yml`](ai-stack/docker-compose.yml). Sie ist kein Nachweis eines dauerhaft betriebenen öffentlichen Systems.
 
-**Python · FastAPI · SQLite · FTS5**
+</details>
 
-Die Backend-Komponenten bilden einen eigenständigen Dokumentations- und Suchdienst für n8n-Workflows.
+<details>
+<summary><b>Workflow Documentation API</b> &nbsp;(Python, FastAPI, SQLite, FTS5)</summary>
+<br>
 
-- **FastAPI** stellt HTTP-Endpunkte für Dokumentation, Suche und Kennzahlen bereit.
-- **WorkflowDatabase** verwaltet Workflow-Metadaten in SQLite.
-- **FTS5** ermöglicht die Volltextsuche über Namen, Beschreibungen, Integrationen und Tags.
-- **Indizes und Datenbank-Trigger** unterstützen Filterabfragen und die Synchronisierung des Suchindex.
-- **Docker Compose** definiert den Dienst sowie optionale Reverse-Proxy-Infrastruktur.
+FastAPI stellt Endpunkte für Dokumentation, Suche und Kennzahlen bereit. Die Workflow-Metadaten liegen in SQLite, die Volltextsuche über Namen, Beschreibungen, Integrationen und Tags übernimmt FTS5. Indizes und Datenbank-Trigger halten Filter und Suchindex synchron.
 
-![Workflow Documentation API Architecture](./assets/diagrams/microservices-architecture.svg)
+<img src="assets/diagrams/microservices-architecture.svg" alt="Workflow Documentation API Architektur" width="100%">
 
-Die Implementierung ist in `api_server.py` und `workflow_db.py` nachvollziehbar. Die konkrete Datenbasis hängt von den lokal indexierten Workflow-Dateien ab.
+Umsetzung in [`api_server.py`](api_server.py) und [`workflow_db.py`](workflow_db.py). Die konkrete Datenbasis hängt von den lokal indexierten Workflow-Dateien ab.
 
-[API-Implementierung](./api_server.py) · [Datenbankimplementierung](./workflow_db.py) · [Deployment-Konfiguration](./docker-compose.yml)
+</details>
 
----
-
-## Workflow Execution: n8n and ComfyUI
-
-Der dokumentierte Integrationsablauf verbindet einen Workflow-Auslöser mit der ComfyUI-API. n8n übernimmt die Prozesssteuerung; ComfyUI stellt die Ausführungs- und Ergebnisendpunkte bereit.
+<details>
+<summary><b>Workflow-Ablauf: n8n und ComfyUI</b></summary>
+<br>
 
 1. Ein Webhook, Zeitplan oder manueller Start löst den Workflow aus.
-2. n8n übergibt den Generierungsauftrag an den ComfyUI-Endpunkt `POST /prompt`.
-3. ComfyUI legt den Auftrag in die Ausführungswarteschlange.
+2. n8n übergibt den Auftrag an den ComfyUI-Endpunkt `POST /prompt`.
+3. ComfyUI legt den Auftrag in die Warteschlange.
 4. Der Workflow fragt den Status über `GET /history/{prompt_id}` ab.
-5. Das Ergebnis wird über den ComfyUI-View-Endpunkt abgerufen und an den vorgesehenen Zielschritt übergeben.
+5. Das Ergebnis wird über den View-Endpunkt abgerufen und weitergegeben.
 
-![n8n ComfyUI Workflow](./assets/diagrams/cicd-pipeline.svg)
+<img src="assets/diagrams/cicd-pipeline.svg" alt="n8n und ComfyUI Ablauf" width="100%">
 
-Die API-Schritte und der typische Ablauf sind in der Dokumentation des AI Automation Stack beschrieben. Die Grafik stellt den Integrationsablauf dar, keine Aussage über einen automatisch aktiven Produktivbetrieb.
+Die Grafik stellt den dokumentierten Integrationsablauf dar, keinen automatisch aktiven Produktivbetrieb.
 
-[ComfyUI API-Referenz im Projekt](./ai-stack/README.md)
+</details>
 
----
+<div align="center"><img src="assets/profile/divider.svg" alt="" width="100%"></div>
 
-## Repository Projects
+## Technologien
 
-### n8n Workflow Collection
+<img src="assets/profile/stack.svg" alt="Technologieübersicht: Python, FastAPI, SQLite, n8n, Docker, Next.js, Kotlin und weitere" width="100%">
 
-Sammlung und Dokumentation von n8n-Automatisierungen mit Integrations-, Such- und Datenbankbezug. Die ursprüngliche Projektdokumentation sowie vorhandene Lizenz- und Quellenhinweise bleiben erhalten.
+Die Übersicht fasst Technologien zusammen, die in Projektdateien und Dokumentationen referenziert werden. Sie sagt nicht aus, dass jede Technologie in jedem Projekt produktiv eingesetzt wird.
 
-[Workflow-Bereich](./workflows/) · [Ursprüngliche Projektdokumentation](./README_PROJECT.md)
+<div align="center"><img src="assets/profile/divider.svg" alt="" width="100%"></div>
 
-### MEDCARDS.AI
+## Arbeitsprinzipien
 
-Dokumentiertes Konzept einer KI-gestützten Lernplattform für die Vorbereitung auf medizinische Fachprüfungen. Die Projektunterlagen beschreiben adaptive klinische Fälle, KI-Feedback, Lernfortschritt und eine Supabase-basierte Datenstruktur.
-
-Die Angaben in der Projektdokumentation sind als Projektkonzept und Implementierungsbeschreibung zu verstehen, nicht als Nachweis eines veröffentlichten oder produktiv betriebenen Dienstes.
-
-[Projektübersicht](./medcards-ai/README.md)
-
-### Android and Media Components
-
-Im Repository sind Android-bezogene Technologien und Projektdateien dokumentiert, darunter Kotlin und AndroidX Media3. Der konkrete Funktionsumfang ist anhand der jeweiligen Projektmodule zu beurteilen.
-
----
-
-## Technology Overview
-
-| Bereich | Technologien im Repository |
+| | |
 |---|---|
-| **Backend** | Python, FastAPI, REST |
-| **Data & Search** | SQLite, FTS5, PostgreSQL / Supabase |
-| **Automation** | n8n, Webhooks, API-Integrationen |
-| **AI & Media** | Agent Zero, ComfyUI, Claude AI |
-| **Containers** | Docker, Docker Compose |
-| **Web** | Next.js, JavaScript, Tailwind CSS |
-| **Android** | Kotlin, AndroidX Media3 |
-| **Infrastructure** | GitHub Actions sowie vorhandene Kubernetes- und Helm-Konfigurationsbereiche |
+| **Klare Grenzen** | Oberfläche, Geschäftslogik, Datenhaltung und externe Dienste sind getrennt. |
+| **Explizite Schnittstellen** | Ein- und Ausgabeformate von APIs und Workflow-Schritten sind definiert. |
+| **Nachvollziehbarer Betrieb** | Konfiguration, Start und Abhängigkeiten sind dokumentiert. |
+| **Datenintegrität** | Validierung, Indizierung und konsistente Datenhaltung. |
+| **Sicherheit durch Konfiguration** | Zugangsdaten werden nicht versioniert, Dienste nur gezielt freigegeben. |
+| **Belegte Dokumentation** | Implementierung, Projektkonzept und Referenzarchitektur werden klar unterschieden. |
 
-Die Übersicht fasst Technologien zusammen, die in Projektdateien und Dokumentationen referenziert werden. Sie stellt keine pauschale Behauptung dar, dass jede Technologie in jedem Projekt produktiv eingesetzt wird.
+<br>
 
----
-
-## Engineering Principles
-
-- **Clear Boundaries:** Trennung von Oberfläche, Geschäftslogik, Datenhaltung und externen Diensten.
-- **Explicit Interfaces:** Definierte Ein- und Ausgabeformate für APIs und Workflow-Schritte.
-- **Operational Clarity:** Konfiguration, Start und Abhängigkeiten nachvollziehbar dokumentieren.
-- **Data Integrity:** Validierung, Indizierung und konsistente Datenhaltung berücksichtigen.
-- **Security by Configuration:** Zugangsdaten nicht versionieren und Dienste nur gezielt freigeben.
-- **Evidence-Based Documentation:** Implementierte Funktionen, Projektkonzepte und Referenzarchitekturen eindeutig unterscheiden.
-
----
-
-## Repository Activity
-
-Die Repository-Historie dokumentiert Änderungen, Projektstände und technische Weiterentwicklung.
-
-[Repositories](https://github.com/emadhadid?tab=repositories) · [Contribution Activity](https://github.com/emadhadid?tab=overview)
-
----
-
+<div align="center">
 <sub>Projektbezogene Dokumentation, Lizenzen und ursprüngliche Quellenangaben bleiben erhalten.</sub>
+</div>
