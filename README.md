@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="./assets/profile/hero.png" alt="Emad Hadid – Software Architecture, AI Automation, Backend Development" width="100%">
+<img src="./assets/profile/hero.png" alt="Emad Hadid – Software, AI Automation, Backend Development" width="100%">
 
 </div>
 
 <br>
 <br>
 
-Konzeption und technische Umsetzung digitaler Systeme mit Schwerpunkt auf Softwarearchitektur, KI-gestützter Automatisierung und Backend-Entwicklung. Der Fokus liegt auf nachvollziehbaren Systemstrukturen, klaren Schnittstellen und der Integration spezialisierter Dienste.
+Konzeption und technische Umsetzung digitaler Systeme mit Schwerpunkt auf Softwareentwicklung, KI-gestützter Automatisierung und Backend-Entwicklung. Der Fokus liegt auf nachvollziehbaren Systemstrukturen, klaren Schnittstellen und der Integration spezialisierter Dienste.
 
 <br>
 <br>
 
 <img src="./assets/profile/h_focus.png" alt="01 Technical Focus" width="100%">
-<img src="./assets/profile/focus.png" alt="Technischer Schwerpunkt: AI Systems, Workflow Automation, Backend Development, Data und Search, Container Architecture, Application Concepts" width="100%">
+<img src="./assets/profile/focus.png" alt="Technischer Schwerpunkt: AI Systems, Workflow Automation, Backend Development, Data und Search, Container Setup, Application Concepts" width="100%">
 
 <br>
 <br>
@@ -22,7 +22,7 @@ Konzeption und technische Umsetzung digitaler Systeme mit Schwerpunkt auf Softwa
 
 Der Ordner [`ai-stack/`](./ai-stack/README.md) beschreibt eine containerisierte lokale Umgebung mit drei getrennten Diensten: **n8n** für Orchestrierung und Trigger, **Agent Zero** als eigenständige Agent-Laufzeit und **ComfyUI** für Bild- und Mediengenerierung, verbunden über gemeinsame Volumes.
 
-<p align="center"><img src="./assets/diagrams/multi-agent-architecture.svg" alt="AI Automation Stack Architektur" width="92%"></p>
+<p align="center"><img src="./assets/diagrams/multi-agent-architecture.svg" alt="AI Automation Stack Übersicht" width="92%"></p>
 
 <sub>Die Darstellung beschreibt die konfigurierte Dienststruktur, nicht einen dauerhaft betriebenen öffentlichen Dienst.</sub>
 · [Stack-Dokumentation](./ai-stack/README.md) · [Docker-Compose-Konfiguration](./ai-stack/docker-compose.yml)
@@ -34,7 +34,7 @@ Der Ordner [`ai-stack/`](./ai-stack/README.md) beschreibt eine containerisierte 
 
 Ein eigenständiger Dokumentations- und Suchdienst für n8n-Workflows: **FastAPI** liefert Endpunkte für Dokumentation, Suche und Kennzahlen, **SQLite mit FTS5** ermöglicht Volltextsuche über Namen, Beschreibungen, Integrationen und Tags, Indizes und Trigger halten den Suchindex synchron.
 
-<p align="center"><img src="./assets/diagrams/microservices-architecture.svg" alt="Workflow Documentation API Architektur" width="92%"></p>
+<p align="center"><img src="./assets/diagrams/microservices-architecture.svg" alt="Workflow Documentation API Übersicht" width="92%"></p>
 
 [API-Implementierung](./api_server.py) · [Datenbank](./workflow_db.py) · [Deployment](./docker-compose.yml)
 
