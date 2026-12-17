@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="../assets/profile/hero.png" alt="Emad Hadid" width="100%">
+
+[Deutsch](../README.md) · **العربية**
+
+</div>
+
 # عماد حديد — مهندس الأنظمة الرقمية
 
 **التميز الرقمي · هندسة الذكاء الاصطناعي · هندسة الأنظمة · الأتمتة**
