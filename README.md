@@ -1,97 +1,20 @@
-<div align="center">
+# Emad Hadid
 
-<img src="./assets/profile/hero.png" alt="Emad Hadid – Software, AI Automation, Backend Development" width="100%">
+Softwareentwicklung · KI-Automatisierung · Backend
 
-</div>
+Ich entwickle digitale Systeme, die Abläufe automatisieren und Daten nutzbar machen.
 
-<br>
-<br>
+## Projekte
 
-Konzeption und technische Umsetzung digitaler Systeme mit Schwerpunkt auf Softwareentwicklung, KI-gestützter Automatisierung und Backend-Entwicklung. Der Fokus liegt auf nachvollziehbaren Systemstrukturen, klaren Schnittstellen und der Integration spezialisierter Dienste.
+- **[AI Automation Stack](./ai-stack/README.md)**: lokale Umgebung mit n8n, Agent Zero und ComfyUI in Containern.
+- **[Workflow Documentation API](./api_server.py)**: FastAPI-Dienst mit Volltextsuche über n8n-Workflows.
+- **[n8n Workflow Collection](./workflows/)**: Sammlung dokumentierter Automatisierungen.
+- **[MEDCARDS.AI](./medcards-ai/README.md)**: Projektkonzept für KI-gestützte Prüfungsvorbereitung in der Medizin.
 
-<br>
-<br>
+## Technologien
 
-<img src="./assets/profile/h_focus.png" alt="01 Technical Focus" width="100%">
-<img src="./assets/profile/focus.png" alt="Technischer Schwerpunkt: AI Systems, Workflow Automation, Backend Development, Data und Search, Container Setup, Application Concepts" width="100%">
+Python · FastAPI · n8n · Docker · SQLite · Kotlin · Android
 
-<br>
-<br>
+## Projekt-Store
 
-<img src="./assets/profile/h_stack.png" alt="02 AI Automation Stack" width="100%">
-
-Der Ordner [`ai-stack/`](./ai-stack/README.md) beschreibt eine containerisierte lokale Umgebung mit drei getrennten Diensten: **n8n** für Orchestrierung und Trigger, **Agent Zero** als eigenständige Agent-Laufzeit und **ComfyUI** für Bild- und Mediengenerierung, verbunden über gemeinsame Volumes.
-
-<p align="center"><img src="./assets/diagrams/multi-agent-architecture.svg" alt="AI Automation Stack Übersicht" width="92%"></p>
-
-<sub>Die Darstellung beschreibt die konfigurierte Dienststruktur, nicht einen dauerhaft betriebenen öffentlichen Dienst.</sub>
-· [Stack-Dokumentation](./ai-stack/README.md) · [Docker-Compose-Konfiguration](./ai-stack/docker-compose.yml)
-
-<br>
-<br>
-
-<img src="./assets/profile/h_api.png" alt="03 Workflow Documentation API" width="100%">
-
-Ein eigenständiger Dokumentations- und Suchdienst für n8n-Workflows: **FastAPI** liefert Endpunkte für Dokumentation, Suche und Kennzahlen, **SQLite mit FTS5** ermöglicht Volltextsuche über Namen, Beschreibungen, Integrationen und Tags, Indizes und Trigger halten den Suchindex synchron.
-
-<p align="center"><img src="./assets/diagrams/microservices-architecture.svg" alt="Workflow Documentation API Übersicht" width="92%"></p>
-
-[API-Implementierung](./api_server.py) · [Datenbank](./workflow_db.py) · [Deployment](./docker-compose.yml)
-
-<details>
-<summary><b>Ablauf: n8n und ComfyUI</b></summary>
-
-<br>
-<br>
-
-1. Ein Webhook, Zeitplan oder manueller Start löst den Workflow aus.
-2. n8n übergibt den Auftrag an den ComfyUI-Endpunkt `POST /prompt`.
-3. ComfyUI legt den Auftrag in die Warteschlange.
-4. Der Workflow fragt den Status über `GET /history/{prompt_id}` ab.
-5. Das Ergebnis wird über den View-Endpunkt abgerufen und weitergegeben.
-
-<p align="center"><img src="./assets/diagrams/cicd-pipeline.svg" alt="n8n und ComfyUI Ablauf" width="92%"></p>
-
-Die Grafik stellt den Integrationsablauf dar, keine Aussage über einen aktiven Produktivbetrieb.
-
-</details>
-
-<br>
-<br>
-
-<img src="./assets/profile/h_projects.png" alt="04 Repository Projects" width="100%">
-
-<a href="./ai-stack/README.md"><img src="./assets/profile/p_stack.png" alt="AI Automation Stack" width="100%"></a>
-
-<a href="./api_server.py"><img src="./assets/profile/p_api.png" alt="Workflow Documentation API" width="100%"></a>
-
-<a href="./workflows/"><img src="./assets/profile/p_n8n.png" alt="n8n Workflow Collection" width="100%"></a>
-
-<a href="./medcards-ai/README.md"><img src="./assets/profile/p_med.png" alt="MEDCARDS.AI" width="100%"></a>
-
-<sub>MEDCARDS.AI ist ein dokumentiertes Projektkonzept, kein Nachweis eines veröffentlichten oder produktiv betriebenen Dienstes. Ursprüngliche Projektdokumentation, Lizenz- und Quellenhinweise der n8n-Sammlung bleiben erhalten: [Projektdokumentation](./README_PROJECT.md).</sub>
-
-<br>
-<br>
-
-<img src="./assets/profile/h_tech.png" alt="05 Technology Overview" width="100%">
-<img src="./assets/profile/tech.png" alt="Technologien: Backend, Data und Search, Automation, AI und Media, Containers, Web, Android, Infrastructure" width="100%">
-
-<sub>Die Übersicht fasst Technologien zusammen, die in Projektdateien und Dokumentationen referenziert werden, nicht ihren produktiven Einsatz in jedem Projekt.</sub>
-
-<br>
-<br>
-
-<img src="./assets/profile/h_principles.png" alt="06 Working Principles" width="100%">
-<img src="./assets/profile/principles.png" alt="Clear Boundaries, Explicit Interfaces, Operational Clarity, Data Integrity, Security by Configuration, Evidence-Based Documentation" width="100%">
-
-<br>
-<br>
-
-<div align="center">
-
-[Repositories](https://github.com/emadhadid?tab=repositories) · [Contribution Activity](https://github.com/emadhadid?tab=overview)
-
-<sub>Projektbezogene Dokumentation, Lizenzen und ursprüngliche Quellenangaben bleiben erhalten.</sub>
-
-</div>
+[emadhadid.github.io/EmadHadid/store](https://emadhadid.github.io/EmadHadid/store/)
